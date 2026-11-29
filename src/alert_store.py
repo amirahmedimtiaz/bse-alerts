@@ -3,9 +3,12 @@ from __future__ import annotations
 
 import json
 import sqlite3
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+_sleep = time.sleep
 
 
 def utc_now() -> str:
@@ -160,7 +163,6 @@ class GitState:
         return True
 
     def save(self, store: AlertStore) -> None:
-        import time
         snapshot = self.path / "alerts.json"
         content = json.dumps(store.export(), indent=2, sort_keys=True) + "\n"
         if snapshot.exists() and snapshot.read_text() == content:
@@ -184,4 +186,4 @@ class GitState:
                 if conflict or attempt == 4:
                     raise
                 # Allow a transient GitHub/network outage time to recover.
-                time.sleep(min(60, 5 * 2 ** attempt))
+                _sleep(min(60, 5 * 2 ** attempt))

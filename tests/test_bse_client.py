@@ -72,3 +72,47 @@ def test_invalid_json_can_recover(monkeypatch):
     responses.add(responses.GET, API_URL, json={"Table": [], "Table1": [{"ROWCNT": 0}]})
     assert fetch_today_announcements(today=date(2026, 10, 10)) == []
     assert len(responses.calls) == 2
+
+
+@responses.activate
+def test_transient_http_400_retries_and_recovers(monkeypatch):
+    from src import bse_client
+    sleeps = []
+    monkeypatch.setattr(bse_client.time, "sleep", sleeps.append)
+    responses.add(responses.GET, API_URL, body="Bad Request", status=400)
+    responses.add(
+        responses.GET,
+        API_URL,
+        json={"Table": [{"NEWSID": "ok"}], "Table1": [{"ROWCNT": 1}]},
+        status=200,
+    )
+    result = fetch_today_announcements(today=date(2026, 11, 29))
+    assert [row["NEWSID"] for row in result] == ["ok"]
+    assert len(responses.calls) == 2
+    assert sleeps == [2]
+
+
+@responses.activate
+def test_persistent_http_400_fails_closed(monkeypatch):
+    import requests
+    from src import bse_client
+    sleeps = []
+    monkeypatch.setattr(bse_client.time, "sleep", sleeps.append)
+    responses.add(responses.GET, API_URL, body="Bad Request", status=400)
+    with pytest.raises(requests.HTTPError):
+        fetch_today_announcements(today=date(2026, 11, 29))
+    assert len(responses.calls) == 3
+    assert sleeps == [2, 4]
+
+
+@responses.activate
+def test_non_400_client_error_does_not_retry(monkeypatch):
+    import requests
+    from src import bse_client
+    sleeps = []
+    monkeypatch.setattr(bse_client.time, "sleep", sleeps.append)
+    responses.add(responses.GET, API_URL, body="Not Found", status=404)
+    with pytest.raises(requests.HTTPError):
+        fetch_today_announcements(today=date(2026, 11, 29))
+    assert len(responses.calls) == 1
+    assert sleeps == []

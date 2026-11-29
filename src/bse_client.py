@@ -20,7 +20,7 @@ BSE_BROWSER_USER_AGENT = (
 
 
 def _fetch_page(params: dict, headers: dict, session: requests.Session | None) -> dict:
-    """HTTP 200 can contain a temporary placeholder instead of announcements."""
+    """HTTP 200 can contain a temporary placeholder, and BSE/Akamai can return transient HTTP 400."""
     for attempt in range(3):
         try:
             payload = get_json(API_URL, params=params, headers=headers, session=session)
@@ -30,7 +30,11 @@ def _fetch_page(params: dict, headers: dict, session: requests.Session | None) -
                    for row in payload["Table"]):
                 raise ValueError("BSE response contains a placeholder or an announcement without NEWSID")
             return payload
-        except ValueError as exc:
+        except (ValueError, requests.HTTPError) as exc:
+            if isinstance(exc, requests.HTTPError):
+                status = exc.response.status_code if exc.response is not None else None
+                if status != 400:
+                    raise
             if attempt == 2:
                 raise
             delay = 2 ** (attempt + 1)

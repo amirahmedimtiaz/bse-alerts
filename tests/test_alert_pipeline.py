@@ -246,7 +246,7 @@ def test_digest_reuses_connection_and_includes_every_link(monkeypatch):
 
 def test_git_checkpoint_roundtrip_and_conflicting_writer(tmp_path, monkeypatch):
     monkeypatch.delenv("GITHUB_TOKEN", raising=False)
-    monkeypatch.setattr("time.sleep", lambda _: None)
+    monkeypatch.setattr("src.alert_store._sleep", lambda _: None)
     bare = tmp_path / "remote.git"
     subprocess.run(["git", "init", "--bare", str(bare)], check=True, capture_output=True)
     first = GitState(tmp_path / "first", str(bare))
@@ -408,7 +408,7 @@ def test_checkpoint_retries_transient_push_with_diagnostic(tmp_path, monkeypatch
         return real_git(*args)
     monkeypatch.setattr(state, "git", flaky_git)
     sleep = Mock()
-    monkeypatch.setattr("time.sleep", sleep)
+    monkeypatch.setattr("src.alert_store._sleep", sleep)
     try:
         state.save(store)
         assert len(attempts) == 4
