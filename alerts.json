@@ -4890,8 +4890,8 @@
       "company_key": "544238",
       "discovered_at": "2026-11-29T15:29:57.129173+00:00",
       "news_id": "c1bc3303-1f99-4fdf-8460-18241240f424",
-      "payload": "{\"NEWSID\": \"c1bc3303-1f99-4fdf-8460-18241240f424\", \"SCRIP_CD\": 544238, \"XML_NAME\": \"ANN_544238_C1BC3303-1F99-4FDF-8460-18241240F424\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-11-29T20:57:19.633\", \"NEWS_DT\": \"2026-11-29T20:57:19.633\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"e9c9336d-78ae-44fa-b73b-98527c4ad933.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Premier Energies Limited informed the Exchange regarding a press release dated November 29, 2026, titled \\\"Premier Energies Marks India''s Leap into Space Solar\\\".\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/premierene/544238/\", \"SLONGNAME\": \"Premier Energies Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-11-29T20:57:19\", \"DissemDT\": \"2026-11-29T20:57:19.633\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 581883, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Premier Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/PREMIERENE/544238/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-11-29T20:57:19.633\", \"_category\": \"Company Update\", \"_headline\": \"Premier Energies Limited informed the Exchange regarding a press release dated November 29, 2026, titled \\\"Premier Energies Marks India''s Leap into Space Solar\\\".\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9c9336d-78ae-44fa-b73b-98527c4ad933.pdf\", \"_id\": \"c1bc3303-1f99-4fdf-8460-18241240f424\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544238",
@@ -10308,32 +10308,8 @@
       "sent_at": "2026-11-28T13:26:09.030090+00:00"
     },
     {
-      "message_id": "<49a0b6042bf2136c0afd55c0e6e7e9f61f7db4c5ae2df6235f2592180660c0db@gmail.com>",
-      "sent_at": "2026-11-27T12:24:32.452624+00:00"
-    },
-    {
-      "message_id": "<697d928ca64ae62602854bd845e053e0d4eb0351d6f75e6dbe1897856456bcb9@gmail.com>",
-      "sent_at": "2026-11-27T12:49:32.877757+00:00"
-    },
-    {
-      "message_id": "<7fc28e3aa20740b852e6cd4e1dec511381a5fb67fc7ff1a93ba08e7f87f6b299@gmail.com>",
-      "sent_at": "2026-11-27T08:39:14.387817+00:00"
-    },
-    {
-      "message_id": "<919eafa34cb67fe4aed80f8a0c42be93c8c52cbf68dfab3d9c0cef59a8a52406@gmail.com>",
-      "sent_at": "2026-11-27T11:09:33.084357+00:00"
-    },
-    {
-      "message_id": "<b8bfe80dced0812a17ef79c57e95ae46e3e6d823e6b747cca74b0287f00b4396@gmail.com>",
-      "sent_at": "2026-11-27T10:54:32.946938+00:00"
-    },
-    {
-      "message_id": "<c3cb430466ac5f1eb296b6b2f32c764b27ad0542a0ea2b0d68faf95547c63e09@gmail.com>",
-      "sent_at": "2026-11-26T13:32:05.481273+00:00"
-    },
-    {
-      "message_id": "<c441fe80ce054dc094c1de8f3f3a26e667555cc9221b249778202b55c9b28614@gmail.com>",
-      "sent_at": "2026-11-27T09:39:15.070138+00:00"
+      "message_id": "<cfb88a8ff190885f6c3db02ec88326dcd5d9e8dc2523ab950946beed51a1aa27@gmail.com>",
+      "sent_at": "2026-11-29T15:30:09.335237+00:00"
     }
   ],
   "metadata": [
