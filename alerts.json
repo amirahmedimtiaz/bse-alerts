@@ -4932,8 +4932,8 @@
       "company_key": "544238",
       "discovered_at": "2026-11-30T13:35:53.934586+00:00",
       "news_id": "f11818c3-93a3-48f4-a117-57d8901db75f",
-      "payload": "{\"NEWSID\": \"f11818c3-93a3-48f4-a117-57d8901db75f\", \"SCRIP_CD\": 544238, \"XML_NAME\": \"ANN_544238_F11818C3-93A3-48F4-A117-57D8901DB75F\", \"NEWSSUB\": \"Change In Corporate Office Address Of The Company''s RTA.\", \"DT_TM\": \"2026-11-30T19:02:15.707\", \"NEWS_DT\": \"2026-11-30T19:02:15.707\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"5310d576-349e-4755-a104-62a6fb15d1fe.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Change in Corporate Office Address of the Company''s RTA.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/premierene/544238/\", \"SLONGNAME\": \"Premier Energies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-11-30T19:02:15\", \"DissemDT\": \"2026-11-30T19:02:15.707\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 418657, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Premier Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/PREMIERENE/544238/corp-announcements\", \"_subject\": \"Change In Corporate Office Address Of The Company''s RTA.\", \"_published\": \"2026-11-30T19:02:15.707\", \"_category\": \"Company Update\", \"_headline\": \"Change in Corporate Office Address of the Company''s RTA.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/5310d576-349e-4755-a104-62a6fb15d1fe.pdf\", \"_id\": \"f11818c3-93a3-48f4-a117-57d8901db75f\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544269",
@@ -10343,10 +10343,6 @@
       "sent_at": "2026-11-30T11:31:10.195080+00:00"
     },
     {
-      "message_id": "<14a44b4d62e0137b113bb4baeedc669e9b9848ae7f08b7e85253f18bdd927ba7@gmail.com>",
-      "sent_at": "2026-11-28T13:26:09.030090+00:00"
-    },
-    {
       "message_id": "<305ebf01bd0fa49efa9b718f8af32cfef14af6abee807984c21791f2afec6a97@gmail.com>",
       "sent_at": "2026-11-30T12:01:15.721152+00:00"
     },
@@ -10361,6 +10357,10 @@
     {
       "message_id": "<cfb88a8ff190885f6c3db02ec88326dcd5d9e8dc2523ab950946beed51a1aa27@gmail.com>",
       "sent_at": "2026-11-29T15:30:09.335237+00:00"
+    },
+    {
+      "message_id": "<ed30adfd373ae276d9370e2725de63367617bae21096ed4fa161b05f0c677db3@gmail.com>",
+      "sent_at": "2026-11-30T13:36:09.647593+00:00"
     }
   ],
   "metadata": [
