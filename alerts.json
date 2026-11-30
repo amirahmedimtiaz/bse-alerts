@@ -5548,8 +5548,8 @@
       "company_key": "544387",
       "discovered_at": "2026-11-30T11:31:01.383319+00:00",
       "news_id": "47dfb4e9-8409-4098-a586-dbc3a33eb825",
-      "payload": "{\"NEWSID\": \"47dfb4e9-8409-4098-a586-dbc3a33eb825\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_47DFB4E9-8409-4098-A586-DBC3A33EB825\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"DT_TM\": \"2026-11-30T17:00:54.53\", \"NEWS_DT\": \"2026-11-30T17:00:54.53\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"3e569eb4-3c36-42d1-a1ec-053c064425ef.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Received Order Confirmation from Adani Total Gas Limited for Laying of 3LPE Coated Carbon Steel Pipeline - DODO Bhadaj and BPCL Jahu SBR Road in Ahmedabad, Gujarat of approximately Rs. 9.67 Million\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 8, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-11-30T17:00:54\", \"DissemDT\": \"2026-11-30T17:00:54.53\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 267919, \"SUBCATNAME\": \"Award of Order / Receipt of Order\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"_published\": \"2026-11-30T17:00:54.53\", \"_category\": \"Company Update\", \"_headline\": \"Received Order Confirmation from Adani Total Gas Limited for Laying of 3LPE Coated Carbon Steel Pipeline - DODO Bhadaj and BPCL Jahu SBR Road in Ahmedabad, Gujarat of approximately Rs. 9.67 Million\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/3e569eb4-3c36-42d1-a1ec-053c064425ef.pdf\", \"_id\": \"47dfb4e9-8409-4098-a586-dbc3a33eb825\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -10317,6 +10317,10 @@
     }
   ],
   "deliveries": [
+    {
+      "message_id": "<1202e67586e9c8a155b0580edbf4fc93cf46c061340ddb4815ee29143bd0604a@gmail.com>",
+      "sent_at": "2026-11-30T11:31:10.195080+00:00"
+    },
     {
       "message_id": "<14a44b4d62e0137b113bb4baeedc669e9b9848ae7f08b7e85253f18bdd927ba7@gmail.com>",
       "sent_at": "2026-11-28T13:26:09.030090+00:00"
