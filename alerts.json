@@ -8502,8 +8502,8 @@
       "company_key": "NSE:PROPSHOP",
       "discovered_at": "2026-11-30T07:20:44.188566+00:00",
       "news_id": "106874051",
-      "payload": "{\"symbol\": \"PROPSHOP\", \"desc\": \"Press Release\", \"dt\": \"30-Nov-2026 12:48:25\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/PROPSHOP_30112026124444_PEEL_-_Covering_Letter-Press_Release.pdf\", \"sm_name\": \"Propshop Events and Exhibitions Limited\", \"sm_isin\": null, \"an_dt\": \"30-Nov-2026 12:48:25\", \"sort_date\": \"2026-11-30 12:48:25\", \"seq_id\": \"106874051\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Propshop Events and Exhibitions Limited has informed the Exchange regarding a press release dated November 27, 2026, titled \\\"PROPSHOP BREAKS NEW GROUND: BEYOND EXHIBITIONS, INTO ANEW ERA OF EVENT MANAGEMENT\\\".\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"-\", \"difference\": \"-\", \"fileSize\": \"974.62 KB\", \"attFileSize\": \"974.62 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/PROPSHOP_30112026124444_PEEL_-_Covering_Letter-Press_Release.mp3\", \"voiceSummary\": \"Propshop Events and Exhibitions Limited filed a press release on November 30, 2026, regarding its expansion into corporate event management. The company incorporated a wholly owned subsidiary, Propshop Events and Exhibitions LLC, in Florida, United States, on August 27, 2026. The initial capital contribution was USD 1,000. The subsidiary aims to pursue business in trade shows, exhibition booth solutions, and event management in the United States. Propshop is broadening its horizons beyond exhibition solutions. The company states its international presence expanded from 11 markets in FY23 to 24+ in FY26. The event vertical currently contributes approximately 2% of revenue. The company targets positioning among the top five events and exhibition solutions companies globally by FY30.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Propshop Events and Exhibitions Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/PROPSHOP/Propshop-Events-and-Exhibitions-Limited\", \"_subject\": \"Press Release\", \"_published\": \"2026-11-30 12:48:25\", \"_category\": \"Press Release\", \"_headline\": \"Propshop Events and Exhibitions Limited has informed the Exchange regarding a press release dated November 27, 2026, titled \\\"PROPSHOP BREAKS NEW GROUND: BEYOND EXHIBITIONS, INTO ANEW ERA OF EVENT MANAGEMENT\\\".\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/PROPSHOP_30112026124444_PEEL_-_Covering_Letter-Press_Release.pdf\", \"_id\": \"106874051\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:SAHAJSOLAR",
@@ -10313,6 +10313,10 @@
     {
       "message_id": "<14a44b4d62e0137b113bb4baeedc669e9b9848ae7f08b7e85253f18bdd927ba7@gmail.com>",
       "sent_at": "2026-11-28T13:26:09.030090+00:00"
+    },
+    {
+      "message_id": "<ad569cffa5ea2dd274f55466823b0c2f90fbb9ca00c0be303419fd19211d0313@gmail.com>",
+      "sent_at": "2026-11-30T07:20:52.222004+00:00"
     },
     {
       "message_id": "<cfb88a8ff190885f6c3db02ec88326dcd5d9e8dc2523ab950946beed51a1aa27@gmail.com>",
