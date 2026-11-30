@@ -5569,8 +5569,8 @@
       "company_key": "544387",
       "discovered_at": "2026-11-30T13:41:01.955866+00:00",
       "news_id": "7fab5afc-1582-44fa-b2b3-01413e7cd549",
-      "payload": "{\"NEWSID\": \"7fab5afc-1582-44fa-b2b3-01413e7cd549\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_7FAB5AFC-1582-44FA-B2B3-01413E7CD549\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Change in Management\", \"DT_TM\": \"2026-11-30T19:07:46.3\", \"NEWS_DT\": \"2026-11-30T19:07:46.3\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"64c4fa9b-a32d-4c8c-a488-580f1db00da3.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation regarding Resignation of Senior Management Personnel\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 124, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-11-30T19:07:46\", \"DissemDT\": \"2026-11-30T19:07:46.3\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1647970, \"SUBCATNAME\": \"Change in Management\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Change in Management\", \"_published\": \"2026-11-30T19:07:46.3\", \"_category\": \"Company Update\", \"_headline\": \"Intimation regarding Resignation of Senior Management Personnel\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/64c4fa9b-a32d-4c8c-a488-580f1db00da3.pdf\", \"_id\": \"7fab5afc-1582-44fa-b2b3-01413e7cd549\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -10345,6 +10345,10 @@
     }
   ],
   "deliveries": [
+    {
+      "message_id": "<05baea232e5b67b7de17743997178e9b79fc2e461e61a304de98d46b864f7462@gmail.com>",
+      "sent_at": "2026-11-30T13:41:08.606629+00:00"
+    },
     {
       "message_id": "<1202e67586e9c8a155b0580edbf4fc93cf46c061340ddb4815ee29143bd0604a@gmail.com>",
       "sent_at": "2026-11-30T11:31:10.195080+00:00"
