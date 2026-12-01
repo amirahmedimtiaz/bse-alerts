@@ -158,8 +158,8 @@
       "company_key": "500144",
       "discovered_at": "2026-12-01T10:16:54.914782+00:00",
       "news_id": "8aafe481-f7ae-4e00-93bd-ba75ffd395e9",
-      "payload": "{\"NEWSID\": \"8aafe481-f7ae-4e00-93bd-ba75ffd395e9\", \"SCRIP_CD\": 500144, \"XML_NAME\": \"ANN_500144_8AAFE481-F7AE-4E00-93BD-BA75FFD395E9\", \"NEWSSUB\": \"Change In Corproate Office Address Of Registrar And Share Transfer Agent (RTA) Of The Company.\", \"DT_TM\": \"2026-12-01T15:46:02.13\", \"NEWS_DT\": \"2026-12-01T15:46:02.13\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"154c43c4-cc9f-44c0-8407-19b00fad55ca.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Change in Corporate Office Address of Registrar and Share Transfer Agent (RTA) of the Company.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/finolex-cables-ltd/fincables/500144/\", \"SLONGNAME\": \"Finolex Cables Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-01T15:46:02\", \"DissemDT\": \"2026-12-01T15:46:02.13\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 559449, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Finolex Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/finolex-cables-ltd/fincables/500144/corp-announcements\", \"_subject\": \"Change In Corproate Office Address Of Registrar And Share Transfer Agent (RTA) Of The Company.\", \"_published\": \"2026-12-01T15:46:02.13\", \"_category\": \"Company Update\", \"_headline\": \"Change in Corporate Office Address of Registrar and Share Transfer Agent (RTA) of the Company.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/154c43c4-cc9f-44c0-8407-19b00fad55ca.pdf\", \"_id\": \"8aafe481-f7ae-4e00-93bd-ba75ffd395e9\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500144",
@@ -10377,6 +10377,10 @@
     {
       "message_id": "<305ebf01bd0fa49efa9b718f8af32cfef14af6abee807984c21791f2afec6a97@gmail.com>",
       "sent_at": "2026-11-30T12:01:15.721152+00:00"
+    },
+    {
+      "message_id": "<39402d0310efca2fd06f48f4659f6790b1346d11c566afebc5383ee8fcad9c93@gmail.com>",
+      "sent_at": "2026-12-01T10:17:15.671057+00:00"
     },
     {
       "message_id": "<6ee21d7193ac39643f7bfc08b1eba776e0f53915e9457b81ca1c0fe98cf3c32d@gmail.com>",
