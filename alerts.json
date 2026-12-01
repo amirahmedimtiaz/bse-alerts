@@ -991,8 +991,8 @@
       "company_key": "517498",
       "discovered_at": "2026-12-01T12:52:17.313026+00:00",
       "news_id": "0b37e989-ab5c-433b-b530-a3715c93327b",
-      "payload": "{\"NEWSID\": \"0b37e989-ab5c-433b-b530-a3715c93327b\", \"SCRIP_CD\": 517498, \"XML_NAME\": \"ANN_517498_0B37E989-AB5C-433B-B530-A3715C93327B\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"DT_TM\": \"2026-12-01T18:19:39.467\", \"NEWS_DT\": \"2026-12-01T18:19:39.467\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"763dbbf7-47ae-43ff-a436-bf469014853c.pdf\", \"MORE\": \"\", \"HEADLINE\": \"We would like to inform that Websol Engineering Private Limited has been incorporated as a wholly-owned subsidiary of the company.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/\", \"SLONGNAME\": \"Websol Energy System Ltd\", \"AGENDA_ID\": 2, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-01T18:19:39\", \"DissemDT\": \"2026-12-01T18:19:39.467\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 557219, \"SUBCATNAME\": \"Acquisition\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Websol Energy System Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"_published\": \"2026-12-01T18:19:39.467\", \"_category\": \"Company Update\", \"_headline\": \"We would like to inform that Websol Engineering Private Limited has been incorporated as a wholly-owned subsidiary of the company.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/763dbbf7-47ae-43ff-a436-bf469014853c.pdf\", \"_id\": \"0b37e989-ab5c-433b-b530-a3715c93327b\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "517498",
@@ -10415,6 +10415,10 @@
     {
       "message_id": "<ad569cffa5ea2dd274f55466823b0c2f90fbb9ca00c0be303419fd19211d0313@gmail.com>",
       "sent_at": "2026-11-30T07:20:52.222004+00:00"
+    },
+    {
+      "message_id": "<c517df80748454a9fc18e2b5030947c040ffcf68041eeccdb7f9d3e3d78aa9e9@gmail.com>",
+      "sent_at": "2026-12-01T12:52:33.305107+00:00"
     },
     {
       "message_id": "<cfb88a8ff190885f6c3db02ec88326dcd5d9e8dc2523ab950946beed51a1aa27@gmail.com>",
