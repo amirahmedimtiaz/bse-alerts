@@ -5548,8 +5548,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-01T09:07:09.026487+00:00",
       "news_id": "19a34872-b08b-461b-b9ce-46e1f41ed386",
-      "payload": "{\"NEWSID\": \"19a34872-b08b-461b-b9ce-46e1f41ed386\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_19A34872-B08B-461B-B9CE-46E1F41ED386\", \"NEWSSUB\": \"General-Updates\", \"DT_TM\": \"2026-12-01T14:32:35.68\", \"NEWS_DT\": \"2026-12-01T14:32:35.68\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"ccea68d2-847f-4940-8f13-9f8dec7be8b5.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Commencement of Commercial Sales of Compressed Bio Gas from Bulandshahr Facility through Subsidiary Company\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-01T14:32:35\", \"DissemDT\": \"2026-12-01T14:32:35.68\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 386826, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"General-Updates\", \"_published\": \"2026-12-01T14:32:35.68\", \"_category\": \"Company Update\", \"_headline\": \"Commencement of Commercial Sales of Compressed Bio Gas from Bulandshahr Facility through Subsidiary Company\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccea68d2-847f-4940-8f13-9f8dec7be8b5.pdf\", \"_id\": \"19a34872-b08b-461b-b9ce-46e1f41ed386\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -10378,6 +10378,10 @@
     {
       "message_id": "<966552c0965c876eea599c07449740a9f6a50f8d886d89d1c7787b348419f91a@gmail.com>",
       "sent_at": "2026-12-01T07:22:14.927368+00:00"
+    },
+    {
+      "message_id": "<9d55914edd1386c5b379d2431a8d67ec76f5cf283b6d93aa891811b3648cb6cc@gmail.com>",
+      "sent_at": "2026-12-01T09:07:15.261660+00:00"
     },
     {
       "message_id": "<ad569cffa5ea2dd274f55466823b0c2f90fbb9ca00c0be303419fd19211d0313@gmail.com>",
