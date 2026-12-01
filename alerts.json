@@ -8481,8 +8481,8 @@
       "company_key": "NSE:GGBL",
       "discovered_at": "2026-12-01T07:22:01.970746+00:00",
       "news_id": "106875346",
-      "payload": "{\"symbol\": \"GGBL\", \"desc\": \"Investor Presentation\", \"dt\": \"01-Dec-2026 12:47:45\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/GANESH_01122026124650_INVESTOR_PRESENTATION_DEC_2026.pdf\", \"sm_name\": \"Ganesh Green Bharat Limited\", \"sm_isin\": null, \"an_dt\": \"01-Dec-2026 12:47:45\", \"sort_date\": \"2026-12-01 12:47:45\", \"seq_id\": \"106875346\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Ganesh Green Bharat Limited has informed the Exchange about Investor Presentation\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"-\", \"difference\": \"-\", \"fileSize\": \"5.31 MB\", \"attFileSize\": \"5.31 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/GANESH_01122026124650_INVESTOR_PRESENTATION_DEC_2026.mp3\", \"voiceSummary\": \"Ganesh Green Bharat Limited released its half-yearly investor presentation for September 2026. The company operates in renewable energy, offering solar module manufacturing with 1.1 GW capacity and end-to-end EPC services. Financial highlights for H1 FY27 show revenue of 342.38 lakhs, EBITDA of 29.99 lakhs, and PAT of 13.24 lakhs. The company has expanded its presence across 14 states and entered the Battery Energy Storage System segment. The presentation includes forward-looking statements and standard disclaimers regarding market risks and regulatory changes. No specific resolutions or voting results are reported in this document.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Ganesh Green Bharat Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/GGBL/Ganesh-Green-Bharat-Limited\", \"_subject\": \"Investor Presentation\", \"_published\": \"2026-12-01 12:47:45\", \"_category\": \"Investor Presentation\", \"_headline\": \"Ganesh Green Bharat Limited has informed the Exchange about Investor Presentation\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/GANESH_01122026124650_INVESTOR_PRESENTATION_DEC_2026.pdf\", \"_id\": \"106875346\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:PROPSHOP",
@@ -10367,6 +10367,10 @@
     {
       "message_id": "<6ee21d7193ac39643f7bfc08b1eba776e0f53915e9457b81ca1c0fe98cf3c32d@gmail.com>",
       "sent_at": "2026-11-30T13:21:09.409958+00:00"
+    },
+    {
+      "message_id": "<966552c0965c876eea599c07449740a9f6a50f8d886d89d1c7787b348419f91a@gmail.com>",
+      "sent_at": "2026-12-01T07:22:14.927368+00:00"
     },
     {
       "message_id": "<ad569cffa5ea2dd274f55466823b0c2f90fbb9ca00c0be303419fd19211d0313@gmail.com>",
