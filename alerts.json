@@ -1621,8 +1621,8 @@
       "company_key": "522163",
       "discovered_at": "2026-12-02T08:18:19.291253+00:00",
       "news_id": "1f985051-1d67-48a5-8b1a-f488a987a0f0",
-      "payload": "{\"NEWSID\": \"1f985051-1d67-48a5-8b1a-f488a987a0f0\", \"SCRIP_CD\": 522163, \"XML_NAME\": \"ANN_522163_1F985051-1D67-48A5-8B1A-F488A987A0F0\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-02T13:46:31.317\", \"NEWS_DT\": \"2026-12-02T13:46:31.317\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d75410fa-27dd-4dc8-a603-ab586e8a24c6.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Receipt of order from Adani Energy Solutions Limited through Memorandum of understanding dated December 2, 2026\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/diamond-power-infrastructure-ltd/diacabs/522163/\", \"SLONGNAME\": \"Diamond Power Infrastructure Ltd-$\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-02T13:46:31\", \"DissemDT\": \"2026-12-02T13:46:31.317\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 537118, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Diamond Power Infrastructure Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/diamond-power-infrastructure-ltd/diacabs/522163/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-02T13:46:31.317\", \"_category\": \"Others\", \"_headline\": \"Receipt of order from Adani Energy Solutions Limited through Memorandum of understanding dated December 2, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d75410fa-27dd-4dc8-a603-ab586e8a24c6.pdf\", \"_id\": \"1f985051-1d67-48a5-8b1a-f488a987a0f0\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "522163",
@@ -10412,6 +10412,10 @@
       "sent_at": "2026-12-01T12:17:34.163776+00:00"
     },
     {
+      "message_id": "<8143e49be9befe51fcf092883b7cf8ebff177f0c2df038e4e928ffcd4bfebbb0@gmail.com>",
+      "sent_at": "2026-12-02T08:18:38.483559+00:00"
+    },
+    {
       "message_id": "<966552c0965c876eea599c07449740a9f6a50f8d886d89d1c7787b348419f91a@gmail.com>",
       "sent_at": "2026-12-01T07:22:14.927368+00:00"
     },
@@ -10420,16 +10424,8 @@
       "sent_at": "2026-12-01T09:07:15.261660+00:00"
     },
     {
-      "message_id": "<ad569cffa5ea2dd274f55466823b0c2f90fbb9ca00c0be303419fd19211d0313@gmail.com>",
-      "sent_at": "2026-11-30T07:20:52.222004+00:00"
-    },
-    {
       "message_id": "<c517df80748454a9fc18e2b5030947c040ffcf68041eeccdb7f9d3e3d78aa9e9@gmail.com>",
       "sent_at": "2026-12-01T12:52:33.305107+00:00"
-    },
-    {
-      "message_id": "<cfb88a8ff190885f6c3db02ec88326dcd5d9e8dc2523ab950946beed51a1aa27@gmail.com>",
-      "sent_at": "2026-11-29T15:30:09.335237+00:00"
     },
     {
       "message_id": "<ed30adfd373ae276d9370e2725de63367617bae21096ed4fa161b05f0c677db3@gmail.com>",
