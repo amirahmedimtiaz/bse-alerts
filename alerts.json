@@ -8530,8 +8530,8 @@
       "company_key": "NSE:GGBL",
       "discovered_at": "2026-12-02T09:58:24.315000+00:00",
       "news_id": "106876697",
-      "payload": "{\"symbol\": \"GGBL\", \"desc\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"dt\": \"02-Dec-2026 15:27:09\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/GANESH_02122026152552_Link_Recording_of_Earning_Call_Conference_02122026.pdf\", \"sm_name\": \"Ganesh Green Bharat Limited\", \"sm_isin\": null, \"an_dt\": \"02-Dec-2026 15:27:09\", \"sort_date\": \"2026-12-02 15:27:09\", \"seq_id\": \"106876697\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Ganesh Green Bharat Limited has informed the Exchange about Link of Recording\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"-\", \"difference\": \"-\", \"fileSize\": \"326.62 KB\", \"attFileSize\": \"326.62 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/GANESH_02122026152552_Link_Recording_of_Earning_Call_Conference_02122026.mp3\", \"voiceSummary\": \"Ganesh Green Bharat Limited submitted the audio recording link for the earnings conference call regarding unaudited financial results for the half year ended September 30, 2026. The call was held on December 2, 2026, at 12:00 P.M. IST. The meeting was a group meet. The audio recording is available at https://ganeshgreen.com/investor-page/audio/01M8TZD5RHEKB92RB8T71ES2ER.mp3. The submission was made by Ketanbhai Narsinhbhai Patel, Managing Director, with DIN 07499411. This filing complies with Regulation 30 and 46 of the SEBI Listing Regulations, 2015. The company previously intimated the schedule on November 26, 2026.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Ganesh Green Bharat Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/GGBL/Ganesh-Green-Bharat-Limited\", \"_subject\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_published\": \"2026-12-02 15:27:09\", \"_category\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_headline\": \"Ganesh Green Bharat Limited has informed the Exchange about Link of Recording\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/GANESH_02122026152552_Link_Recording_of_Earning_Call_Conference_02122026.pdf\", \"_id\": \"106876697\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:PROPSHOP",
@@ -10404,6 +10404,10 @@
     {
       "message_id": "<05baea232e5b67b7de17743997178e9b79fc2e461e61a304de98d46b864f7462@gmail.com>",
       "sent_at": "2026-11-30T13:41:08.606629+00:00"
+    },
+    {
+      "message_id": "<11087bc778677b06fbe58a9228024e75b5d9d93596c8e844691fd0963134e72d@gmail.com>",
+      "sent_at": "2026-12-02T09:58:38.900241+00:00"
     },
     {
       "message_id": "<1202e67586e9c8a155b0580edbf4fc93cf46c061340ddb4815ee29143bd0604a@gmail.com>",
