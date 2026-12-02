@@ -1208,8 +1208,8 @@
       "company_key": "517498",
       "discovered_at": "2026-12-02T11:53:19.712466+00:00",
       "news_id": "e03acbc4-1778-4d71-93cd-79d3c832cad7",
-      "payload": "{\"NEWSID\": \"e03acbc4-1778-4d71-93cd-79d3c832cad7\", \"SCRIP_CD\": 517498, \"XML_NAME\": \"ANN_517498_E03ACBC4-1778-4D71-93CD-79D3C832CAD7\", \"NEWSSUB\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.\", \"DT_TM\": \"2026-12-02T17:19:43.73\", \"NEWS_DT\": \"2026-12-02T17:19:43.73\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"E03ACBC4_1778_4D71_93CD_79D3C832CAD7_171939.pdf\", \"MORE\": \"\", \"HEADLINE\": \"The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 02, 2026 for Websol Green Projects Pvt Ltd\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/\", \"SLONGNAME\": \"Websol Energy System Ltd\", \"AGENDA_ID\": 51, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-02T17:19:43.73\", \"TimeDiff\": null, \"Fld_Attachsize\": 992893, \"SUBCATNAME\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Websol Energy System Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/corp-announcements\", \"_subject\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.\", \"_published\": \"2026-12-02T17:19:43.73\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 02, 2026 for Websol Green Projects Pvt Ltd\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/E03ACBC4_1778_4D71_93CD_79D3C832CAD7_171939.pdf\", \"_id\": \"e03acbc4-1778-4d71-93cd-79d3c832cad7\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "517498",
@@ -10417,10 +10417,6 @@
       "sent_at": "2026-12-02T09:58:38.900241+00:00"
     },
     {
-      "message_id": "<1202e67586e9c8a155b0580edbf4fc93cf46c061340ddb4815ee29143bd0604a@gmail.com>",
-      "sent_at": "2026-11-30T11:31:10.195080+00:00"
-    },
-    {
       "message_id": "<305ebf01bd0fa49efa9b718f8af32cfef14af6abee807984c21791f2afec6a97@gmail.com>",
       "sent_at": "2026-11-30T12:01:15.721152+00:00"
     },
@@ -10439,6 +10435,10 @@
     {
       "message_id": "<8143e49be9befe51fcf092883b7cf8ebff177f0c2df038e4e928ffcd4bfebbb0@gmail.com>",
       "sent_at": "2026-12-02T08:18:38.483559+00:00"
+    },
+    {
+      "message_id": "<90da3d9f8b9d923139b37538875f11dd0e5e43c11f6014533287db3da695e7df@gmail.com>",
+      "sent_at": "2026-12-02T11:53:38.604598+00:00"
     },
     {
       "message_id": "<966552c0965c876eea599c07449740a9f6a50f8d886d89d1c7787b348419f91a@gmail.com>",
