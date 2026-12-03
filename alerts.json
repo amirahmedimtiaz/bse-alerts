@@ -242,8 +242,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-03T08:19:57.800027+00:00",
       "news_id": "00a58d44-36bf-45e2-90ec-225c7fa7a4dd",
-      "payload": "{\"NEWSID\": \"00a58d44-36bf-45e2-90ec-225c7fa7a4dd\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_00A58D44-36BF-45E2-90EC-225C7FA7A4DD\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"DT_TM\": \"2026-12-03T13:45:42.687\", \"NEWS_DT\": \"2026-12-03T13:45:42.687\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"49e445be-fd95-46c1-9b24-b502b2dec1ae.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Disclosure under Reg 30 - Bagging of Contract\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 8, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-03T13:45:42\", \"DissemDT\": \"2026-12-03T13:45:42.687\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 341472, \"SUBCATNAME\": \"Award of Order / Receipt of Order\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"_published\": \"2026-12-03T13:45:42.687\", \"_category\": \"Company Update\", \"_headline\": \"Disclosure under Reg 30 - Bagging of Contract\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/49e445be-fd95-46c1-9b24-b502b2dec1ae.pdf\", \"_id\": \"00a58d44-36bf-45e2-90ec-225c7fa7a4dd\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -10423,8 +10423,8 @@
   ],
   "deliveries": [
     {
-      "message_id": "<05baea232e5b67b7de17743997178e9b79fc2e461e61a304de98d46b864f7462@gmail.com>",
-      "sent_at": "2026-11-30T13:41:08.606629+00:00"
+      "message_id": "<0e4c8fe36bb35127516254e7d6505579a6f3afb902aad5bbf0b13bd5c2804c00@gmail.com>",
+      "sent_at": "2026-12-03T08:20:10.023781+00:00"
     },
     {
       "message_id": "<11087bc778677b06fbe58a9228024e75b5d9d93596c8e844691fd0963134e72d@gmail.com>",
@@ -10433,10 +10433,6 @@
     {
       "message_id": "<39402d0310efca2fd06f48f4659f6790b1346d11c566afebc5383ee8fcad9c93@gmail.com>",
       "sent_at": "2026-12-01T10:17:15.671057+00:00"
-    },
-    {
-      "message_id": "<6ee21d7193ac39643f7bfc08b1eba776e0f53915e9457b81ca1c0fe98cf3c32d@gmail.com>",
-      "sent_at": "2026-11-30T13:21:09.409958+00:00"
     },
     {
       "message_id": "<79122ce5def97f79b015afb05a21bd50383701fd97ef2e046ed8712f977c2148@gmail.com>",
@@ -10449,10 +10445,6 @@
     {
       "message_id": "<90da3d9f8b9d923139b37538875f11dd0e5e43c11f6014533287db3da695e7df@gmail.com>",
       "sent_at": "2026-12-02T11:53:38.604598+00:00"
-    },
-    {
-      "message_id": "<966552c0965c876eea599c07449740a9f6a50f8d886d89d1c7787b348419f91a@gmail.com>",
-      "sent_at": "2026-12-01T07:22:14.927368+00:00"
     },
     {
       "message_id": "<9d55914edd1386c5b379d2431a8d67ec76f5cf283b6d93aa891811b3648cb6cc@gmail.com>",
@@ -10469,10 +10461,6 @@
     {
       "message_id": "<e749dd4d92bf3932031ed4335f26ba5c8c6d05083a29afe95262d7308b27684c@gmail.com>",
       "sent_at": "2026-12-02T09:33:38.801455+00:00"
-    },
-    {
-      "message_id": "<ed30adfd373ae276d9370e2725de63367617bae21096ed4fa161b05f0c677db3@gmail.com>",
-      "sent_at": "2026-11-30T13:36:09.647593+00:00"
     }
   ],
   "metadata": [
