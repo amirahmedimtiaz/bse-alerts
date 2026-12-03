@@ -7277,8 +7277,8 @@
       "company_key": "544822",
       "discovered_at": "2026-12-03T12:35:15.821351+00:00",
       "news_id": "9b8947ab-0724-48c6-a8b3-9ff9bf88bef9",
-      "payload": "{\"NEWSID\": \"9b8947ab-0724-48c6-a8b3-9ff9bf88bef9\", \"SCRIP_CD\": 544822, \"XML_NAME\": \"ANN_544822_9B8947AB-0724-48C6-A8B3-9FF9BF88BEF9\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"DT_TM\": \"2026-12-03T18:00:38.41\", \"NEWS_DT\": \"2026-12-03T18:00:38.41\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"81974f9a-d808-458c-b467-284a533ad075.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation for the schedule of Institutional Investor / Analyst meeting to be held on Tuesday, 8th December, 2026\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/laser-power--infra-ltd/laserpower/544822/\", \"SLONGNAME\": \"Laser Power & Infra Ltd\", \"AGENDA_ID\": 80, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-03T18:00:38\", \"DissemDT\": \"2026-12-03T18:00:38.41\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1095818, \"SUBCATNAME\": \"Analyst / Investor Meet\", \"BSENEWSID\": \"9b8947ab-0724-48c6-a8b3-9ff9bf88bef9\", \"INVESTOR_PRESENTATION\": null, \"RECORDID\": 15051957, \"DataInsDate\": \"2026-12-03T18:00:38.37\", \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Laser Power Infra Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/laser-power-infra-ltd/LASERPOWER/544822/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"_published\": \"2026-12-03T18:00:38.41\", \"_category\": \"Company Update\", \"_headline\": \"Intimation for the schedule of Institutional Investor / Analyst meeting to be held on Tuesday, 8th December, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/81974f9a-d808-458c-b467-284a533ad075.pdf\", \"_id\": \"9b8947ab-0724-48c6-a8b3-9ff9bf88bef9\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544822",
@@ -10521,6 +10521,10 @@
     {
       "message_id": "<46c199f7d85cbd2576c4b9f362665416cd2a6e6bf5741bf82aa47ce792b09394@gmail.com>",
       "sent_at": "2026-12-03T10:05:25.794986+00:00"
+    },
+    {
+      "message_id": "<49c196efa28b35f67d632f7d24ed75b5ff550d335f4f5086c79e9be4af8a7550@gmail.com>",
+      "sent_at": "2026-12-03T12:35:29.736972+00:00"
     },
     {
       "message_id": "<586c71216526558437545049a3941065fdeaa5f2c86a43fdef835ffc2038f554@gmail.com>",
