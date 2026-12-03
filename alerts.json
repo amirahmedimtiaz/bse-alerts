@@ -5646,8 +5646,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-03T12:30:18.511084+00:00",
       "news_id": "500a1118-2674-40e0-a521-ff12f23d0e27",
-      "payload": "{\"NEWSID\": \"500a1118-2674-40e0-a521-ff12f23d0e27\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_500A1118-2674-40E0-A521-FF12F23D0E27\", \"NEWSSUB\": \"Board Meeting Intimation for Proposal For Issuance Of Equity Shares And/Or Share Warrants By Way Of A Preferential Allotment On Private Placement Basis, Subject To Such Regulatory/ Statutory Approvals As May Be Required.\", \"DT_TM\": \"2026-12-03T17:58:08.233\", \"NEWS_DT\": \"2026-12-03T17:58:08.233\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"a7e645ce-6e6f-4e5b-b409-506c5b24f070.pdf\", \"MORE\": \"Desco Infratech Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 09/12/2026 ,inter alia, to consider and approve issuance of Equity Shares and/or Share Warrants by way of a preferential allotment on private placement basis, subject to such regulatory/ statutory approvals as may be required.\", \"HEADLINE\": \"Desco Infratech Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 09/12/2026 ,inter alia, to consider and approve issuance of Equity Shares and/or ....\", \"CATEGORYNAME\": \"Board Meeting\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 9, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-03T17:58:06\", \"DissemDT\": \"2026-12-03T17:58:08.233\", \"TimeDiff\": \"00:00:02\", \"Fld_Attachsize\": 336948, \"SUBCATNAME\": \"Board Meeting\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Board Meeting Intimation for Proposal For Issuance Of Equity Shares And/Or Share Warrants By Way Of A Preferential Allotment On Private Placement Basis, Subject To Such Regulatory/ Statutory Approvals As May Be Required.\", \"_published\": \"2026-12-03T17:58:08.233\", \"_category\": \"Board Meeting\", \"_headline\": \"Desco Infratech Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 09/12/2026 ,inter alia, to consider and approve issuance of Equity Shares and/or ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7e645ce-6e6f-4e5b-b409-506c5b24f070.pdf\", \"_id\": \"500a1118-2674-40e0-a521-ff12f23d0e27\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -10508,16 +10508,16 @@
       "sent_at": "2026-12-02T09:58:38.900241+00:00"
     },
     {
+      "message_id": "<14b4cc80e01d65ddd7b7ba93b3a1569f122032120bfec7ee67ec482c52b7d55a@gmail.com>",
+      "sent_at": "2026-12-03T12:30:29.559976+00:00"
+    },
+    {
       "message_id": "<46c199f7d85cbd2576c4b9f362665416cd2a6e6bf5741bf82aa47ce792b09394@gmail.com>",
       "sent_at": "2026-12-03T10:05:25.794986+00:00"
     },
     {
       "message_id": "<586c71216526558437545049a3941065fdeaa5f2c86a43fdef835ffc2038f554@gmail.com>",
       "sent_at": "2026-12-03T11:35:29.321432+00:00"
-    },
-    {
-      "message_id": "<79122ce5def97f79b015afb05a21bd50383701fd97ef2e046ed8712f977c2148@gmail.com>",
-      "sent_at": "2026-12-01T12:17:34.163776+00:00"
     },
     {
       "message_id": "<8143e49be9befe51fcf092883b7cf8ebff177f0c2df038e4e928ffcd4bfebbb0@gmail.com>",
