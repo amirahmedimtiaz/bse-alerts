@@ -5716,8 +5716,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-03T12:40:19.431592+00:00",
       "news_id": "e074cd42-ea94-411d-bb28-81046e652f2c",
-      "payload": "{\"NEWSID\": \"e074cd42-ea94-411d-bb28-81046e652f2c\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_E074CD42-EA94-411D-BB28-81046E652F2C\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-03T18:06:26.14\", \"NEWS_DT\": \"2026-12-03T18:06:26.14\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"2131c19e-efbb-4ae5-9954-30b963a4db32.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Closure of Trading Window\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-03T18:06:26\", \"DissemDT\": \"2026-12-03T18:06:26.14\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 316421, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-03T18:06:26.14\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Closure of Trading Window\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/2131c19e-efbb-4ae5-9954-30b963a4db32.pdf\", \"_id\": \"e074cd42-ea94-411d-bb28-81046e652f2c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -10544,6 +10544,10 @@
     {
       "message_id": "<90da3d9f8b9d923139b37538875f11dd0e5e43c11f6014533287db3da695e7df@gmail.com>",
       "sent_at": "2026-12-02T11:53:38.604598+00:00"
+    },
+    {
+      "message_id": "<a3b2300a33e87711651346fcfae7204714d05a2a0c2496437955ee2ce751c936@gmail.com>",
+      "sent_at": "2026-12-03T12:40:30.245881+00:00"
     },
     {
       "message_id": "<b490bfaa7a4985cd8fdb29582286c4b0d65939c6fe1efb2998ae7d671ae90986@gmail.com>",
