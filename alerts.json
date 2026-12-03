@@ -2167,8 +2167,8 @@
       "company_key": "530555",
       "discovered_at": "2026-12-03T10:50:05.841040+00:00",
       "news_id": "a4b7b382-8f31-4e3b-a163-f7a1f945f7f4",
-      "payload": "{\"NEWSID\": \"a4b7b382-8f31-4e3b-a163-f7a1f945f7f4\", \"SCRIP_CD\": 530555, \"XML_NAME\": \"ANN_530555_A4B7B382-8F31-4E3B-A163-F7A1F945F7F4\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS\", \"DT_TM\": \"2026-12-03T16:17:03.813\", \"NEWS_DT\": \"2026-12-03T16:17:03.813\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"23ddd35e-6351-4646-86e5-5b2a6518c2ca.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Disclosure under Regulation 10(c) of Securities and Exchange Board of India (Share Based Employee Benefits and Sweat Equity)Regulation ,2021\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/paramount-communications-ltd/paracables/530555/\", \"SLONGNAME\": \"Paramount Communications Ltd-$\", \"AGENDA_ID\": 115, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-03T16:17:03\", \"DissemDT\": \"2026-12-03T16:17:03.813\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 830956, \"SUBCATNAME\": \"Allotment of ESOP / ESPS\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Paramount Communications Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/paramount-communications-ltd/paracables/530555/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS\", \"_published\": \"2026-12-03T16:17:03.813\", \"_category\": \"Company Update\", \"_headline\": \"Disclosure under Regulation 10(c) of Securities and Exchange Board of India (Share Based Employee Benefits and Sweat Equity)Regulation ,2021\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/23ddd35e-6351-4646-86e5-5b2a6518c2ca.pdf\", \"_id\": \"a4b7b382-8f31-4e3b-a163-f7a1f945f7f4\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "530555",
@@ -10452,10 +10452,6 @@
       "sent_at": "2026-12-02T09:58:38.900241+00:00"
     },
     {
-      "message_id": "<39402d0310efca2fd06f48f4659f6790b1346d11c566afebc5383ee8fcad9c93@gmail.com>",
-      "sent_at": "2026-12-01T10:17:15.671057+00:00"
-    },
-    {
       "message_id": "<46c199f7d85cbd2576c4b9f362665416cd2a6e6bf5741bf82aa47ce792b09394@gmail.com>",
       "sent_at": "2026-12-03T10:05:25.794986+00:00"
     },
@@ -10486,6 +10482,10 @@
     {
       "message_id": "<e749dd4d92bf3932031ed4335f26ba5c8c6d05083a29afe95262d7308b27684c@gmail.com>",
       "sent_at": "2026-12-02T09:33:38.801455+00:00"
+    },
+    {
+      "message_id": "<ee4b3871fae52c4180f9c079402184ceec4364a0c8b2997471ac7d0921592df8@gmail.com>",
+      "sent_at": "2026-12-03T10:50:26.005692+00:00"
     }
   ],
   "metadata": [
