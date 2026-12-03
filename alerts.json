@@ -2468,8 +2468,8 @@
       "company_key": "532259",
       "discovered_at": "2026-12-03T10:05:05.305481+00:00",
       "news_id": "b82c9118-a558-4350-89ca-2c153e2ddef6",
-      "payload": "{\"NEWSID\": \"b82c9118-a558-4350-89ca-2c153e2ddef6\", \"SCRIP_CD\": 532259, \"XML_NAME\": \"ANN_532259_B82C9118-A558-4350-89CA-2C153E2DDEF6\", \"NEWSSUB\": \"Shareholder Meeting / Postal Ballot-Notice of Postal Ballot\", \"DT_TM\": \"2026-12-03T15:34:13.907\", \"NEWS_DT\": \"2026-12-03T15:34:13.907\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"5a8c4d6c-9d6c-4a64-8e94-6414a7770e15.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Submission of Postal Ballot Notice dated 29th October, 2026\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/\", \"SLONGNAME\": \"Apar Industries Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-03T15:34:13\", \"DissemDT\": \"2026-12-03T15:34:13.91\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 460095, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Apar Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/corp-announcements\", \"_subject\": \"Shareholder Meeting / Postal Ballot-Notice of Postal Ballot\", \"_published\": \"2026-12-03T15:34:13.907\", \"_category\": \"AGM/EGM\", \"_headline\": \"Submission of Postal Ballot Notice dated 29th October, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a8c4d6c-9d6c-4a64-8e94-6414a7770e15.pdf\", \"_id\": \"b82c9118-a558-4350-89ca-2c153e2ddef6\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532259",
@@ -10449,6 +10449,10 @@
       "sent_at": "2026-12-01T10:17:15.671057+00:00"
     },
     {
+      "message_id": "<46c199f7d85cbd2576c4b9f362665416cd2a6e6bf5741bf82aa47ce792b09394@gmail.com>",
+      "sent_at": "2026-12-03T10:05:25.794986+00:00"
+    },
+    {
       "message_id": "<79122ce5def97f79b015afb05a21bd50383701fd97ef2e046ed8712f977c2148@gmail.com>",
       "sent_at": "2026-12-01T12:17:34.163776+00:00"
     },
@@ -10459,10 +10463,6 @@
     {
       "message_id": "<90da3d9f8b9d923139b37538875f11dd0e5e43c11f6014533287db3da695e7df@gmail.com>",
       "sent_at": "2026-12-02T11:53:38.604598+00:00"
-    },
-    {
-      "message_id": "<9d55914edd1386c5b379d2431a8d67ec76f5cf283b6d93aa891811b3648cb6cc@gmail.com>",
-      "sent_at": "2026-12-01T09:07:15.261660+00:00"
     },
     {
       "message_id": "<b490bfaa7a4985cd8fdb29582286c4b0d65939c6fe1efb2998ae7d671ae90986@gmail.com>",
