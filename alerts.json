@@ -459,8 +459,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-03T08:45:00.338708+00:00",
       "news_id": "cb985a69-4777-482d-a14a-18b5729c6a83",
-      "payload": "{\"NEWSID\": \"cb985a69-4777-482d-a14a-18b5729c6a83\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_CB985A69-4777-482D-A14A-18B5729C6A83\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-03T14:13:48.787\", \"NEWS_DT\": \"2026-12-03T14:13:48.787\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"8ee81630-c662-4a94-b204-1d996b285015.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Press Release Titled - Tata Power Secures 330MW/2640MWh Energy Storage Capacity Award from SJVN for its 1000 MW Bhivpuri Pumped Hydro Storage Project\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-03T14:13:48\", \"DissemDT\": \"2026-12-03T14:13:48.787\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 304789, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-03T14:13:48.787\", \"_category\": \"Company Update\", \"_headline\": \"Press Release Titled - Tata Power Secures 330MW/2640MWh Energy Storage Capacity Award from SJVN for its 1000 MW Bhivpuri Pumped Hydro Storage Project\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/8ee81630-c662-4a94-b204-1d996b285015.pdf\", \"_id\": \"cb985a69-4777-482d-a14a-18b5729c6a83\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -10456,6 +10456,10 @@
     {
       "message_id": "<9d55914edd1386c5b379d2431a8d67ec76f5cf283b6d93aa891811b3648cb6cc@gmail.com>",
       "sent_at": "2026-12-01T09:07:15.261660+00:00"
+    },
+    {
+      "message_id": "<b490bfaa7a4985cd8fdb29582286c4b0d65939c6fe1efb2998ae7d671ae90986@gmail.com>",
+      "sent_at": "2026-12-03T08:45:10.099668+00:00"
     },
     {
       "message_id": "<c517df80748454a9fc18e2b5030947c040ffcf68041eeccdb7f9d3e3d78aa9e9@gmail.com>",
