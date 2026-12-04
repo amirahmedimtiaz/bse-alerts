@@ -3119,8 +3119,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-04T13:36:39.794601+00:00",
       "news_id": "1c5d89e5-acad-465b-932a-49dfc1d99c14",
-      "payload": "{\"NEWSID\": \"1c5d89e5-acad-465b-932a-49dfc1d99c14\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_1C5D89E5-ACAD-465B-932A-49DFC1D99C14\", \"NEWSSUB\": \"Intimation Under Regulation 30 Of The SEBI (Listing Obligation And Disclosure Requirements) Regulations, 2015\", \"DT_TM\": \"2026-12-04T19:01:56.927\", \"NEWS_DT\": \"2026-12-04T19:01:56.927\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"71353a75-40dd-40f7-8336-c09e6edefd7a.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith credit rating of Associated Power Structures Private Limited, subsidiary of the Company\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-04T19:01:56\", \"DissemDT\": \"2026-12-04T19:01:56.927\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1958473, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Intimation Under Regulation 30 Of The SEBI (Listing Obligation And Disclosure Requirements) Regulations, 2015\", \"_published\": \"2026-12-04T19:01:56.927\", \"_category\": \"Company Update\", \"_headline\": \"Please find attached herewith credit rating of Associated Power Structures Private Limited, subsidiary of the Company\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/71353a75-40dd-40f7-8336-c09e6edefd7a.pdf\", \"_id\": \"1c5d89e5-acad-465b-932a-49dfc1d99c14\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -10713,6 +10713,10 @@
     {
       "message_id": "<189eedf8291290a895c3bdee0c99cdb56432d892922af8423ee1d2cf8eaecf05@gmail.com>",
       "sent_at": "2026-12-04T06:31:42.603974+00:00"
+    },
+    {
+      "message_id": "<1e521943776866af3fd44cc3af7bd00641543779f4000a652ada547a044fd3fe@gmail.com>",
+      "sent_at": "2026-12-04T13:36:57.462811+00:00"
     },
     {
       "message_id": "<245a51ccf923171e5f5e676b68b25da12a144460fba1b0042380e9c83654ef83@gmail.com>",
