@@ -3322,8 +3322,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-04T06:31:23.231337+00:00",
       "news_id": "c20caa6b-8f26-4e7d-accd-1a99097a8f55",
-      "payload": "{\"NEWSID\": \"c20caa6b-8f26-4e7d-accd-1a99097a8f55\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_C20CAA6B-8F26-4E7D-ACCD-1A99097A8F55\", \"NEWSSUB\": \"Intimation Under Regulation 30 Of The SEBI (Listing Obligation And Disclosure Requirements) Regulations, 2015 - Press Release Of Credit Rating\", \"DT_TM\": \"2026-12-04T11:59:59.413\", \"NEWS_DT\": \"2026-12-04T11:59:59.413\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"db42782e-8323-48bd-bfa5-a20ff02856f0.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith Press Release of the Credit Rating submitted on 25th November 2026\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-04T11:59:59\", \"DissemDT\": \"2026-12-04T11:59:59.413\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1201089, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Intimation Under Regulation 30 Of The SEBI (Listing Obligation And Disclosure Requirements) Regulations, 2015 - Press Release Of Credit Rating\", \"_published\": \"2026-12-04T11:59:59.413\", \"_category\": \"Company Update\", \"_headline\": \"Please find attached herewith Press Release of the Credit Rating submitted on 25th November 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/db42782e-8323-48bd-bfa5-a20ff02856f0.pdf\", \"_id\": \"c20caa6b-8f26-4e7d-accd-1a99097a8f55\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -10533,6 +10533,10 @@
       "sent_at": "2026-12-03T12:30:29.559976+00:00"
     },
     {
+      "message_id": "<189eedf8291290a895c3bdee0c99cdb56432d892922af8423ee1d2cf8eaecf05@gmail.com>",
+      "sent_at": "2026-12-04T06:31:42.603974+00:00"
+    },
+    {
       "message_id": "<46c199f7d85cbd2576c4b9f362665416cd2a6e6bf5741bf82aa47ce792b09394@gmail.com>",
       "sent_at": "2026-12-03T10:05:25.794986+00:00"
     },
@@ -10559,10 +10563,6 @@
     {
       "message_id": "<b490bfaa7a4985cd8fdb29582286c4b0d65939c6fe1efb2998ae7d671ae90986@gmail.com>",
       "sent_at": "2026-12-03T08:45:10.099668+00:00"
-    },
-    {
-      "message_id": "<c517df80748454a9fc18e2b5030947c040ffcf68041eeccdb7f9d3e3d78aa9e9@gmail.com>",
-      "sent_at": "2026-12-01T12:52:33.305107+00:00"
     },
     {
       "message_id": "<d09b14a2b2824aaa6b276502e97c9fa8c5cc8a26989bf13e730bd91084dc55ac@gmail.com>",
