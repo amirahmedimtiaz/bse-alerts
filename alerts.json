@@ -8327,8 +8327,8 @@
       "company_key": "NSE:ALPEXSOLAR",
       "discovered_at": "2026-12-04T12:26:41.562767+00:00",
       "news_id": "106878748",
-      "payload": "{\"symbol\": \"ALPEXSOLAR\", \"desc\": \"Bagging/Receiving of orders/contracts\", \"dt\": \"04-Dec-2026 12:56:41\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_04122026125618_awarding_of_order_from_MSEDCL1.pdf\", \"sm_name\": \"Alpex Solar Limited\", \"sm_isin\": null, \"an_dt\": \"04-Dec-2026 12:56:41\", \"sort_date\": \"2026-12-04 12:56:41\", \"seq_id\": \"106878748\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Alpex Solar Limited has informed the Exchange about Bagging/Receiving of orders of Solar Water Pumps from Maharashtra State Electricity Distribution Co. Ltd. ( MSEDCL )\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"-\", \"difference\": \"-\", \"fileSize\": \"512.58 KB\", \"attFileSize\": \"512.58 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/ALPEXSOLAR_04122026125618_awarding_of_order_from_MSEDCL1.mp3\", \"voiceSummary\": \"Alpex Solar Limited received an order from Maharashtra State Electricity Distribution Co. Ltd. for the supply of 2,800 Solar Water Pumps. The order value is approximately Rs. 60 Crores, excluding applicable taxes. This contract is under the Magel Tyala Saur Krushi Pump Yojana or PM Kusum B Scheme. The project is domestic in nature and classified as a commercial order. Execution is scheduled to be completed within 60 days from the date of issuance of the work order. Neither the promoter group nor group companies have any interest in the entity awarding the order. The transaction does not fall within related party transactions.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/ALPEXSOLAR/Alpex-Solar-Limited\", \"_subject\": \"Bagging/Receiving of orders/contracts\", \"_published\": \"2026-12-04 12:56:41\", \"_category\": \"Bagging/Receiving of orders/contracts\", \"_headline\": \"Alpex Solar Limited has informed the Exchange about Bagging/Receiving of orders of Solar Water Pumps from Maharashtra State Electricity Distribution Co. Ltd. ( MSEDCL )\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_04122026125618_awarding_of_order_from_MSEDCL1.pdf\", \"_id\": \"106878748\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:APS",
@@ -9069,8 +9069,8 @@
       "company_key": "NSE:TBI",
       "discovered_at": "2026-12-04T12:26:48.040488+00:00",
       "news_id": "106878997",
-      "payload": "{\"symbol\": \"TBI\", \"desc\": \"Credit Rating- Revision\", \"dt\": \"04-Dec-2026 17:22:47\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/TBICORN_04122026172227_TBI_Credit_Rating_30.pdf\", \"sm_name\": \"TBI Corn Limited\", \"sm_isin\": null, \"an_dt\": \"04-Dec-2026 17:22:47\", \"sort_date\": \"2026-12-04 17:22:47\", \"seq_id\": \"106878997\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"TBI Corn Limited has informed the Exchange about Credit Rating- Revision\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"-\", \"difference\": \"-\", \"fileSize\": \"339.49 KB\", \"attFileSize\": \"339.49 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/TBICORN_04122026172227_TBI_Credit_Rating_30.mp3\", \"voiceSummary\": \"TBI Corn Limited has disclosed that Crisil Ratings Limited upgraded its long-term bank facilities credit rating to Crisil BBB/Stable from Crisil BBB-/Stable. The upgrade applies to facilities amounting to Rs. 87 Crores. The intimation was received through a communication dated 03rd November, 2026. The company filed this disclosure under Regulation 30 of SEBI Listing Regulations on November 04, 2026. The information is available on the company website.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"TBI Corn Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/TBI/TBI-Corn-Limited\", \"_subject\": \"Credit Rating- Revision\", \"_published\": \"2026-12-04 17:22:47\", \"_category\": \"Credit Rating- Revision\", \"_headline\": \"TBI Corn Limited has informed the Exchange about Credit Rating- Revision\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/TBICORN_04122026172227_TBI_Credit_Rating_30.pdf\", \"_id\": \"106878997\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VIVIANA",
@@ -10448,15 +10448,15 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-04T12:26:40.943500+00:00",
       "news_id": "106878000",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Action(s) taken or orders passed\", \"dt\": \"03-Dec-2026 18:33:57\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_03122026183333_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"03-Dec-2026 18:33:57\", \"sort_date\": \"2026-12-03 18:33:57\", \"seq_id\": \"106878000\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange about Action(s) taken or orders passed\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"-\", \"difference\": \"-\", \"fileSize\": \"689.78 KB\", \"attFileSize\": \"689.78 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_03122026183333_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited disclosed a final order dated December 1, 2026, from the Securities Appellate Tribunal in Appeal No. 550 of 2024. The Tribunal ordered SEBI to refund Rs. 3,15,00,000 deposited by appellant Vikas Garg, along with accrued interest, within three weeks from December 1, 2026. The stay on the impugned SEBI order continues until six weeks after SEBI passes its final order on the show cause notice. Garg has undertaken not to buy or sell securities until SEBI issues that final order. The appeal stands disposed of with no costs. The company stated the order has no bearing on its operations as it concerns Garg in his personal capacity.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Action(s) taken or orders passed\", \"_published\": \"2026-12-03 18:33:57\", \"_category\": \"Action(s) taken or orders passed\", \"_headline\": \"V Marc India Limited has informed the Exchange about Action(s) taken or orders passed\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_03122026183333_VIL.pdf\", \"_id\": \"106878000\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-04T12:26:40.943672+00:00",
       "news_id": "106878014",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Action(s) taken or orders passed\", \"dt\": \"03-Dec-2026 18:43:22\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_03122026184314_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"03-Dec-2026 18:43:22\", \"sort_date\": \"2026-12-03 18:43:22\", \"seq_id\": \"106878014\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange about Action(s) taken or orders passed-SETTLEMENT ORDER dated December 03, 2026 passed by the Securities and Exchange Board of India (SEBI)\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"-\", \"difference\": \"-\", \"fileSize\": \"377.03 KB\", \"attFileSize\": \"377.03 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_03122026184314_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited disclosed a SEBI Settlement Order dated December 03, 2026, regarding alleged irregularities in its IPO. The proceedings, initiated via a Show Cause Notice dated December 19, 2025, were disposed of without admitting or denying the findings. The Company paid a settlement amount of Rs. 55,90,000/-, and Promoter and Managing Director Mr. Vikas Garg paid Rs. 43,00,000/- in his individual capacity. An amount of Rs. 7,35,75,616.44, comprising Rs. 4.77 crore plus interest at 12% per annum, was remitted to the Company. The order cites alleged violations of Section 12A of the SEBI Act, 1992, and other regulations. The company states there is no impact on its operations or other activities. The order was received on 03.12.2026.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Action(s) taken or orders passed\", \"_published\": \"2026-12-03 18:43:22\", \"_category\": \"Action(s) taken or orders passed\", \"_headline\": \"V Marc India Limited has informed the Exchange about Action(s) taken or orders passed-SETTLEMENT ORDER dated December 03, 2026 passed by the Securities and Exchange Board of India (SEBI)\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_03122026184314_VIL.pdf\", \"_id\": \"106878014\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -10721,8 +10721,8 @@
       "sent_at": "2026-12-03T11:35:29.321432+00:00"
     },
     {
-      "message_id": "<90da3d9f8b9d923139b37538875f11dd0e5e43c11f6014533287db3da695e7df@gmail.com>",
-      "sent_at": "2026-12-02T11:53:38.604598+00:00"
+      "message_id": "<6d6c14f43639e13bf9584b57e65036e7e135bdf4104beab57448f3e19f2e8655@gmail.com>",
+      "sent_at": "2026-12-04T12:26:56.741128+00:00"
     },
     {
       "message_id": "<a3b2300a33e87711651346fcfae7204714d05a2a0c2496437955ee2ce751c936@gmail.com>",
@@ -10739,10 +10739,6 @@
     {
       "message_id": "<cb2ce26f3f355c2ef79fd77dc901fa229b856e1a14de2adc6cb6cee27c96697d@gmail.com>",
       "sent_at": "2026-12-04T08:06:43.491578+00:00"
-    },
-    {
-      "message_id": "<d09b14a2b2824aaa6b276502e97c9fa8c5cc8a26989bf13e730bd91084dc55ac@gmail.com>",
-      "sent_at": "2026-12-02T12:13:36.717820+00:00"
     },
     {
       "message_id": "<d1cb1262d8519f5283064ed75cbecd1af962ba3b2e507ca01e7b1d76bb919b22@gmail.com>",
