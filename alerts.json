@@ -7592,8 +7592,8 @@
       "company_key": "544862",
       "discovered_at": "2026-12-04T08:01:28.669571+00:00",
       "news_id": "63fc116b-19e8-40a0-a742-ef72c6e7f8fb",
-      "payload": "{\"NEWSID\": \"63fc116b-19e8-40a0-a742-ef72c6e7f8fb\", \"SCRIP_CD\": 544862, \"XML_NAME\": \"ANN_544862_63FC116B-19E8-40A0-A742-EF72C6E7F8FB\", \"NEWSSUB\": \"Announcement Under Regulation 30 - Volume Movement Clarification\", \"DT_TM\": \"2026-12-04T13:28:34.48\", \"NEWS_DT\": \"2026-12-04T13:28:34.48\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"5dc3e6fa-c729-4f72-928c-5dc84f1295e2.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Clarification in reference to the Stock Exchange email in respect of Significant increase in the volument of the securities of the Company\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/solex-energy-ltd/solex/544862/\", \"SLONGNAME\": \"Solex Energy Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-04T13:28:34\", \"DissemDT\": \"2026-12-04T13:28:34.48\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 264502, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Solex Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/solex-energy-ltd/solex/544862/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 - Volume Movement Clarification\", \"_published\": \"2026-12-04T13:28:34.48\", \"_category\": \"Company Update\", \"_headline\": \"Clarification in reference to the Stock Exchange email in respect of Significant increase in the volument of the securities of the Company\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/5dc3e6fa-c729-4f72-928c-5dc84f1295e2.pdf\", \"_id\": \"63fc116b-19e8-40a0-a742-ef72c6e7f8fb\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544862",
@@ -10557,6 +10557,10 @@
     {
       "message_id": "<49c196efa28b35f67d632f7d24ed75b5ff550d335f4f5086c79e9be4af8a7550@gmail.com>",
       "sent_at": "2026-12-03T12:35:29.736972+00:00"
+    },
+    {
+      "message_id": "<49edfcaa842402cd18235953c53eace7e4b583047fba0cfba9d3401a36e2c4f1@gmail.com>",
+      "sent_at": "2026-12-04T08:01:43.502041+00:00"
     },
     {
       "message_id": "<586c71216526558437545049a3941065fdeaa5f2c86a43fdef835ffc2038f554@gmail.com>",
