@@ -6269,8 +6269,8 @@
       "company_key": "544526",
       "discovered_at": "2026-12-04T13:31:43.607809+00:00",
       "news_id": "3e320ffe-f7b9-40b4-8b6c-053070df98f9",
-      "payload": "{\"NEWSID\": \"3e320ffe-f7b9-40b4-8b6c-053070df98f9\", \"SCRIP_CD\": 544526, \"XML_NAME\": \"ANN_544526_3E320FFE-F7B9-40B4-8B6C-053070DF98F9\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"DT_TM\": \"2026-12-04T18:57:50.103\", \"NEWS_DT\": \"2026-12-04T18:57:50.103\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"12acb56c-3871-477f-8f4e-26b205addbc9.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Receipt of Order\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/saatvik-green-energy-ltd/saatvikgl/544526/\", \"SLONGNAME\": \"Saatvik Green Energy Ltd\", \"AGENDA_ID\": 8, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-04T18:57:50\", \"DissemDT\": \"2026-12-04T18:57:50.103\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 249837, \"SUBCATNAME\": \"Award of Order / Receipt of Order\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Saatvik Green Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/saatvik-green-energy-ltd/saatvikgl/544526/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"_published\": \"2026-12-04T18:57:50.103\", \"_category\": \"Company Update\", \"_headline\": \"Receipt of Order\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/12acb56c-3871-477f-8f4e-26b205addbc9.pdf\", \"_id\": \"3e320ffe-f7b9-40b4-8b6c-053070df98f9\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544526",
@@ -10758,6 +10758,10 @@
     {
       "message_id": "<e94ae9e6b0f8d9246e7f475c69ebc44e14bc0e68b0000478a304e24bdaee9bf3@gmail.com>",
       "sent_at": "2026-12-04T07:01:43.260333+00:00"
+    },
+    {
+      "message_id": "<ea6c338bf628426bd5b8c873f982d27713b5d53d6bc50d3c97b1c92801574401@gmail.com>",
+      "sent_at": "2026-12-04T13:31:58.275842+00:00"
     },
     {
       "message_id": "<ee4b3871fae52c4180f9c079402184ceec4364a0c8b2997471ac7d0921592df8@gmail.com>",
