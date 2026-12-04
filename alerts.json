@@ -6927,8 +6927,8 @@
       "company_key": "544793",
       "discovered_at": "2026-12-04T08:06:18.294808+00:00",
       "news_id": "4e2a7fd7-b136-4049-9450-b155d97022ff",
-      "payload": "{\"NEWSID\": \"4e2a7fd7-b136-4049-9450-b155d97022ff\", \"SCRIP_CD\": 544793, \"XML_NAME\": \"ANN_544793_4E2A7FD7-B136-4049-9450-B155D97022FF\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-04T13:31:47.623\", \"NEWS_DT\": \"2026-12-04T13:31:47.623\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"896de520-5b3e-4194-a2c3-7e9781027c03.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Receipt of Purchase Order\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/\", \"SLONGNAME\": \"Susan Electricals India Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-04T13:31:47\", \"DissemDT\": \"2026-12-04T13:31:47.623\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 301389, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Susan Electricals India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-04T13:31:47.623\", \"_category\": \"Others\", \"_headline\": \"Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Receipt of Purchase Order\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/896de520-5b3e-4194-a2c3-7e9781027c03.pdf\", \"_id\": \"4e2a7fd7-b136-4049-9450-b155d97022ff\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544793",
@@ -10588,6 +10588,10 @@
     {
       "message_id": "<b490bfaa7a4985cd8fdb29582286c4b0d65939c6fe1efb2998ae7d671ae90986@gmail.com>",
       "sent_at": "2026-12-03T08:45:10.099668+00:00"
+    },
+    {
+      "message_id": "<cb2ce26f3f355c2ef79fd77dc901fa229b856e1a14de2adc6cb6cee27c96697d@gmail.com>",
+      "sent_at": "2026-12-04T08:06:43.491578+00:00"
     },
     {
       "message_id": "<d09b14a2b2824aaa6b276502e97c9fa8c5cc8a26989bf13e730bd91084dc55ac@gmail.com>",
