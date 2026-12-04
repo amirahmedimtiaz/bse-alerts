@@ -1,10 +1,10 @@
 {
   "VIVIANA": {
     "armed": true,
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_notified": false,
     "last_checked": "2026-12-03 09:17 IST",
-    "last_error": "2026-12-03 18:10 IST: NSE request failed for VIVIANA: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/NextApi/apiClient/GetQuoteApi?functionName=getSymbolData&marketType=N&series=EQ&symbol=VIVIANA",
+    "last_error": "2026-12-04 10:17 IST: NSE request failed for VIVIANA: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/NextApi/apiClient/GetQuoteApi?functionName=getSymbolData&marketType=N&series=EQ&symbol=VIVIANA",
     "last_pe": 11.264,
     "last_price": 688.45,
     "setup_confirmed": true,
