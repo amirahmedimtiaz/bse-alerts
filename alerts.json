@@ -6640,8 +6640,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-05T05:27:40.489484+00:00",
       "news_id": "2025cbd3-e7b0-4b93-998b-2b0644dbcaf5",
-      "payload": "{\"NEWSID\": \"2025cbd3-e7b0-4b93-998b-2b0644dbcaf5\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_2025CBD3-E7B0-4B93-998B-2B0644DBCAF5\", \"NEWSSUB\": \"Disclosures under Reg. 10(5) in respect of acquisition under Reg. 10(1)(a) of SEBI (SAST) Regulations, 2011\", \"DT_TM\": \"2026-12-05T10:56:44.87\", \"NEWS_DT\": \"2026-12-05T10:56:44.87\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"2025CBD3_E7B0_4B93_998B_2B0644DBCAF5_105640.pdf\", \"MORE\": \"The Exchange has received the disclosure under Regulation 10(5) in respect of acquisition under Regulation 10(1)(a) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Shiv Kumar Garg\", \"HEADLINE\": \"The Exchange has received the disclosure under Regulation 10(5) in respect of acquisition under Regulation 10(1)(a) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 53, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-05T10:56:44.87\", \"TimeDiff\": null, \"Fld_Attachsize\": 842283, \"SUBCATNAME\": \"Disclosures under Reg. 10(5) in respect of acquisition under Reg. 10(1)(a) of SEBI (SAST) Reg. 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Disclosures under Reg. 10(5) in respect of acquisition under Reg. 10(1)(a) of SEBI (SAST) Regulations, 2011\", \"_published\": \"2026-12-05T10:56:44.87\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received the disclosure under Regulation 10(5) in respect of acquisition under Regulation 10(1)(a) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/2025CBD3_E7B0_4B93_998B_2B0644DBCAF5_105640.pdf\", \"_id\": \"2025cbd3-e7b0-4b93-998b-2b0644dbcaf5\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -10744,6 +10744,10 @@
     {
       "message_id": "<586c71216526558437545049a3941065fdeaa5f2c86a43fdef835ffc2038f554@gmail.com>",
       "sent_at": "2026-12-03T11:35:29.321432+00:00"
+    },
+    {
+      "message_id": "<62c7148a91243f8e5403b3f7e8f1a69ad405bb3b7ad4138eeb7b4ef28aa2e608@gmail.com>",
+      "sent_at": "2026-12-05T05:27:56.248174+00:00"
     },
     {
       "message_id": "<6d6c14f43639e13bf9584b57e65036e7e135bdf4104beab57448f3e19f2e8655@gmail.com>",
