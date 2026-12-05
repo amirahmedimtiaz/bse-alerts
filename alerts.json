@@ -4106,8 +4106,8 @@
       "company_key": "542652",
       "discovered_at": "2026-12-05T12:58:10.741842+00:00",
       "news_id": "e3f31d64-2a44-4b1b-9a8b-79c106d27d6d",
-      "payload": "{\"NEWSID\": \"e3f31d64-2a44-4b1b-9a8b-79c106d27d6d\", \"SCRIP_CD\": 542652, \"XML_NAME\": \"ANN_542652_E3F31D64-2A44-4B1B-9A8B-79C106D27D6D\", \"NEWSSUB\": \"Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation\", \"DT_TM\": \"2026-12-05T18:23:37.613\", \"NEWS_DT\": \"2026-12-05T18:23:37.613\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"e4e93bb2-196f-45ab-843d-118787ff7080.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Institutional Analyst(s)/Investor(s) meet\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/polycab-india-ltd/polycab/542652/\", \"SLONGNAME\": \"Polycab India Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-05T18:23:37\", \"DissemDT\": \"2026-12-05T18:23:37.613\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 282405, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Polycab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/polycab-india-ltd/polycab/542652/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation\", \"_published\": \"2026-12-05T18:23:37.613\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of Institutional Analyst(s)/Investor(s) meet\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4e93bb2-196f-45ab-843d-118787ff7080.pdf\", \"_id\": \"e3f31d64-2a44-4b1b-9a8b-79c106d27d6d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "542652",
@@ -5989,8 +5989,8 @@
       "company_key": "544488",
       "discovered_at": "2026-12-05T12:58:19.802727+00:00",
       "news_id": "f010532e-58c8-442e-a1e3-83149fded227",
-      "payload": "{\"NEWSID\": \"f010532e-58c8-442e-a1e3-83149fded227\", \"SCRIP_CD\": 544488, \"XML_NAME\": \"ANN_544488_F010532E-58C8-442E-A1E3-83149FDED227\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS\", \"DT_TM\": \"2026-12-05T18:24:16.32\", \"NEWS_DT\": \"2026-12-05T18:24:16.32\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"580d0426-a4bf-4481-a485-3012e75a8567.pdf\", \"MORE\": \"Please find enclosed the intimation for allotment of equity shares in lieu of exercise of Employee Stock Options granted to eligible employees of the Company in terms of \\\"Vikram Solar Employee Stock Option Plan 2021\\\"\", \"HEADLINE\": \"Please find enclosed the intimation for allotment of equity shares in lieu of exercise of Employee Stock Options granted to eligible employees of the Company in terms of \\\"Vikram Solar Employee ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/vikram-solar-ltd/vikramsolr/544488/\", \"SLONGNAME\": \"Vikram Solar Ltd\", \"AGENDA_ID\": 115, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-05T18:24:16\", \"DissemDT\": \"2026-12-05T18:24:16.32\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 267664, \"SUBCATNAME\": \"Allotment of ESOP / ESPS\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Vikram Solar Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/vikram-solar-ltd/vikramsolr/544488/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS\", \"_published\": \"2026-12-05T18:24:16.32\", \"_category\": \"Company Update\", \"_headline\": \"Please find enclosed the intimation for allotment of equity shares in lieu of exercise of Employee Stock Options granted to eligible employees of the Company in terms of \\\"Vikram Solar Employee ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/580d0426-a4bf-4481-a485-3012e75a8567.pdf\", \"_id\": \"f010532e-58c8-442e-a1e3-83149fded227\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544488",
@@ -10731,14 +10731,6 @@
   ],
   "deliveries": [
     {
-      "message_id": "<0e4c8fe36bb35127516254e7d6505579a6f3afb902aad5bbf0b13bd5c2804c00@gmail.com>",
-      "sent_at": "2026-12-03T08:20:10.023781+00:00"
-    },
-    {
-      "message_id": "<14b4cc80e01d65ddd7b7ba93b3a1569f122032120bfec7ee67ec482c52b7d55a@gmail.com>",
-      "sent_at": "2026-12-03T12:30:29.559976+00:00"
-    },
-    {
       "message_id": "<189eedf8291290a895c3bdee0c99cdb56432d892922af8423ee1d2cf8eaecf05@gmail.com>",
       "sent_at": "2026-12-04T06:31:42.603974+00:00"
     },
@@ -10751,20 +10743,8 @@
       "sent_at": "2026-12-04T10:27:01.018787+00:00"
     },
     {
-      "message_id": "<46c199f7d85cbd2576c4b9f362665416cd2a6e6bf5741bf82aa47ce792b09394@gmail.com>",
-      "sent_at": "2026-12-03T10:05:25.794986+00:00"
-    },
-    {
-      "message_id": "<49c196efa28b35f67d632f7d24ed75b5ff550d335f4f5086c79e9be4af8a7550@gmail.com>",
-      "sent_at": "2026-12-03T12:35:29.736972+00:00"
-    },
-    {
       "message_id": "<49edfcaa842402cd18235953c53eace7e4b583047fba0cfba9d3401a36e2c4f1@gmail.com>",
       "sent_at": "2026-12-04T08:01:43.502041+00:00"
-    },
-    {
-      "message_id": "<586c71216526558437545049a3941065fdeaa5f2c86a43fdef835ffc2038f554@gmail.com>",
-      "sent_at": "2026-12-03T11:35:29.321432+00:00"
     },
     {
       "message_id": "<62c7148a91243f8e5403b3f7e8f1a69ad405bb3b7ad4138eeb7b4ef28aa2e608@gmail.com>",
@@ -10773,14 +10753,6 @@
     {
       "message_id": "<6d6c14f43639e13bf9584b57e65036e7e135bdf4104beab57448f3e19f2e8655@gmail.com>",
       "sent_at": "2026-12-04T12:26:56.741128+00:00"
-    },
-    {
-      "message_id": "<a3b2300a33e87711651346fcfae7204714d05a2a0c2496437955ee2ce751c936@gmail.com>",
-      "sent_at": "2026-12-03T12:40:30.245881+00:00"
-    },
-    {
-      "message_id": "<b490bfaa7a4985cd8fdb29582286c4b0d65939c6fe1efb2998ae7d671ae90986@gmail.com>",
-      "sent_at": "2026-12-03T08:45:10.099668+00:00"
     },
     {
       "message_id": "<b54c4ce58a5b6b264339f3791d1e1d1515b9c3994afb355b1728457d82398c2b@gmail.com>",
@@ -10811,8 +10783,8 @@
       "sent_at": "2026-12-04T13:31:58.275842+00:00"
     },
     {
-      "message_id": "<ee4b3871fae52c4180f9c079402184ceec4364a0c8b2997471ac7d0921592df8@gmail.com>",
-      "sent_at": "2026-12-03T10:50:26.005692+00:00"
+      "message_id": "<ebc5b9f99895b60d5a144a355f1df16d9784518dcf73607c17e2aa13615806d4@gmail.com>",
+      "sent_at": "2026-12-05T12:58:32.387884+00:00"
     },
     {
       "message_id": "<fc48eae7fb6c722de0fe44cb0b7a37a0a8b4982989521ec6769d8a1fb1243070@gmail.com>",
