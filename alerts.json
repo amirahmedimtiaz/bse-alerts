@@ -1173,8 +1173,8 @@
       "company_key": "517498",
       "discovered_at": "2026-12-07T06:10:33.755732+00:00",
       "news_id": "b838c4a4-1ec7-426c-8742-9e0856f8bdb1",
-      "payload": "{\"NEWSID\": \"b838c4a4-1ec7-426c-8742-9e0856f8bdb1\", \"SCRIP_CD\": 517498, \"XML_NAME\": \"ANN_517498_B838C4A4-1EC7-426C-8742-9E0856F8BDB1\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"DT_TM\": \"2026-12-07T11:39:33.79\", \"NEWS_DT\": \"2026-12-07T11:39:33.79\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"f9a3e6cc-d3b8-4130-9b62-8b071ec4337b.pdf\", \"MORE\": \"\", \"HEADLINE\": \"We would like to inform that Websol Powe Infra Private Limited has been incorporated as a wholly-owned subsidiary of the company.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/\", \"SLONGNAME\": \"Websol Energy System Ltd\", \"AGENDA_ID\": 2, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-07T11:39:33\", \"DissemDT\": \"2026-12-07T11:39:33.79\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 557187, \"SUBCATNAME\": \"Acquisition\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Websol Energy System Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"_published\": \"2026-12-07T11:39:33.79\", \"_category\": \"Company Update\", \"_headline\": \"We would like to inform that Websol Powe Infra Private Limited has been incorporated as a wholly-owned subsidiary of the company.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/f9a3e6cc-d3b8-4130-9b62-8b071ec4337b.pdf\", \"_id\": \"b838c4a4-1ec7-426c-8742-9e0856f8bdb1\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "517498",
@@ -10738,64 +10738,12 @@
   ],
   "deliveries": [
     {
-      "message_id": "<189eedf8291290a895c3bdee0c99cdb56432d892922af8423ee1d2cf8eaecf05@gmail.com>",
-      "sent_at": "2026-12-04T06:31:42.603974+00:00"
-    },
-    {
-      "message_id": "<1e521943776866af3fd44cc3af7bd00641543779f4000a652ada547a044fd3fe@gmail.com>",
-      "sent_at": "2026-12-04T13:36:57.462811+00:00"
-    },
-    {
-      "message_id": "<245a51ccf923171e5f5e676b68b25da12a144460fba1b0042380e9c83654ef83@gmail.com>",
-      "sent_at": "2026-12-04T10:27:01.018787+00:00"
-    },
-    {
-      "message_id": "<49edfcaa842402cd18235953c53eace7e4b583047fba0cfba9d3401a36e2c4f1@gmail.com>",
-      "sent_at": "2026-12-04T08:01:43.502041+00:00"
-    },
-    {
-      "message_id": "<62c7148a91243f8e5403b3f7e8f1a69ad405bb3b7ad4138eeb7b4ef28aa2e608@gmail.com>",
-      "sent_at": "2026-12-05T05:27:56.248174+00:00"
-    },
-    {
-      "message_id": "<6d6c14f43639e13bf9584b57e65036e7e135bdf4104beab57448f3e19f2e8655@gmail.com>",
-      "sent_at": "2026-12-04T12:26:56.741128+00:00"
-    },
-    {
-      "message_id": "<b54c4ce58a5b6b264339f3791d1e1d1515b9c3994afb355b1728457d82398c2b@gmail.com>",
-      "sent_at": "2026-12-04T10:37:00.555316+00:00"
-    },
-    {
-      "message_id": "<bbb3b2aca66ed0b058b914421e070dd87f9faaaeed12b9a2cb7028c7869ef6a4@gmail.com>",
-      "sent_at": "2026-12-05T06:02:55.142512+00:00"
-    },
-    {
-      "message_id": "<cb2ce26f3f355c2ef79fd77dc901fa229b856e1a14de2adc6cb6cee27c96697d@gmail.com>",
-      "sent_at": "2026-12-04T08:06:43.491578+00:00"
-    },
-    {
-      "message_id": "<d1cb1262d8519f5283064ed75cbecd1af962ba3b2e507ca01e7b1d76bb919b22@gmail.com>",
-      "sent_at": "2026-12-04T11:37:00.226853+00:00"
-    },
-    {
-      "message_id": "<dc9bc26ccb6fa6f7dce8362c7540c41eafcf5a9d7b6333ac0b444597c17cda3a@gmail.com>",
-      "sent_at": "2026-12-04T08:56:43.256009+00:00"
-    },
-    {
-      "message_id": "<e94ae9e6b0f8d9246e7f475c69ebc44e14bc0e68b0000478a304e24bdaee9bf3@gmail.com>",
-      "sent_at": "2026-12-04T07:01:43.260333+00:00"
-    },
-    {
-      "message_id": "<ea6c338bf628426bd5b8c873f982d27713b5d53d6bc50d3c97b1c92801574401@gmail.com>",
-      "sent_at": "2026-12-04T13:31:58.275842+00:00"
+      "message_id": "<264e4f96a94f60d3ea6cc674809f42c2c49db7d34a5cca76c949130fd947145b@gmail.com>",
+      "sent_at": "2026-12-07T06:10:50.840311+00:00"
     },
     {
       "message_id": "<ebc5b9f99895b60d5a144a355f1df16d9784518dcf73607c17e2aa13615806d4@gmail.com>",
       "sent_at": "2026-12-05T12:58:32.387884+00:00"
-    },
-    {
-      "message_id": "<fc48eae7fb6c722de0fe44cb0b7a37a0a8b4982989521ec6769d8a1fb1243070@gmail.com>",
-      "sent_at": "2026-12-04T12:26:58.825295+00:00"
     }
   ],
   "metadata": [
