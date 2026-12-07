@@ -5716,8 +5716,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-07T12:50:58.808231+00:00",
       "news_id": "44eb99e9-9a1f-4ff9-a0e8-0af2f835a1e7",
-      "payload": "{\"NEWSID\": \"44eb99e9-9a1f-4ff9-a0e8-0af2f835a1e7\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_44EB99E9-9A1F-4FF9-A0E8-0AF2F835A1E7\", \"NEWSSUB\": \"Announcement Under Regulation 30 Of SEBI (LODR)\", \"DT_TM\": \"2026-12-07T18:18:10.303\", \"NEWS_DT\": \"2026-12-07T18:18:10.303\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"65cf0839-cd33-4a55-aa00-6ea7d51058f6.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Clarification under Regulation 30 of the SEBI (LODR) Regulations, 2015\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-07T18:18:10\", \"DissemDT\": \"2026-12-07T18:18:10.303\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 301101, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 Of SEBI (LODR)\", \"_published\": \"2026-12-07T18:18:10.303\", \"_category\": \"Company Update\", \"_headline\": \"Clarification under Regulation 30 of the SEBI (LODR) Regulations, 2015\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/65cf0839-cd33-4a55-aa00-6ea7d51058f6.pdf\", \"_id\": \"44eb99e9-9a1f-4ff9-a0e8-0af2f835a1e7\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -10812,6 +10812,10 @@
     {
       "message_id": "<7a9391d5907ab965acaee0687e0c5aeb76bf0ded64798d003f8edd600dc2f86e@gmail.com>",
       "sent_at": "2026-12-07T10:06:05.740634+00:00"
+    },
+    {
+      "message_id": "<8328b20bacb12bba890ea45479dc789270ff811daf5f41f225a73b646d7eba24@gmail.com>",
+      "sent_at": "2026-12-07T12:51:05.780767+00:00"
     },
     {
       "message_id": "<ab436dc62f260b889923d6fda90a9d1ab08b7d2813d3e15bb0f15ec31b64bf26@gmail.com>",
