@@ -8873,8 +8873,8 @@
       "company_key": "NSE:GGBL",
       "discovered_at": "2026-12-07T10:05:52.960191+00:00",
       "news_id": "106880279",
-      "payload": "{\"symbol\": \"GGBL\", \"desc\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"dt\": \"07-Dec-2026 15:34:01\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/GANESH_07122026152958_Transcript_of_Earning_Call_30092026.pdf\", \"sm_name\": \"Ganesh Green Bharat Limited\", \"sm_isin\": null, \"an_dt\": \"07-Dec-2026 15:34:01\", \"sort_date\": \"2026-12-07 15:34:01\", \"seq_id\": \"106880279\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Ganesh Green Bharat Limited has informed the Exchange about Transcript\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"07-Dec-2026 15:34:02\", \"difference\": \"00:00:01\", \"fileSize\": \"680.23 KB\", \"attFileSize\": \"680.23 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/GANESH_07122026152958_Transcript_of_Earning_Call_30092026.mp3\", \"voiceSummary\": \"Ganesh Green Bharat Limited held its H1 FY27 conference call on 02.12.2026. The company has commenced a 1.1-gigawatt battery energy storage system project. It is awaiting an order for a Coal India tender worth INR 450 crore. The order book is expected to reach INR 2,500 to INR 2,700 crore. Management targets revenue of INR 1,700 to INR 2,000 crore over the next one and a half years. The company secured an NTPC order for INR 350 crore in maintenance over 15 years. It is also pursuing projects in Africa, including Ghana, Zimbabwe, and Zambia. The firm focuses on PSU and Navratna clients. No capital expenditure has been incurred for the BESS segment yet. Project finance is being arranged from multiple banks.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Ganesh Green Bharat Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/GGBL/Ganesh-Green-Bharat-Limited\", \"_subject\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_published\": \"2026-12-07 15:34:01\", \"_category\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_headline\": \"Ganesh Green Bharat Limited has informed the Exchange about Transcript\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/GANESH_07122026152958_Transcript_of_Earning_Call_30092026.pdf\", \"_id\": \"106880279\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:PROPSHOP",
@@ -10772,6 +10772,10 @@
     {
       "message_id": "<443fd21336c98c21b9476556c5a6ba8c21d5dd3148e6cc95939fe1e3261410ea@gmail.com>",
       "sent_at": "2026-12-07T09:16:06.086496+00:00"
+    },
+    {
+      "message_id": "<7a9391d5907ab965acaee0687e0c5aeb76bf0ded64798d003f8edd600dc2f86e@gmail.com>",
+      "sent_at": "2026-12-07T10:06:05.740634+00:00"
     },
     {
       "message_id": "<ab436dc62f260b889923d6fda90a9d1ab08b7d2813d3e15bb0f15ec31b64bf26@gmail.com>",
