@@ -4617,8 +4617,8 @@
       "company_key": "543981",
       "discovered_at": "2026-12-07T09:15:47.704957+00:00",
       "news_id": "491d6f44-9f8f-4dd6-9347-a38d526ea861",
-      "payload": "{\"NEWSID\": \"491d6f44-9f8f-4dd6-9347-a38d526ea861\", \"SCRIP_CD\": 543981, \"XML_NAME\": \"ANN_543981_491D6F44-9F8F-4DD6-9347-A38D526EA861\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"DT_TM\": \"2026-12-07T14:43:21.76\", \"NEWS_DT\": \"2026-12-07T14:43:21.76\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"7ab39d9f-9134-49ad-8854-4864ba3d123e.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith intimation regarding the Analysts/Investors meeting to be held on 10 December 2026.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/r-r-kabel-ltd/rrkabel/543981/\", \"SLONGNAME\": \"R R Kabel Ltd\", \"AGENDA_ID\": 80, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-07T14:43:21\", \"DissemDT\": \"2026-12-07T14:43:21.76\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 744951, \"SUBCATNAME\": \"Analyst / Investor Meet\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"R R Kabel Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/r-r-kabel-ltd/rrkabel/543981/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"_published\": \"2026-12-07T14:43:21.76\", \"_category\": \"Company Update\", \"_headline\": \"Enclosed herewith intimation regarding the Analysts/Investors meeting to be held on 10 December 2026.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/7ab39d9f-9134-49ad-8854-4864ba3d123e.pdf\", \"_id\": \"491d6f44-9f8f-4dd6-9347-a38d526ea861\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543981",
@@ -10754,6 +10754,10 @@
     {
       "message_id": "<264e4f96a94f60d3ea6cc674809f42c2c49db7d34a5cca76c949130fd947145b@gmail.com>",
       "sent_at": "2026-12-07T06:10:50.840311+00:00"
+    },
+    {
+      "message_id": "<443fd21336c98c21b9476556c5a6ba8c21d5dd3148e6cc95939fe1e3261410ea@gmail.com>",
+      "sent_at": "2026-12-07T09:16:06.086496+00:00"
     },
     {
       "message_id": "<ab436dc62f260b889923d6fda90a9d1ab08b7d2813d3e15bb0f15ec31b64bf26@gmail.com>",
