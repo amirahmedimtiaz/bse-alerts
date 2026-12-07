@@ -6633,8 +6633,8 @@
       "company_key": "544608",
       "discovered_at": "2026-12-07T12:05:44.783509+00:00",
       "news_id": "da4f8e47-4535-4394-90bd-dd80537afa9e",
-      "payload": "{\"NEWSID\": \"da4f8e47-4535-4394-90bd-dd80537afa9e\", \"SCRIP_CD\": 544608, \"XML_NAME\": \"ANN_544608_DA4F8E47-4535-4394-90BD-DD80537AFA9E\", \"NEWSSUB\": \"Business Update On Investment By Material Subsidiary In Captive Solar Power Project\", \"DT_TM\": \"2026-12-07T17:31:28.92\", \"NEWS_DT\": \"2026-12-07T17:31:28.92\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"162e0036-bec0-4287-9610-9b3c8c0d6280.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Find the attached business update that a material subsidiary of the Company has entered in to Power Purchase Agreement for procurement of renewable power the captive arrangement.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608/\", \"SLONGNAME\": \"Emmvee Photovoltaic Power Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-07T17:31:28\", \"DissemDT\": \"2026-12-07T17:31:28.92\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3431561, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Emmvee Photovoltaic Power Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608\", \"_subject\": \"Business Update On Investment By Material Subsidiary In Captive Solar Power Project\", \"_published\": \"2026-12-07T17:31:28.92\", \"_category\": \"Company Update\", \"_headline\": \"Find the attached business update that a material subsidiary of the Company has entered in to Power Purchase Agreement for procurement of renewable power the captive arrangement.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/162e0036-bec0-4287-9610-9b3c8c0d6280.pdf\", \"_id\": \"da4f8e47-4535-4394-90bd-dd80537afa9e\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544608",
@@ -10809,6 +10809,10 @@
     {
       "message_id": "<ab436dc62f260b889923d6fda90a9d1ab08b7d2813d3e15bb0f15ec31b64bf26@gmail.com>",
       "sent_at": "2026-12-07T08:10:49.382715+00:00"
+    },
+    {
+      "message_id": "<bc14da841a5e3c2adc5c9f7362119afac9a3a96bdaf3dcc10c079514f9f5b5f7@gmail.com>",
+      "sent_at": "2026-12-07T12:06:06.982539+00:00"
     },
     {
       "message_id": "<ebc5b9f99895b60d5a144a355f1df16d9784518dcf73607c17e2aa13615806d4@gmail.com>",
