@@ -6591,8 +6591,8 @@
       "company_key": "544608",
       "discovered_at": "2026-12-08T11:02:09.077721+00:00",
       "news_id": "689fc652-bc96-482c-8712-22675070928c",
-      "payload": "{\"NEWSID\": \"689fc652-bc96-482c-8712-22675070928c\", \"SCRIP_CD\": 544608, \"XML_NAME\": \"ANN_544608_689FC652-BC96-482C-8712-22675070928C\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"DT_TM\": \"2026-12-08T16:29:19.417\", \"NEWS_DT\": \"2026-12-08T16:29:19.417\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"fb6df644-d85f-4d0b-8025-d2e3ddb2c906.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 regarding scheduled investor meet on December 15, 2026.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608/\", \"SLONGNAME\": \"Emmvee Photovoltaic Power Ltd\", \"AGENDA_ID\": 80, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-08T16:29:19\", \"DissemDT\": \"2026-12-08T16:29:19.417\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3494684, \"SUBCATNAME\": \"Analyst / Investor Meet\", \"BSENEWSID\": \"689fc652-bc96-482c-8712-22675070928c\", \"INVESTOR_PRESENTATION\": null, \"RECORDID\": 15091777, \"DataInsDate\": \"2026-12-08T16:29:19.38\", \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Emmvee Photovoltaic Power Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"_published\": \"2026-12-08T16:29:19.417\", \"_category\": \"Company Update\", \"_headline\": \"Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 regarding scheduled investor meet on December 15, 2026.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/fb6df644-d85f-4d0b-8025-d2e3ddb2c906.pdf\", \"_id\": \"689fc652-bc96-482c-8712-22675070928c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544608",
@@ -10814,6 +10814,10 @@
     {
       "message_id": "<2cab09a6aeffc600de50764efc8f41038a26cdb676c3520825aa5d6cadc79c14@gmail.com>",
       "sent_at": "2026-12-07T11:01:06.332578+00:00"
+    },
+    {
+      "message_id": "<3f833fe281994ea10da28853c905519a32cfc9c74c898968710a66dc5f2f7374@gmail.com>",
+      "sent_at": "2026-12-08T11:02:33.082728+00:00"
     },
     {
       "message_id": "<443fd21336c98c21b9476556c5a6ba8c21d5dd3148e6cc95939fe1e3261410ea@gmail.com>",
