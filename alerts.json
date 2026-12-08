@@ -4897,8 +4897,8 @@
       "company_key": "544238",
       "discovered_at": "2026-12-08T07:46:58.712423+00:00",
       "news_id": "2ffee7b1-f783-4c9f-95ce-9efdb190b014",
-      "payload": "{\"NEWSID\": \"2ffee7b1-f783-4c9f-95ce-9efdb190b014\", \"SCRIP_CD\": 544238, \"XML_NAME\": \"ANN_544238_2FFEE7B1-F783-4C9F-95CE-9EFDB190B014\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"DT_TM\": \"2026-12-08T13:13:37.693\", \"NEWS_DT\": \"2026-12-08T13:13:37.693\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"e1d4089d-fd26-41d4-98d6-b96042044346.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Premier Energies Limited has informed the Exchange about Credit Rating\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/premierene/544238/\", \"SLONGNAME\": \"Premier Energies Ltd\", \"AGENDA_ID\": 46, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-08T13:13:37\", \"DissemDT\": \"2026-12-08T13:13:37.693\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 950152, \"SUBCATNAME\": \"Credit Rating\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Premier Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/PREMIERENE/544238/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"_published\": \"2026-12-08T13:13:37.693\", \"_category\": \"Company Update\", \"_headline\": \"Premier Energies Limited has informed the Exchange about Credit Rating\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/e1d4089d-fd26-41d4-98d6-b96042044346.pdf\", \"_id\": \"2ffee7b1-f783-4c9f-95ce-9efdb190b014\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544238",
@@ -10821,6 +10821,10 @@
       "sent_at": "2026-12-07T10:06:05.740634+00:00"
     },
     {
+      "message_id": "<7b43dc440fd571fd5468fca448eb1ee201f8517e5064a7c2c86fdc83b8c54006@gmail.com>",
+      "sent_at": "2026-12-08T07:47:13.021673+00:00"
+    },
+    {
       "message_id": "<8328b20bacb12bba890ea45479dc789270ff811daf5f41f225a73b646d7eba24@gmail.com>",
       "sent_at": "2026-12-07T12:51:05.780767+00:00"
     },
@@ -10831,10 +10835,6 @@
     {
       "message_id": "<bc14da841a5e3c2adc5c9f7362119afac9a3a96bdaf3dcc10c079514f9f5b5f7@gmail.com>",
       "sent_at": "2026-12-07T12:06:06.982539+00:00"
-    },
-    {
-      "message_id": "<ebc5b9f99895b60d5a144a355f1df16d9784518dcf73607c17e2aa13615806d4@gmail.com>",
-      "sent_at": "2026-12-05T12:58:32.387884+00:00"
     },
     {
       "message_id": "<fe10e806a4c72df3276722cb466f81973fb8c6e419e6b8c649a9f61064b57e54@gmail.com>",
