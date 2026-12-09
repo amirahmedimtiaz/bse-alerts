@@ -2685,8 +2685,8 @@
       "company_key": "532374",
       "discovered_at": "2026-12-09T04:33:12.663048+00:00",
       "news_id": "4c037398-7169-4f49-90c0-2810000cccf2",
-      "payload": "{\"NEWSID\": \"4c037398-7169-4f49-90c0-2810000cccf2\", \"SCRIP_CD\": 532374, \"XML_NAME\": \"ANN_532374_4C037398-7169-4F49-90C0-2810000CCCF2\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-09T10:01:42.363\", \"NEWS_DT\": \"2026-12-09T10:01:42.363\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"f32dd227-b219-49cd-b5e9-e08cd28b8fee.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Press Release - Sterlite Technologies Limited (''STL'') launches ''Take Strides'' - positioning STL as the partner of choice for the next decade of AI-led infrastructure build.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/sterlite-technologies-ltd/stltech/532374/\", \"SLONGNAME\": \"Sterlite Technologies Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T10:01:42\", \"DissemDT\": \"2026-12-09T10:01:42.363\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 546293, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Sterlite Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/sterlite-technologies-ltd/stltech/532374/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-09T10:01:42.363\", \"_category\": \"Company Update\", \"_headline\": \"Press Release - Sterlite Technologies Limited (''STL'') launches ''Take Strides'' - positioning STL as the partner of choice for the next decade of AI-led infrastructure build.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/f32dd227-b219-49cd-b5e9-e08cd28b8fee.pdf\", \"_id\": \"4c037398-7169-4f49-90c0-2810000cccf2\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532374",
@@ -10859,6 +10859,10 @@
     {
       "message_id": "<7b43dc440fd571fd5468fca448eb1ee201f8517e5064a7c2c86fdc83b8c54006@gmail.com>",
       "sent_at": "2026-12-08T07:47:13.021673+00:00"
+    },
+    {
+      "message_id": "<7ff3086bb92cba95f9e93a446f18eb72c5b6164feb1c6000cf0427996c1038ed@gmail.com>",
+      "sent_at": "2026-12-09T04:33:30.929790+00:00"
     },
     {
       "message_id": "<8328b20bacb12bba890ea45479dc789270ff811daf5f41f225a73b646d7eba24@gmail.com>",
