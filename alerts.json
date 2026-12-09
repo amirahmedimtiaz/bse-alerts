@@ -10672,8 +10672,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-09T12:33:51.964146+00:00",
       "news_id": "106882822",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Resignation\", \"dt\": \"09-Dec-2026 18:01:13\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_09122026180105_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"09-Dec-2026 18:01:13\", \"sort_date\": \"2026-12-09 18:01:13\", \"seq_id\": \"106882822\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding Resignation of Mr. Deepak Prabhakar Tikle (DIN: 09756849) as Executive Director of the company w.e.f. closure of business hours of December 09, 2026.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"09-Dec-2026 18:01:15\", \"difference\": \"00:00:02\", \"fileSize\": \"1.71 MB\", \"attFileSize\": \"1.71 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_09122026180105_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited announced the resignation of Mr. Deepak Prabhakar Tikle, DIN 09756849, from Executive Director and Director roles effective 9th December 2026. The Board approved changing Mrs. Meenakshi Garg, DIN 05268233, to Executive Director and Whole-time Director for five years, with remuneration of Rs. 1,44,00,000 per annum. This appointment is subject to shareholder approval. The Board also approved appointing Ms. Vanshika Garg, DIN 12091248, as Additional Non-Executive Non-Independent Director, subject to shareholder approval. Board committees were reconstituted accordingly. A Postal Ballot Notice for remote e-voting on these appointments has been approved. CS Komal is appointed as Scrutinizer. Results are awaited pending the scrutinizer's report.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Resignation\", \"_published\": \"2026-12-09 18:01:13\", \"_category\": \"Resignation\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding Resignation of Mr. Deepak Prabhakar Tikle (DIN: 09756849) as Executive Director of the company w.e.f. closure of business hours of December 09, 2026.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_09122026180105_VIL.pdf\", \"_id\": \"106882822\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -10920,6 +10920,10 @@
     {
       "message_id": "<2cd2fb5b343fcc72d6cf96ebe554056c96ac5a87c3320280ef46c9207e4e4c70@gmail.com>",
       "sent_at": "2026-12-08T14:12:33.082534+00:00"
+    },
+    {
+      "message_id": "<3684e61ec74667729cddbc8fde865423099bcb8f078f4e9e84d20374af718f99@gmail.com>",
+      "sent_at": "2026-12-09T12:34:08.917936+00:00"
     },
     {
       "message_id": "<3c8e19bee5f68793cc87d9b21cf68f9bd0e08017f398f4e1cf3ef0393d6830d8@gmail.com>",
