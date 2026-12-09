@@ -634,8 +634,8 @@
       "company_key": "504212",
       "discovered_at": "2026-12-09T10:43:46.355901+00:00",
       "news_id": "c51047ab-af6d-435d-8eae-d9b7eed19293",
-      "payload": "{\"NEWSID\": \"c51047ab-af6d-435d-8eae-d9b7eed19293\", \"SCRIP_CD\": 504212, \"XML_NAME\": \"ANN_504212_C51047AB-AF6D-435D-8EAE-D9B7EED19293\", \"NEWSSUB\": \"Intimation Under Regulation 30 Of SEBI (LODR) Regulations, 2015 - ESG Rating\\r\\n\", \"DT_TM\": \"2026-12-09T16:13:29.687\", \"NEWS_DT\": \"2026-12-09T16:13:29.687\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"24c81104-2627-4a59-b8b2-febd86e654cc.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation under Regulation 30 of SEBI (LODR) Regulation, 2015 - ESG Rating\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/\", \"SLONGNAME\": \"Universal Cables Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T16:13:29\", \"DissemDT\": \"2026-12-09T16:13:29.687\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 424149, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Universal Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/corp-announcements\", \"_subject\": \"Intimation Under Regulation 30 Of SEBI (LODR) Regulations, 2015 - ESG Rating\\r\\n\", \"_published\": \"2026-12-09T16:13:29.687\", \"_category\": \"Company Update\", \"_headline\": \"Intimation under Regulation 30 of SEBI (LODR) Regulation, 2015 - ESG Rating\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/24c81104-2627-4a59-b8b2-febd86e654cc.pdf\", \"_id\": \"c51047ab-af6d-435d-8eae-d9b7eed19293\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "504212",
@@ -10870,10 +10870,6 @@
       "sent_at": "2026-12-07T11:26:05.688849+00:00"
     },
     {
-      "message_id": "<7a9391d5907ab965acaee0687e0c5aeb76bf0ded64798d003f8edd600dc2f86e@gmail.com>",
-      "sent_at": "2026-12-07T10:06:05.740634+00:00"
-    },
-    {
       "message_id": "<7b43dc440fd571fd5468fca448eb1ee201f8517e5064a7c2c86fdc83b8c54006@gmail.com>",
       "sent_at": "2026-12-08T07:47:13.021673+00:00"
     },
@@ -10898,8 +10894,8 @@
       "sent_at": "2026-12-08T13:07:33.272395+00:00"
     },
     {
-      "message_id": "<fe10e806a4c72df3276722cb466f81973fb8c6e419e6b8c649a9f61064b57e54@gmail.com>",
-      "sent_at": "2026-12-07T10:01:06.075146+00:00"
+      "message_id": "<f9f6ae4353a5d857c068b3c67b2cdaa52770cb2da6ad27a3dc568033ee8d5a6f@gmail.com>",
+      "sent_at": "2026-12-09T10:44:09.175376+00:00"
     }
   ],
   "metadata": [
