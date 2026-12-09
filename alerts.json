@@ -10658,15 +10658,15 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-09T12:28:51.468619+00:00",
       "news_id": "106882807",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Outcome of Board Meeting\", \"dt\": \"09-Dec-2026 17:53:49\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_09122026175338_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"09-Dec-2026 17:53:49\", \"sort_date\": \"2026-12-09 17:53:49\", \"seq_id\": \"106882807\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"09-Dec-2026 17:53:50\", \"difference\": \"00:00:01\", \"fileSize\": \"1.71 MB\", \"attFileSize\": \"1.71 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_09122026175338_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited announced the resignation of Mr. Deepak Prabhakar Tikle, DIN 09756849, from Executive Director and Director roles effective 9th December 2026. The Board approved changing Mrs. Meenakshi Garg, DIN 05268233, to Executive Director and Whole-time Director for five years, with remuneration of Rs. 1,44,00,000 per annum. This appointment is subject to shareholder approval. The Board also approved appointing Ms. Vanshika Garg, DIN 12091248, as Additional Non-Executive Non-Independent Director, subject to shareholder approval. Board committees were reconstituted accordingly. A Postal Ballot Notice for remote e-voting on these appointments has been approved. CS Komal is appointed as Scrutinizer. Results are awaited pending the scrutinizer's report.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Outcome of Board Meeting\", \"_published\": \"2026-12-09 17:53:49\", \"_category\": \"Outcome of Board Meeting\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_09122026175338_VIL.pdf\", \"_id\": \"106882807\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-09T12:28:51.468792+00:00",
       "news_id": "106882815",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Change in Director(s)\", \"dt\": \"09-Dec-2026 17:57:09\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_09122026175658_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"09-Dec-2026 17:57:09\", \"sort_date\": \"2026-12-09 17:57:09\", \"seq_id\": \"106882815\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding Change in Director(s) of the company.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"09-Dec-2026 17:57:10\", \"difference\": \"00:00:01\", \"fileSize\": \"1.71 MB\", \"attFileSize\": \"1.71 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_09122026175658_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited announced the resignation of Mr. Deepak Prabhakar Tikle, DIN 09756849, from Executive Director and Director roles effective 9th December 2026. The Board approved changing Mrs. Meenakshi Garg, DIN 05268233, to Executive Director and Whole-time Director for five years, with remuneration of Rs. 1,44,00,000 per annum. This appointment is subject to shareholder approval. The Board also approved appointing Ms. Vanshika Garg, DIN 12091248, as Additional Non-Executive Non-Independent Director, subject to shareholder approval. Board committees were reconstituted accordingly. A Postal Ballot Notice for remote e-voting on these appointments has been approved. CS Komal is appointed as Scrutinizer. Results are awaited pending the scrutinizer's report.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Change in Director(s)\", \"_published\": \"2026-12-09 17:57:09\", \"_category\": \"Change in Director(s)\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding Change in Director(s) of the company.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_09122026175658_VIL.pdf\", \"_id\": \"106882815\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -10945,6 +10945,10 @@
     {
       "message_id": "<d0b89d7a78719353b0bbb335b9a675a0f0ca6f97cd0419d537dbdd4d3fc6aa46@gmail.com>",
       "sent_at": "2026-12-08T13:07:33.272395+00:00"
+    },
+    {
+      "message_id": "<e801574af91ea4b19915cef4107d4788f4a9af56caadccccaa8e461315048d18@gmail.com>",
+      "sent_at": "2026-12-09T12:29:09.634591+00:00"
     },
     {
       "message_id": "<edcd3531c0163007bea781d74a15ab8790c509206a2aaed208ed45e75ad0b56a@gmail.com>",
