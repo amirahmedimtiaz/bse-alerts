@@ -6920,8 +6920,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-09T11:43:54.070260+00:00",
       "news_id": "d41dd9f6-e043-48b2-8005-bf4708f13e11",
-      "payload": "{\"NEWSID\": \"d41dd9f6-e043-48b2-8005-bf4708f13e11\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_D41DD9F6-E043-48B2-8005-BF4708F13E11\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"DT_TM\": \"2026-12-09T17:10:54.663\", \"NEWS_DT\": \"2026-12-09T17:10:54.663\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"4acb26ff-f653-40d4-bac5-ff350f33878c.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange about ESG Rating.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 46, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T17:10:54\", \"DissemDT\": \"2026-12-09T17:10:54.663\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 464041, \"SUBCATNAME\": \"Credit Rating\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"_published\": \"2026-12-09T17:10:54.663\", \"_category\": \"Company Update\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange about ESG Rating.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/4acb26ff-f653-40d4-bac5-ff350f33878c.pdf\", \"_id\": \"d41dd9f6-e043-48b2-8005-bf4708f13e11\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -10868,10 +10868,6 @@
       "sent_at": "2026-12-09T10:54:10.454903+00:00"
     },
     {
-      "message_id": "<2cab09a6aeffc600de50764efc8f41038a26cdb676c3520825aa5d6cadc79c14@gmail.com>",
-      "sent_at": "2026-12-07T11:01:06.332578+00:00"
-    },
-    {
       "message_id": "<2cd2fb5b343fcc72d6cf96ebe554056c96ac5a87c3320280ef46c9207e4e4c70@gmail.com>",
       "sent_at": "2026-12-08T14:12:33.082534+00:00"
     },
@@ -10882,10 +10878,6 @@
     {
       "message_id": "<3f833fe281994ea10da28853c905519a32cfc9c74c898968710a66dc5f2f7374@gmail.com>",
       "sent_at": "2026-12-08T11:02:33.082728+00:00"
-    },
-    {
-      "message_id": "<78346657cd618dc4684d740a05c4117e5b30ac24509362e5b0ba90a2d7ddfe70@gmail.com>",
-      "sent_at": "2026-12-07T11:26:05.688849+00:00"
     },
     {
       "message_id": "<7b43dc440fd571fd5468fca448eb1ee201f8517e5064a7c2c86fdc83b8c54006@gmail.com>",
@@ -10910,6 +10902,10 @@
     {
       "message_id": "<d0b89d7a78719353b0bbb335b9a675a0f0ca6f97cd0419d537dbdd4d3fc6aa46@gmail.com>",
       "sent_at": "2026-12-08T13:07:33.272395+00:00"
+    },
+    {
+      "message_id": "<edcd3531c0163007bea781d74a15ab8790c509206a2aaed208ed45e75ad0b56a@gmail.com>",
+      "sent_at": "2026-12-09T11:44:08.879920+00:00"
     },
     {
       "message_id": "<f9f6ae4353a5d857c068b3c67b2cdaa52770cb2da6ad27a3dc568033ee8d5a6f@gmail.com>",
