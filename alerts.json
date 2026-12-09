@@ -2552,8 +2552,8 @@
       "company_key": "532259",
       "discovered_at": "2026-12-09T11:58:46.672693+00:00",
       "news_id": "ddee064b-6130-4cfe-83b9-347321e800c0",
-      "payload": "{\"NEWSID\": \"ddee064b-6130-4cfe-83b9-347321e800c0\", \"SCRIP_CD\": 532259, \"XML_NAME\": \"ANN_532259_DDEE064B-6130-4CFE-83B9-347321E800C0\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-09T17:26:17.343\", \"NEWS_DT\": \"2026-12-09T17:26:17.343\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"73c834eb-da87-4f7e-b35f-db1cb12f82e1.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Newspaper Publication for publicizing Special Window for      Re-lodgement of Transfer Requests of physical shares\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/\", \"SLONGNAME\": \"Apar Industries Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T17:26:17\", \"DissemDT\": \"2026-12-09T17:26:17.343\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 6023632, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Apar Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-09T17:26:17.343\", \"_category\": \"Company Update\", \"_headline\": \"Newspaper Publication for publicizing Special Window for      Re-lodgement of Transfer Requests of physical shares\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/73c834eb-da87-4f7e-b35f-db1cb12f82e1.pdf\", \"_id\": \"ddee064b-6130-4cfe-83b9-347321e800c0\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532259",
@@ -10880,6 +10880,10 @@
     {
       "message_id": "<1ed4e1d5b640f071584c7939de5e7fe81e80a37362cb33d8811b18a2ce513b3b@gmail.com>",
       "sent_at": "2026-12-09T10:54:10.454903+00:00"
+    },
+    {
+      "message_id": "<2b3712a676192d8fd1e0baacfcc1ba03e5716b390be8462653f3bc00881a4ddc@gmail.com>",
+      "sent_at": "2026-12-09T11:59:08.628692+00:00"
     },
     {
       "message_id": "<2cd2fb5b343fcc72d6cf96ebe554056c96ac5a87c3320280ef46c9207e4e4c70@gmail.com>",
