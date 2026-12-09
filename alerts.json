@@ -10679,8 +10679,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-09T12:38:51.803422+00:00",
       "news_id": "106882832",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Appointment\", \"dt\": \"09-Dec-2026 18:05:33\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_09122026180524_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"09-Dec-2026 18:05:33\", \"sort_date\": \"2026-12-09 18:05:33\", \"seq_id\": \"106882832\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding Appointment of Ms. Vanshika Garg (DIN: 12091248) as Non- Executive Director of the company w.e.f. closure of business hours of December 09, 2026.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"09-Dec-2026 18:05:34\", \"difference\": \"00:00:01\", \"fileSize\": \"1.71 MB\", \"attFileSize\": \"1.71 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_09122026180524_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited announced the resignation of Mr. Deepak Prabhakar Tikle, DIN 09756849, from Executive Director and Director roles effective 9th December 2026. The Board approved changing Mrs. Meenakshi Garg, DIN 05268233, to Executive Director and Whole-time Director for five years, with remuneration of Rs. 1,44,00,000 per annum. This appointment is subject to shareholder approval. The Board also approved appointing Ms. Vanshika Garg, DIN 12091248, as Additional Non-Executive Non-Independent Director, liable to retire by rotation, subject to shareholder approval. Postal Ballot Notice for these appointments is approved, with CS Komal appointed as Scrutinizer. Board committees were reconstituted. Mr. Tikle ceased being Chairman of Risk Management and Corporate Social Responsibility Committees. Mrs. Meenakshi Garg chairs the Corporate Social Responsibility and Risk Management Committees. Ms. Vanshika Garg chairs the Stakeholders Relationship Committee and serves on the Nomination and Remuneration Committee. Dr. Shailesh Kumar Agrawal chairs the Nomination and Remuneration Committee.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Appointment\", \"_published\": \"2026-12-09 18:05:33\", \"_category\": \"Appointment\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding Appointment of Ms. Vanshika Garg (DIN: 12091248) as Non- Executive Director of the company w.e.f. closure of business hours of December 09, 2026.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_09122026180524_VIL.pdf\", \"_id\": \"106882832\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -10939,6 +10939,10 @@
     {
       "message_id": "<3f833fe281994ea10da28853c905519a32cfc9c74c898968710a66dc5f2f7374@gmail.com>",
       "sent_at": "2026-12-08T11:02:33.082728+00:00"
+    },
+    {
+      "message_id": "<5d8e0b49ce78edabc1a751198026a74c26545dbf8608c19a0230534a6582b16d@gmail.com>",
+      "sent_at": "2026-12-09T12:39:09.159317+00:00"
     },
     {
       "message_id": "<7b43dc440fd571fd5468fca448eb1ee201f8517e5064a7c2c86fdc83b8c54006@gmail.com>",
