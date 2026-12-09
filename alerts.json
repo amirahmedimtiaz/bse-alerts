@@ -10686,8 +10686,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-09T12:48:51.288844+00:00",
       "news_id": "106882855",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Resignation of Director/KMP/SMP\", \"dt\": \"09-Dec-2026 18:17:14\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/VMARCIND_ROID_105744_KMP_Doc.zip\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"09-Dec-2026 18:17:14\", \"sort_date\": \"2026-12-09 18:17:14\", \"seq_id\": \"106882855\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange about Resignation of Director/KMP/SMP\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"09-Dec-2026 18:17:15\", \"difference\": \"00:00:01\", \"fileSize\": \"891.06 KB\", \"attFileSize\": \"891.06 KB\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Resignation of Director/KMP/SMP\", \"_published\": \"2026-12-09 18:17:14\", \"_category\": \"Resignation of Director/KMP/SMP\", \"_headline\": \"V Marc India Limited has informed the Exchange about Resignation of Director/KMP/SMP\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/VMARCIND_ROID_105744_KMP_Doc.zip\", \"_id\": \"106882855\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -10950,6 +10950,10 @@
     {
       "message_id": "<5d8e0b49ce78edabc1a751198026a74c26545dbf8608c19a0230534a6582b16d@gmail.com>",
       "sent_at": "2026-12-09T12:39:09.159317+00:00"
+    },
+    {
+      "message_id": "<6b10c4eb3a3a1f86fa2a97b1c8498293197b614421ae91c2d848ce47e29f567d@gmail.com>",
+      "sent_at": "2026-12-09T12:49:08.820903+00:00"
     },
     {
       "message_id": "<7b43dc440fd571fd5468fca448eb1ee201f8517e5064a7c2c86fdc83b8c54006@gmail.com>",
