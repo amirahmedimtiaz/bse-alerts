@@ -1250,8 +1250,8 @@
       "company_key": "517498",
       "discovered_at": "2026-12-09T16:34:12.864616+00:00",
       "news_id": "e89eb077-3c51-4643-ac60-96f0fd1d6bc0",
-      "payload": "{\"NEWSID\": \"e89eb077-3c51-4643-ac60-96f0fd1d6bc0\", \"SCRIP_CD\": 517498, \"XML_NAME\": \"ANN_517498_E89EB077-3C51-4643-AC60-96F0FD1D6BC0\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"DT_TM\": \"2026-12-09T22:03:04.037\", \"NEWS_DT\": \"2026-12-09T22:03:04.037\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1d8d8f0a-746b-47c2-bb03-22c4d4bdcfff.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Schedule of Analysts Meet under the SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/\", \"SLONGNAME\": \"Websol Energy System Ltd\", \"AGENDA_ID\": 80, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T22:03:03\", \"DissemDT\": \"2026-12-09T22:03:04.037\", \"TimeDiff\": \"00:00:01\", \"Fld_Attachsize\": 274543, \"SUBCATNAME\": \"Analyst / Investor Meet\", \"BSENEWSID\": \"e89eb077-3c51-4643-ac60-96f0fd1d6bc0\", \"INVESTOR_PRESENTATION\": null, \"RECORDID\": 15110279, \"DataInsDate\": \"2026-12-09T22:03:03.95\", \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Websol Energy System Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"_published\": \"2026-12-09T22:03:04.037\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of Schedule of Analysts Meet under the SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1d8d8f0a-746b-47c2-bb03-22c4d4bdcfff.pdf\", \"_id\": \"e89eb077-3c51-4643-ac60-96f0fd1d6bc0\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "517498",
@@ -10987,6 +10987,10 @@
     {
       "message_id": "<8cb9096adba1698cbd3eb0561104c292c0abadd3d33c8d99b033433d6f7c7e2f@gmail.com>",
       "sent_at": "2026-12-09T14:14:07.761183+00:00"
+    },
+    {
+      "message_id": "<af5db86cea2ab702629d800296c38f78a3311b13187906e6dcef831b03954ae1@gmail.com>",
+      "sent_at": "2026-12-09T16:34:29.246438+00:00"
     },
     {
       "message_id": "<c2fb5a3802c5e30f7e40123d737ed7dec11eec2686b8e7e3bec8c03f9b206266@gmail.com>",
