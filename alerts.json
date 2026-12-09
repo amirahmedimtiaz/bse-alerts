@@ -3665,8 +3665,8 @@
       "company_key": "540795",
       "discovered_at": "2026-12-09T07:53:22.170751+00:00",
       "news_id": "2f20dedf-9b99-4a26-a1e6-8477ed75ac7e",
-      "payload": "{\"NEWSID\": \"2f20dedf-9b99-4a26-a1e6-8477ed75ac7e\", \"SCRIP_CD\": 540795, \"XML_NAME\": \"ANN_540795_2F20DEDF-9B99-4A26-A1E6-8477ED75AC7E\", \"NEWSSUB\": \"Clarification sought from Dynamic Cables Ltd\", \"DT_TM\": \"2026-12-09T13:20:50.693\", \"NEWS_DT\": \"2026-12-09T13:20:50.693\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"\", \"MORE\": \"\", \"HEADLINE\": \"The Exchange has sought clarification from Dynamic Cables Ltd on December 9, 2026, with reference to Movement in Volume. <BR><BR>The reply is awaited.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/dynamic-cables-ltd/dycl/540795/\", \"SLONGNAME\": \"Dynamic Cables Ltd\", \"AGENDA_ID\": 17, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-09T13:20:50.693\", \"TimeDiff\": null, \"Fld_Attachsize\": null, \"SUBCATNAME\": \"Clarification\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Dynamic Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/dynamic-cables-ltd/dycl/540795/corp-announcements\", \"_subject\": \"Clarification sought from Dynamic Cables Ltd\", \"_published\": \"2026-12-09T13:20:50.693\", \"_category\": \"Company Update\", \"_headline\": \"The Exchange has sought clarification from Dynamic Cables Ltd on December 9, 2026, with reference to Movement in Volume. <BR><BR>The reply is awaited.\", \"_pdf_url\": null, \"_id\": \"2f20dedf-9b99-4a26-a1e6-8477ed75ac7e\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "540795",
@@ -10836,16 +10836,16 @@
   ],
   "deliveries": [
     {
-      "message_id": "<264e4f96a94f60d3ea6cc674809f42c2c49db7d34a5cca76c949130fd947145b@gmail.com>",
-      "sent_at": "2026-12-07T06:10:50.840311+00:00"
-    },
-    {
       "message_id": "<2cab09a6aeffc600de50764efc8f41038a26cdb676c3520825aa5d6cadc79c14@gmail.com>",
       "sent_at": "2026-12-07T11:01:06.332578+00:00"
     },
     {
       "message_id": "<2cd2fb5b343fcc72d6cf96ebe554056c96ac5a87c3320280ef46c9207e4e4c70@gmail.com>",
       "sent_at": "2026-12-08T14:12:33.082534+00:00"
+    },
+    {
+      "message_id": "<3c8e19bee5f68793cc87d9b21cf68f9bd0e08017f398f4e1cf3ef0393d6830d8@gmail.com>",
+      "sent_at": "2026-12-09T07:53:46.584479+00:00"
     },
     {
       "message_id": "<3f833fe281994ea10da28853c905519a32cfc9c74c898968710a66dc5f2f7374@gmail.com>",
