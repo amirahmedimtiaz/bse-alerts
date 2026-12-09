@@ -5800,8 +5800,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-09T14:14:00.560565+00:00",
       "news_id": "52da11c2-aa3b-4246-b232-06d32658bb8a",
-      "payload": "{\"NEWSID\": \"52da11c2-aa3b-4246-b232-06d32658bb8a\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_52DA11C2-AA3B-4246-B232-06D32658BB8A\", \"NEWSSUB\": \"Board Meeting Intimation for The Board Meeting Has Been Rescheduled And Will Now Be Held On Friday, 18Th December 2026.\", \"DT_TM\": \"2026-12-09T19:41:34.41\", \"NEWS_DT\": \"2026-12-09T19:41:34.41\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"03dc6969-0ba2-46a1-a4e6-d01bb7888d75.pdf\", \"MORE\": \"Desco Infratech Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 18/12/2026 ,inter alia, to consider and approve issuance of Equity Shares and/or Share Warrants by way of a preferential allotment on private placement basis, subject to such regulatory/ statutory approvals as may be required.\", \"HEADLINE\": \"Desco Infratech Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 18/12/2026 ,inter alia, to consider and approve issuance of Equity Shares and/or ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 101, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T19:41:32\", \"DissemDT\": \"2026-12-09T19:41:34.41\", \"TimeDiff\": \"00:00:02\", \"Fld_Attachsize\": 338760, \"SUBCATNAME\": \"Board Meeting Rescheduled\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Board Meeting Intimation for The Board Meeting Has Been Rescheduled And Will Now Be Held On Friday, 18Th December 2026.\", \"_published\": \"2026-12-09T19:41:34.41\", \"_category\": \"Company Update\", \"_headline\": \"Desco Infratech Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 18/12/2026 ,inter alia, to consider and approve issuance of Equity Shares and/or ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/03dc6969-0ba2-46a1-a4e6-d01bb7888d75.pdf\", \"_id\": \"52da11c2-aa3b-4246-b232-06d32658bb8a\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -5814,8 +5814,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-09T14:14:00.560749+00:00",
       "news_id": "659831cf-7cbd-48e6-9512-e3534f9ca755",
-      "payload": "{\"NEWSID\": \"659831cf-7cbd-48e6-9512-e3534f9ca755\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_659831CF-7CBD-48E6-9512-E3534F9CA755\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-09T19:43:28.307\", \"NEWS_DT\": \"2026-12-09T19:43:28.307\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"a3f536a9-815b-4121-ab83-20bc9fd68ac8.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Closure of Trading Window\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T19:43:28\", \"DissemDT\": \"2026-12-09T19:43:28.307\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 316620, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-09T19:43:28.307\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Closure of Trading Window\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/a3f536a9-815b-4121-ab83-20bc9fd68ac8.pdf\", \"_id\": \"659831cf-7cbd-48e6-9512-e3534f9ca755\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -10978,8 +10978,8 @@
       "sent_at": "2026-12-09T04:33:30.929790+00:00"
     },
     {
-      "message_id": "<8328b20bacb12bba890ea45479dc789270ff811daf5f41f225a73b646d7eba24@gmail.com>",
-      "sent_at": "2026-12-07T12:51:05.780767+00:00"
+      "message_id": "<8cb9096adba1698cbd3eb0561104c292c0abadd3d33c8d99b033433d6f7c7e2f@gmail.com>",
+      "sent_at": "2026-12-09T14:14:07.761183+00:00"
     },
     {
       "message_id": "<c2fb5a3802c5e30f7e40123d737ed7dec11eec2686b8e7e3bec8c03f9b206266@gmail.com>",
