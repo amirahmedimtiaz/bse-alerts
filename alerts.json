@@ -6332,8 +6332,8 @@
       "company_key": "544524",
       "discovered_at": "2026-12-09T12:08:45.039890+00:00",
       "news_id": "c1ec0318-4e8b-4f76-878c-20a813ca3d5e",
-      "payload": "{\"NEWSID\": \"c1ec0318-4e8b-4f76-878c-20a813ca3d5e\", \"SCRIP_CD\": 544524, \"XML_NAME\": \"ANN_544524_C1EC0318-4E8B-4F76-878C-20A813CA3D5E\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"DT_TM\": \"2026-12-09T17:37:17.513\", \"NEWS_DT\": \"2026-12-09T17:37:17.513\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"02dbcd7d-178f-4043-8325-f1e223d45a68.pdf\", \"MORE\": \"\", \"HEADLINE\": \"BSE Intimation under Regulation 30 of SEBI LODR 2015 for receipt of order\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/\", \"SLONGNAME\": \"JD Cables Ltd\", \"AGENDA_ID\": 8, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T17:37:17\", \"DissemDT\": \"2026-12-09T17:37:17.513\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 612587, \"SUBCATNAME\": \"Award of Order / Receipt of Order\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"JD Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"_published\": \"2026-12-09T17:37:17.513\", \"_category\": \"Company Update\", \"_headline\": \"BSE Intimation under Regulation 30 of SEBI LODR 2015 for receipt of order\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/02dbcd7d-178f-4043-8325-f1e223d45a68.pdf\", \"_id\": \"c1ec0318-4e8b-4f76-878c-20a813ca3d5e\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544524",
@@ -10889,6 +10889,10 @@
       "sent_at": "2026-12-09T10:54:10.454903+00:00"
     },
     {
+      "message_id": "<259c0086c75b788d851c5e5e50e55f9b31d5502698613cd8ef1b905c48751a2a@gmail.com>",
+      "sent_at": "2026-12-09T12:09:08.982473+00:00"
+    },
+    {
       "message_id": "<2b3712a676192d8fd1e0baacfcc1ba03e5716b390be8462653f3bc00881a4ddc@gmail.com>",
       "sent_at": "2026-12-09T11:59:08.628692+00:00"
     },
@@ -10915,10 +10919,6 @@
     {
       "message_id": "<8328b20bacb12bba890ea45479dc789270ff811daf5f41f225a73b646d7eba24@gmail.com>",
       "sent_at": "2026-12-07T12:51:05.780767+00:00"
-    },
-    {
-      "message_id": "<bc14da841a5e3c2adc5c9f7362119afac9a3a96bdaf3dcc10c079514f9f5b5f7@gmail.com>",
-      "sent_at": "2026-12-07T12:06:06.982539+00:00"
     },
     {
       "message_id": "<c2fb5a3802c5e30f7e40123d737ed7dec11eec2686b8e7e3bec8c03f9b206266@gmail.com>",
