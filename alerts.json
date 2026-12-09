@@ -6507,8 +6507,8 @@
       "company_key": "544526",
       "discovered_at": "2026-12-09T10:53:55.085834+00:00",
       "news_id": "be1f187d-aa85-48a9-9556-ea2dafdf45fb",
-      "payload": "{\"NEWSID\": \"be1f187d-aa85-48a9-9556-ea2dafdf45fb\", \"SCRIP_CD\": 544526, \"XML_NAME\": \"ANN_544526_BE1F187D-AA85-48A9-9556-EA2DAFDF45FB\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"DT_TM\": \"2026-12-09T16:21:55.707\", \"NEWS_DT\": \"2026-12-09T16:21:55.707\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"557fd88c-bcdd-4861-bc57-1697aca9ea75.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Meeting with Analysts/Investors Scheduled to be held on December 14, 2026 to December 16, 2026\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/saatvik-green-energy-ltd/saatvikgl/544526/\", \"SLONGNAME\": \"Saatvik Green Energy Ltd\", \"AGENDA_ID\": 80, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T16:21:55\", \"DissemDT\": \"2026-12-09T16:21:55.707\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 243034, \"SUBCATNAME\": \"Analyst / Investor Meet\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Saatvik Green Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/saatvik-green-energy-ltd/saatvikgl/544526/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"_published\": \"2026-12-09T16:21:55.707\", \"_category\": \"Company Update\", \"_headline\": \"Meeting with Analysts/Investors Scheduled to be held on December 14, 2026 to December 16, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/557fd88c-bcdd-4861-bc57-1697aca9ea75.pdf\", \"_id\": \"be1f187d-aa85-48a9-9556-ea2dafdf45fb\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544526",
@@ -10856,6 +10856,10 @@
     }
   ],
   "deliveries": [
+    {
+      "message_id": "<1ed4e1d5b640f071584c7939de5e7fe81e80a37362cb33d8811b18a2ce513b3b@gmail.com>",
+      "sent_at": "2026-12-09T10:54:10.454903+00:00"
+    },
     {
       "message_id": "<2cab09a6aeffc600de50764efc8f41038a26cdb676c3520825aa5d6cadc79c14@gmail.com>",
       "sent_at": "2026-12-07T11:01:06.332578+00:00"
