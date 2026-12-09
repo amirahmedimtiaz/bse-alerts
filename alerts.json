@@ -3637,8 +3637,8 @@
       "company_key": "540795",
       "discovered_at": "2026-12-09T09:53:22.016166+00:00",
       "news_id": "12963f4a-3fde-4968-a4d2-1ce95f776dc2",
-      "payload": "{\"NEWSID\": \"12963f4a-3fde-4968-a4d2-1ce95f776dc2\", \"SCRIP_CD\": 540795, \"XML_NAME\": \"ANN_540795_12963F4A-3FDE-4968-A4D2-1CE95F776DC2\", \"NEWSSUB\": \"Reply To The Clarification Sought On Significant Increase In Volume Of Security Across Exchanges.\", \"DT_TM\": \"2026-12-09T15:21:49.93\", \"NEWS_DT\": \"2026-12-09T15:21:49.93\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"29c07ae1-54da-4238-9f0c-195b58a92623.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Reply to the Clarification sought on significant increase in volume of security across exchanges in recent past\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/dynamic-cables-ltd/dycl/540795/\", \"SLONGNAME\": \"Dynamic Cables Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T15:21:49\", \"DissemDT\": \"2026-12-09T15:21:49.93\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 618882, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Dynamic Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/dynamic-cables-ltd/dycl/540795/corp-announcements\", \"_subject\": \"Reply To The Clarification Sought On Significant Increase In Volume Of Security Across Exchanges.\", \"_published\": \"2026-12-09T15:21:49.93\", \"_category\": \"Company Update\", \"_headline\": \"Reply to the Clarification sought on significant increase in volume of security across exchanges in recent past\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/29c07ae1-54da-4238-9f0c-195b58a92623.pdf\", \"_id\": \"12963f4a-3fde-4968-a4d2-1ce95f776dc2\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "540795",
@@ -10859,10 +10859,6 @@
       "sent_at": "2026-12-08T11:02:33.082728+00:00"
     },
     {
-      "message_id": "<443fd21336c98c21b9476556c5a6ba8c21d5dd3148e6cc95939fe1e3261410ea@gmail.com>",
-      "sent_at": "2026-12-07T09:16:06.086496+00:00"
-    },
-    {
       "message_id": "<78346657cd618dc4684d740a05c4117e5b30ac24509362e5b0ba90a2d7ddfe70@gmail.com>",
       "sent_at": "2026-12-07T11:26:05.688849+00:00"
     },
@@ -10883,12 +10879,12 @@
       "sent_at": "2026-12-07T12:51:05.780767+00:00"
     },
     {
-      "message_id": "<ab436dc62f260b889923d6fda90a9d1ab08b7d2813d3e15bb0f15ec31b64bf26@gmail.com>",
-      "sent_at": "2026-12-07T08:10:49.382715+00:00"
-    },
-    {
       "message_id": "<bc14da841a5e3c2adc5c9f7362119afac9a3a96bdaf3dcc10c079514f9f5b5f7@gmail.com>",
       "sent_at": "2026-12-07T12:06:06.982539+00:00"
+    },
+    {
+      "message_id": "<c2fb5a3802c5e30f7e40123d737ed7dec11eec2686b8e7e3bec8c03f9b206266@gmail.com>",
+      "sent_at": "2026-12-09T09:53:46.328559+00:00"
     },
     {
       "message_id": "<d0b89d7a78719353b0bbb335b9a675a0f0ca6f97cd0419d537dbdd4d3fc6aa46@gmail.com>",
