@@ -3490,8 +3490,8 @@
       "company_key": "538706",
       "discovered_at": "2026-12-09T11:48:52.045829+00:00",
       "news_id": "88154652-92a2-49a9-95f7-028345c112f0",
-      "payload": "{\"NEWSID\": \"88154652-92a2-49a9-95f7-028345c112f0\", \"SCRIP_CD\": 538706, \"XML_NAME\": \"ANN_538706_88154652-92A2-49A9-95F7-028345C112F0\", \"NEWSSUB\": \"Board Meeting Intimation for The Meeting Scheduled To Be Held On Monday, December 14, 2026.\", \"DT_TM\": \"2026-12-09T17:16:57.47\", \"NEWS_DT\": \"2026-12-09T17:16:57.47\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d939c9a9-a7cd-406e-8702-9f5638e3910b.pdf\", \"MORE\": \"Ultracab (India) Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 14/12/2026 ,inter alia, to consider and approve the agenda items as per attached Intimation.\", \"HEADLINE\": \"Ultracab (India) Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 14/12/2026 ,inter alia, to consider and approve the agenda items as per attached ....\", \"CATEGORYNAME\": \"Board Meeting\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/ultracab-(india)-ltd/ultracab/538706/\", \"SLONGNAME\": \"Ultracab (India) Ltd\", \"AGENDA_ID\": 9, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-09T17:16:56\", \"DissemDT\": \"2026-12-09T17:16:57.47\", \"TimeDiff\": \"00:00:01\", \"Fld_Attachsize\": 3348380, \"SUBCATNAME\": \"Board Meeting\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Ultracab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/ultracab-india-ltd/ultracab/538706/corp-announcements\", \"_subject\": \"Board Meeting Intimation for The Meeting Scheduled To Be Held On Monday, December 14, 2026.\", \"_published\": \"2026-12-09T17:16:57.47\", \"_category\": \"Board Meeting\", \"_headline\": \"Ultracab (India) Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 14/12/2026 ,inter alia, to consider and approve the agenda items as per attached ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d939c9a9-a7cd-406e-8702-9f5638e3910b.pdf\", \"_id\": \"88154652-92a2-49a9-95f7-028345c112f0\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "538706",
@@ -10905,6 +10905,10 @@
     {
       "message_id": "<c2fb5a3802c5e30f7e40123d737ed7dec11eec2686b8e7e3bec8c03f9b206266@gmail.com>",
       "sent_at": "2026-12-09T09:53:46.328559+00:00"
+    },
+    {
+      "message_id": "<c7d1bdbec65ba1925f76dbc06dad07441c314313d8c5cd706bf5adca86708cb1@gmail.com>",
+      "sent_at": "2026-12-09T11:49:09.381705+00:00"
     },
     {
       "message_id": "<d0b89d7a78719353b0bbb335b9a675a0f0ca6f97cd0419d537dbdd4d3fc6aa46@gmail.com>",
