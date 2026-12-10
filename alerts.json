@@ -9216,8 +9216,8 @@
       "company_key": "NSE:SAHAJSOLAR",
       "discovered_at": "2026-12-10T06:40:07.576836+00:00",
       "news_id": "106883529",
-      "payload": "{\"symbol\": \"SAHAJSOLAR\", \"desc\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"dt\": \"10-Dec-2026 12:06:13\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/SahajSolar_10122026120601_101226SSLInvestorMeet.pdf\", \"sm_name\": \"Sahaj Solar Limited\", \"sm_isin\": null, \"an_dt\": \"10-Dec-2026 12:06:13\", \"sort_date\": \"2026-12-10 12:06:13\", \"seq_id\": \"106883529\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Sahaj Solar Limited has informed the Exchange about Schedule of meet to be held on Tuesday, December 15, 2026\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"10-Dec-2026 12:06:14\", \"difference\": \"00:00:01\", \"fileSize\": \"293.63 KB\", \"attFileSize\": \"293.63 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/SahajSolar_10122026120601_101226SSLInvestorMeet.mp3\", \"voiceSummary\": \"Sahaj Solar Limited has intimated that it will participate in a Non-Deal Roadshow on Tuesday, 15th December, 2026. The meeting will be conducted in person in Mumbai. The format includes one-on-one or group meetings. The company confirmed that no unpublished price sensitive information will be discussed during the session. The schedule is subject to change due to exigencies. This disclosure is made pursuant to Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements Regulations, 2015. The intimation was signed by Pramit Bharatkumar Brahmbhatt, Managing Director, with DIN 02400764.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Sahaj Solar Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/SAHAJSOLAR/Sahaj-Solar-Limited\", \"_subject\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_published\": \"2026-12-10 12:06:13\", \"_category\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_headline\": \"Sahaj Solar Limited has informed the Exchange about Schedule of meet to be held on Tuesday, December 15, 2026\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/SahajSolar_10122026120601_101226SSLInvestorMeet.pdf\", \"_id\": \"106883529\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:TBI",
@@ -11010,6 +11010,10 @@
     {
       "message_id": "<d0b89d7a78719353b0bbb335b9a675a0f0ca6f97cd0419d537dbdd4d3fc6aa46@gmail.com>",
       "sent_at": "2026-12-08T13:07:33.272395+00:00"
+    },
+    {
+      "message_id": "<df36f266ba0be6d8d40186a546d01dbe195324b04109574e60d26fea58912579@gmail.com>",
+      "sent_at": "2026-12-10T06:40:20.077398+00:00"
     },
     {
       "message_id": "<e801574af91ea4b19915cef4107d4788f4a9af56caadccccaa8e461315048d18@gmail.com>",
