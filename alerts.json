@@ -8915,8 +8915,8 @@
       "company_key": "NSE:BIOPOL",
       "discovered_at": "2026-12-10T10:25:11.825619+00:00",
       "news_id": "106883770",
-      "payload": "{\"symbol\": \"BIOPOL\", \"desc\": \"General Updates\", \"dt\": \"10-Dec-2026 15:51:43\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/BIOPOL2025_10122026154912_Outcome_of_BM_fnl.pdf\", \"sm_name\": \"Biopol Chemicals Limited\", \"sm_isin\": null, \"an_dt\": \"10-Dec-2026 15:51:43\", \"sort_date\": \"2026-12-10 15:51:43\", \"seq_id\": \"106883770\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Biopol Chemicals Limited has informed the Exchange about General Updates i.e. Resubmission of Financial Results for the Half Year Ended September 30, 2026   Machine Readable / Legible Form\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"10-Dec-2026 15:51:44\", \"difference\": \"00:00:01\", \"fileSize\": \"5.37 MB\", \"attFileSize\": \"5.37 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/BIOPOL2025_10122026154912_Outcome_of_BM_fnl.mp3\", \"voiceSummary\": \"Biopol Chemicals Limited resubmitted its unaudited financial results for the half year ended September 30, 2026, in machine readable format to the National Stock Exchange on December 10, 2026. The exchange had previously requested this resubmission via email on December 9, 2026. The financial results were reviewed by M B Jajodia and Associates, who expressed an unmodified opinion. The company reported revenue from operations of 4,509.47 lakhs and a profit after tax of 530.62 lakhs for the period. Earnings per share stood at 4.91 rupees. The Board of Directors approved these results on November 5, 2026. The company operates in a single business segment and is listed on the SME platform of the NSE.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Biopol Chemicals Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/BIOPOL/Biopol-Chemicals-Limited\", \"_subject\": \"General Updates\", \"_published\": \"2026-12-10 15:51:43\", \"_category\": \"General Updates\", \"_headline\": \"Biopol Chemicals Limited has informed the Exchange about General Updates i.e. Resubmission of Financial Results for the Half Year Ended September 30, 2026   Machine Readable / Legible Form\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/BIOPOL2025_10122026154912_Outcome_of_BM_fnl.pdf\", \"_id\": \"106883770\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:GGBL",
@@ -11026,6 +11026,10 @@
     {
       "message_id": "<8cb9096adba1698cbd3eb0561104c292c0abadd3d33c8d99b033433d6f7c7e2f@gmail.com>",
       "sent_at": "2026-12-09T14:14:07.761183+00:00"
+    },
+    {
+      "message_id": "<9a33f7a43645c84f3c1f8c178f418a1af4a5c68cb8ca79d2a0c8f076a83caf3e@gmail.com>",
+      "sent_at": "2026-12-10T10:25:19.840263+00:00"
     },
     {
       "message_id": "<af5db86cea2ab702629d800296c38f78a3311b13187906e6dcef831b03954ae1@gmail.com>",
