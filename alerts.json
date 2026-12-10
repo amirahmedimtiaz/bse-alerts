@@ -5898,8 +5898,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-10T07:00:12.955540+00:00",
       "news_id": "f166636b-412f-4898-ae97-64bf05f0ef41",
-      "payload": "{\"NEWSID\": \"f166636b-412f-4898-ae97-64bf05f0ef41\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_F166636B-412F-4898-AE97-64BF05F0EF41\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-10T12:25:45.633\", \"NEWS_DT\": \"2026-12-10T12:25:45.633\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"3f3c2537-0d54-4864-8934-c7c02e6b1e31.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Purchase Orders received from KP Energy Limited amounting to Rs. 44.41 Millions\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-10T12:25:45\", \"DissemDT\": \"2026-12-10T12:25:45.633\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 268288, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-10T12:25:45.633\", \"_category\": \"Others\", \"_headline\": \"Purchase Orders received from KP Energy Limited amounting to Rs. 44.41 Millions\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/3f3c2537-0d54-4864-8934-c7c02e6b1e31.pdf\", \"_id\": \"f166636b-412f-4898-ae97-64bf05f0ef41\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544442",
@@ -11021,6 +11021,10 @@
     {
       "message_id": "<df36f266ba0be6d8d40186a546d01dbe195324b04109574e60d26fea58912579@gmail.com>",
       "sent_at": "2026-12-10T06:40:20.077398+00:00"
+    },
+    {
+      "message_id": "<e5f120cbd5f279973673f3f3363983eaefd3c836aa731c23b907125147a34060@gmail.com>",
+      "sent_at": "2026-12-10T07:00:21.876458+00:00"
     },
     {
       "message_id": "<e801574af91ea4b19915cef4107d4788f4a9af56caadccccaa8e461315048d18@gmail.com>",
