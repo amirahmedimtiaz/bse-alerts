@@ -10266,8 +10266,8 @@
       "company_key": "NSE:VIVIANA",
       "discovered_at": "2026-12-10T09:25:12.966903+00:00",
       "news_id": "nse-fallback:cae3f164b77cac5a0d4fbc2b3e69e08695af1dc61eb533c8abdcd196022fd230",
-      "payload": "{\"an_dt\": \"10-Dec-2026 14:51:47\", \"attFilePath\": null, \"attFileSize\": \"1.18 MB\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/VIVIANA_10122026145135_cl_10__1_.pdf\", \"attchmntText\": \"Viviana Power Tech Limited has informed the Exchange about disclosure  as per Regulation 7(2) of SEBI (Prohibition of Insider Trading), Regulations, 2015, received from Mr. Nikesh Kishorchandra Choksi.\", \"bflag\": null, \"csvName\": null, \"desc\": \"General Updates\", \"difference\": \"00:00:01\", \"dt\": \"10122026145147\", \"exchdisstime\": \"10-Dec-2026 14:51:48\", \"fileSize\": \"1.18 MB\", \"hasXbrl\": true, \"nasUploadFlag\": null, \"objUploadFlag\": null, \"old_new\": null, \"orgid\": null, \"seq_id\": \"106883719\", \"smIndustry\": null, \"sm_isin\": \"INE0MEG01014\", \"sm_name\": \"Viviana Power Tech Limited\", \"sort_date\": \"2026-12-10 14:51:47\", \"symbol\": \"VIVIANA\", \"voiceSummary\": \"Viviana Power Tech Limited disclosed that Promoter and Director Nikesh Kishorchandra Choksi acquired 14,911 equity shares through an open market transaction on 10-Dec-2026. The acquisition was executed on the NSE. Prior to this transaction, Mr. Choksi held 67,44,000 equity shares, representing 66.61 percent of the company's shareholding. Following the purchase, his total holding increased to 67,58,911 equity shares, which constitutes 66.76 percent of the total shareholding. The disclosure was submitted to the National Stock Exchange of India Ltd. under Regulation 7(2) of the SEBI Prohibition of Insider Trading Regulations, 2015. The company secretary, Kavaljit Parmar, signed the intimation on behalf of Viviana Power Tech Limited. No trading in derivatives was reported by the promoter during this period.\", \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/VIVIANA_10122026145135_cl_10__1_.mp3\", \"_exchange\": \"NSE\", \"_company_name\": \"Viviana Power Tech Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VIVIANA/Viviana-Power-Tech-Limited\", \"_subject\": \"General Updates\", \"_published\": \"2026-12-10 14:51:47\", \"_category\": \"General Updates\", \"_headline\": \"Viviana Power Tech Limited has informed the Exchange about disclosure  as per Regulation 7(2) of SEBI (Prohibition of Insider Trading), Regulations, 2015, received from Mr. Nikesh Kishorchandra Choksi.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/VIVIANA_10122026145135_cl_10__1_.pdf\", \"_id\": \"nse-fallback:cae3f164b77cac5a0d4fbc2b3e69e08695af1dc61eb533c8abdcd196022fd230\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VIVIANA",
@@ -10990,16 +10990,16 @@
       "sent_at": "2026-12-08T11:02:33.082728+00:00"
     },
     {
+      "message_id": "<5815e1079814fce42902077974904f32fafac5741a81f4d1b9aafabd6c0ee02a@gmail.com>",
+      "sent_at": "2026-12-10T09:25:20.686063+00:00"
+    },
+    {
       "message_id": "<5d8e0b49ce78edabc1a751198026a74c26545dbf8608c19a0230534a6582b16d@gmail.com>",
       "sent_at": "2026-12-09T12:39:09.159317+00:00"
     },
     {
       "message_id": "<6b10c4eb3a3a1f86fa2a97b1c8498293197b614421ae91c2d848ce47e29f567d@gmail.com>",
       "sent_at": "2026-12-09T12:49:08.820903+00:00"
-    },
-    {
-      "message_id": "<7b43dc440fd571fd5468fca448eb1ee201f8517e5064a7c2c86fdc83b8c54006@gmail.com>",
-      "sent_at": "2026-12-08T07:47:13.021673+00:00"
     },
     {
       "message_id": "<7ff3086bb92cba95f9e93a446f18eb72c5b6164feb1c6000cf0427996c1038ed@gmail.com>",
