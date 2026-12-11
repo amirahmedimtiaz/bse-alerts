@@ -4442,8 +4442,8 @@
       "company_key": "543415",
       "discovered_at": "2026-12-11T12:11:47.151445+00:00",
       "news_id": "e7150a98-3f3f-45fd-a699-465f4d344ccc",
-      "payload": "{\"NEWSID\": \"e7150a98-3f3f-45fd-a699-465f4d344ccc\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_E7150A98-3F3F-45FD-A699-465F4D344CCC\", \"NEWSSUB\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.\", \"DT_TM\": \"2026-12-11T17:40:34.113\", \"NEWS_DT\": \"2026-12-11T17:40:34.113\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"E7150A98_3F3F_45FD_A699_465F4D344CCC_174029.pdf\", \"MORE\": \"The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 11, 2026 for Anand Rathi Financial Services Ltd\", \"HEADLINE\": \"The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 11, 2026 for Anand Rathi Financial ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 51, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-11T17:40:34.113\", \"TimeDiff\": null, \"Fld_Attachsize\": 619827, \"SUBCATNAME\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.\", \"_published\": \"2026-12-11T17:40:34.113\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 11, 2026 for Anand Rathi Financial ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/E7150A98_3F3F_45FD_A699_465F4D344CCC_174029.pdf\", \"_id\": \"e7150a98-3f3f-45fd-a699-465f4d344ccc\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -11026,18 +11026,6 @@
       "sent_at": "2026-12-11T08:01:56.073256+00:00"
     },
     {
-      "message_id": "<1ed4e1d5b640f071584c7939de5e7fe81e80a37362cb33d8811b18a2ce513b3b@gmail.com>",
-      "sent_at": "2026-12-09T10:54:10.454903+00:00"
-    },
-    {
-      "message_id": "<259c0086c75b788d851c5e5e50e55f9b31d5502698613cd8ef1b905c48751a2a@gmail.com>",
-      "sent_at": "2026-12-09T12:09:08.982473+00:00"
-    },
-    {
-      "message_id": "<2b3712a676192d8fd1e0baacfcc1ba03e5716b390be8462653f3bc00881a4ddc@gmail.com>",
-      "sent_at": "2026-12-09T11:59:08.628692+00:00"
-    },
-    {
       "message_id": "<3684e61ec74667729cddbc8fde865423099bcb8f078f4e9e84d20374af718f99@gmail.com>",
       "sent_at": "2026-12-09T12:34:08.917936+00:00"
     },
@@ -11078,12 +11066,8 @@
       "sent_at": "2026-12-09T16:34:29.246438+00:00"
     },
     {
-      "message_id": "<c2fb5a3802c5e30f7e40123d737ed7dec11eec2686b8e7e3bec8c03f9b206266@gmail.com>",
-      "sent_at": "2026-12-09T09:53:46.328559+00:00"
-    },
-    {
-      "message_id": "<c7d1bdbec65ba1925f76dbc06dad07441c314313d8c5cd706bf5adca86708cb1@gmail.com>",
-      "sent_at": "2026-12-09T11:49:09.381705+00:00"
+      "message_id": "<c84faa6b1890940cd98ad1d3a65212af3195a1a018d3595e03aa7e3ea49953f0@gmail.com>",
+      "sent_at": "2026-12-11T12:11:56.148928+00:00"
     },
     {
       "message_id": "<df36f266ba0be6d8d40186a546d01dbe195324b04109574e60d26fea58912579@gmail.com>",
@@ -11096,14 +11080,6 @@
     {
       "message_id": "<e801574af91ea4b19915cef4107d4788f4a9af56caadccccaa8e461315048d18@gmail.com>",
       "sent_at": "2026-12-09T12:29:09.634591+00:00"
-    },
-    {
-      "message_id": "<edcd3531c0163007bea781d74a15ab8790c509206a2aaed208ed45e75ad0b56a@gmail.com>",
-      "sent_at": "2026-12-09T11:44:08.879920+00:00"
-    },
-    {
-      "message_id": "<f9f6ae4353a5d857c068b3c67b2cdaa52770cb2da6ad27a3dc568033ee8d5a6f@gmail.com>",
-      "sent_at": "2026-12-09T10:44:09.175376+00:00"
     }
   ],
   "metadata": [
