@@ -515,8 +515,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-11T08:01:45.266378+00:00",
       "news_id": "f5d8682c-463a-4b1d-9a1b-7bd3bc327e19",
-      "payload": "{\"NEWSID\": \"f5d8682c-463a-4b1d-9a1b-7bd3bc327e19\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_F5D8682C-463A-4B1D-9A1B-7BD3BC327E19\", \"NEWSSUB\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"DT_TM\": \"2026-12-11T13:28:57.607\", \"NEWS_DT\": \"2026-12-11T13:28:57.607\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"F5D8682C_463A_4B1D_9A1B_7BD3BC327E19_132853.pdf\", \"MORE\": \"\", \"HEADLINE\": \"The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Life Insurance Corporation of India\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 57, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-11T13:28:57.607\", \"TimeDiff\": null, \"Fld_Attachsize\": 780766, \"SUBCATNAME\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"_published\": \"2026-12-11T13:28:57.607\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Life Insurance Corporation of India\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/F5D8682C_463A_4B1D_9A1B_7BD3BC327E19_132853.pdf\", \"_id\": \"f5d8682c-463a-4b1d-9a1b-7bd3bc327e19\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -11015,6 +11015,10 @@
       "sent_at": "2026-12-10T09:55:20.983222+00:00"
     },
     {
+      "message_id": "<1cf835d9c844def7dfa7b6f16356ce2f7f82daf1ec336728d4be5c19c3471f74@gmail.com>",
+      "sent_at": "2026-12-11T08:01:56.073256+00:00"
+    },
+    {
       "message_id": "<1ed4e1d5b640f071584c7939de5e7fe81e80a37362cb33d8811b18a2ce513b3b@gmail.com>",
       "sent_at": "2026-12-09T10:54:10.454903+00:00"
     },
@@ -11033,10 +11037,6 @@
     {
       "message_id": "<3af5a6da1d823a68454dce166b51a3116dfd04da617dbbf67bce178b90eecc27@gmail.com>",
       "sent_at": "2026-12-11T06:31:38.966742+00:00"
-    },
-    {
-      "message_id": "<3c8e19bee5f68793cc87d9b21cf68f9bd0e08017f398f4e1cf3ef0393d6830d8@gmail.com>",
-      "sent_at": "2026-12-09T07:53:46.584479+00:00"
     },
     {
       "message_id": "<5815e1079814fce42902077974904f32fafac5741a81f4d1b9aafabd6c0ee02a@gmail.com>",
