@@ -4302,8 +4302,8 @@
       "company_key": "543415",
       "discovered_at": "2026-12-11T12:16:47.412230+00:00",
       "news_id": "1b1ba2a0-ecc7-4696-a27e-ec012b4137e9",
-      "payload": "{\"NEWSID\": \"1b1ba2a0-ecc7-4696-a27e-ec012b4137e9\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_1B1BA2A0-ECC7-4696-A27E-EC012B4137E9\", \"NEWSSUB\": \"Disclosures of reasons for encumbrance by promoter of listed companies under Reg. 31(1) read with Regulation 28(3) of SEBI (SAST) Regulations, 2011.\", \"DT_TM\": \"2026-12-11T17:43:18.387\", \"NEWS_DT\": \"2026-12-11T17:43:18.387\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1B1BA2A0_ECC7_4696_A27E_EC012B4137E9_174313.pdf\", \"MORE\": \"The Exchange has received the Disclosures of reasons for encumbrance by promoter of listed companies under Reg. 31(1) read with Regulation 28(3) of SEBI (SAST) Regulations, 2011 on December 11, 2026 for Anand Rathi Financial Services Ltd\", \"HEADLINE\": \"The Exchange has received the Disclosures of reasons for encumbrance by promoter of listed companies under Reg. 31(1) read with Regulation 28(3) of SEBI (SAST) Regulations, 2011 on December ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 51, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-11T17:43:18.387\", \"TimeDiff\": null, \"Fld_Attachsize\": null, \"SUBCATNAME\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Disclosures of reasons for encumbrance by promoter of listed companies under Reg. 31(1) read with Regulation 28(3) of SEBI (SAST) Regulations, 2011.\", \"_published\": \"2026-12-11T17:43:18.387\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received the Disclosures of reasons for encumbrance by promoter of listed companies under Reg. 31(1) read with Regulation 28(3) of SEBI (SAST) Regulations, 2011 on December ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1B1BA2A0_ECC7_4696_A27E_EC012B4137E9_174313.pdf\", \"_id\": \"1b1ba2a0-ecc7-4696-a27e-ec012b4137e9\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -11055,6 +11055,10 @@
     {
       "message_id": "<826ae7b46b641d03f9a5e22e39bd36c347a527c06ba8183afacd28ac0b52f569@gmail.com>",
       "sent_at": "2026-12-11T05:26:37.866818+00:00"
+    },
+    {
+      "message_id": "<8351e9339348215d40061b6e1671d85acf6493d89fe9bf594b15c376f24cd038@gmail.com>",
+      "sent_at": "2026-12-11T12:16:56.158487+00:00"
     },
     {
       "message_id": "<8cb9096adba1698cbd3eb0561104c292c0abadd3d33c8d99b033433d6f7c7e2f@gmail.com>",
