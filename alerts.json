@@ -2503,8 +2503,8 @@
       "company_key": "532259",
       "discovered_at": "2026-12-11T07:11:17.602747+00:00",
       "news_id": "a934ba62-1dc9-43f2-ac25-97b6fae3bf32",
-      "payload": "{\"NEWSID\": \"a934ba62-1dc9-43f2-ac25-97b6fae3bf32\", \"SCRIP_CD\": 532259, \"XML_NAME\": \"ANN_532259_A934BA62-1DC9-43F2-AC25-97B6FAE3BF32\", \"NEWSSUB\": \"Rumour verification - Regulation 30(11)\", \"DT_TM\": \"2026-12-11T12:37:25.66\", \"NEWS_DT\": \"2026-12-11T12:37:25.66\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1c70d1cb-189b-4cfa-bad4-2f049f34de15.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Clarification regarding news circulated in the mainstream media is attached.\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/\", \"SLONGNAME\": \"Apar Industries Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-11T12:37:25\", \"DissemDT\": \"2026-12-11T12:37:25.66\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 394005, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Apar Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/corp-announcements\", \"_subject\": \"Rumour verification - Regulation 30(11)\", \"_published\": \"2026-12-11T12:37:25.66\", \"_category\": \"Others\", \"_headline\": \"Clarification regarding news circulated in the mainstream media is attached.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1c70d1cb-189b-4cfa-bad4-2f049f34de15.pdf\", \"_id\": \"a934ba62-1dc9-43f2-ac25-97b6fae3bf32\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532259",
@@ -8019,8 +8019,8 @@
       "company_key": "544905",
       "discovered_at": "2026-12-11T07:11:33.256627+00:00",
       "news_id": "193be947-e6b3-490b-98d6-df48986eaa10",
-      "payload": "{\"NEWSID\": \"193be947-e6b3-490b-98d6-df48986eaa10\", \"SCRIP_CD\": 544905, \"XML_NAME\": \"ANN_544905_193BE947-E6B3-490B-98D6-DF48986EAA10\", \"NEWSSUB\": \"Shareholder Meeting / Postal Ballot-Notice of Postal Ballot\", \"DT_TM\": \"2026-12-11T12:40:41.897\", \"NEWS_DT\": \"2026-12-11T12:40:41.897\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"f5e373ac-7408-451e-bd84-9a46efc33086.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Submission of Notice of Postal Ballot dated 07th December, 2026\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/farm-peace-ltd/farmpeace/544905/\", \"SLONGNAME\": \"Farm Peace Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-11T12:40:41\", \"DissemDT\": \"2026-12-11T12:40:41.897\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 864568, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Farm Peace Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/farm-peace-ltd/farmpeace/544905/corp-announcements\", \"_subject\": \"Shareholder Meeting / Postal Ballot-Notice of Postal Ballot\", \"_published\": \"2026-12-11T12:40:41.897\", \"_category\": \"AGM/EGM\", \"_headline\": \"Submission of Notice of Postal Ballot dated 07th December, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/f5e373ac-7408-451e-bd84-9a46efc33086.pdf\", \"_id\": \"193be947-e6b3-490b-98d6-df48986eaa10\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544905",
@@ -11054,6 +11054,10 @@
     {
       "message_id": "<9a33f7a43645c84f3c1f8c178f418a1af4a5c68cb8ca79d2a0c8f076a83caf3e@gmail.com>",
       "sent_at": "2026-12-10T10:25:19.840263+00:00"
+    },
+    {
+      "message_id": "<a64a45781c5223cb19a8c75ec15d51f317cd3ec272c0c7dc7ec2b6f4bbf5fd59@gmail.com>",
+      "sent_at": "2026-12-11T07:11:42.117853+00:00"
     },
     {
       "message_id": "<af5db86cea2ab702629d800296c38f78a3311b13187906e6dcef831b03954ae1@gmail.com>",
