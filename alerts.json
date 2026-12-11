@@ -9104,8 +9104,8 @@
       "company_key": "NSE:PROPSHOP",
       "discovered_at": "2026-12-11T06:31:31.071855+00:00",
       "news_id": "106884603",
-      "payload": "{\"symbol\": \"PROPSHOP\", \"desc\": \"Clarification - Financial Results\", \"dt\": \"11-Dec-2026 11:59:01\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/-\", \"sm_name\": \"Propshop Events and Exhibitions Limited\", \"sm_isin\": null, \"an_dt\": \"11-Dec-2026 11:59:01\", \"sort_date\": \"2026-12-11 11:59:01\", \"seq_id\": \"106884603\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"The Exchange has sought clarification from Propshop Events and Exhibitions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: 1.\\u00a0Financial results submitted is not as per format prescribed by SEBIThe response of the Company is awaited.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"11-Dec-2026 11:59:02\", \"difference\": \"00:00:01\", \"fileSize\": \"-\", \"attFileSize\": \"-\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Propshop Events and Exhibitions Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/PROPSHOP/Propshop-Events-and-Exhibitions-Limited\", \"_subject\": \"Clarification - Financial Results\", \"_published\": \"2026-12-11 11:59:01\", \"_category\": \"Clarification - Financial Results\", \"_headline\": \"The Exchange has sought clarification from Propshop Events and Exhibitions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: 1.\\u00a0Financial results submitted is not as per format prescribed by SEBIThe response of the Company is awaited.\", \"_pdf_url\": null, \"_id\": \"106884603\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:SAHAJSOLAR",
@@ -11008,6 +11008,10 @@
     {
       "message_id": "<3684e61ec74667729cddbc8fde865423099bcb8f078f4e9e84d20374af718f99@gmail.com>",
       "sent_at": "2026-12-09T12:34:08.917936+00:00"
+    },
+    {
+      "message_id": "<3af5a6da1d823a68454dce166b51a3116dfd04da617dbbf67bce178b90eecc27@gmail.com>",
+      "sent_at": "2026-12-11T06:31:38.966742+00:00"
     },
     {
       "message_id": "<3c8e19bee5f68793cc87d9b21cf68f9bd0e08017f398f4e1cf3ef0393d6830d8@gmail.com>",
