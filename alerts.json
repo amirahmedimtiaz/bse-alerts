@@ -9321,8 +9321,8 @@
       "company_key": "NSE:TBI",
       "discovered_at": "2026-12-11T05:26:31.027260+00:00",
       "news_id": "106884557",
-      "payload": "{\"symbol\": \"TBI\", \"desc\": \"Clarification - Financial Results\", \"dt\": \"11-Dec-2026 10:55:48\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/-\", \"sm_name\": \"TBI Corn Limited\", \"sm_isin\": null, \"an_dt\": \"11-Dec-2026 10:55:48\", \"sort_date\": \"2026-12-11 10:55:48\", \"seq_id\": \"106884557\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"The Exchange has sought clarification from TBI Corn Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"11-Dec-2026 10:55:49\", \"difference\": \"00:00:01\", \"fileSize\": \"-\", \"attFileSize\": \"-\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"TBI Corn Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/TBI/TBI-Corn-Limited\", \"_subject\": \"Clarification - Financial Results\", \"_published\": \"2026-12-11 10:55:48\", \"_category\": \"Clarification - Financial Results\", \"_headline\": \"The Exchange has sought clarification from TBI Corn Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.\", \"_pdf_url\": null, \"_id\": \"106884557\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VIVIANA",
@@ -10999,20 +10999,12 @@
       "sent_at": "2026-12-09T11:59:08.628692+00:00"
     },
     {
-      "message_id": "<2cd2fb5b343fcc72d6cf96ebe554056c96ac5a87c3320280ef46c9207e4e4c70@gmail.com>",
-      "sent_at": "2026-12-08T14:12:33.082534+00:00"
-    },
-    {
       "message_id": "<3684e61ec74667729cddbc8fde865423099bcb8f078f4e9e84d20374af718f99@gmail.com>",
       "sent_at": "2026-12-09T12:34:08.917936+00:00"
     },
     {
       "message_id": "<3c8e19bee5f68793cc87d9b21cf68f9bd0e08017f398f4e1cf3ef0393d6830d8@gmail.com>",
       "sent_at": "2026-12-09T07:53:46.584479+00:00"
-    },
-    {
-      "message_id": "<3f833fe281994ea10da28853c905519a32cfc9c74c898968710a66dc5f2f7374@gmail.com>",
-      "sent_at": "2026-12-08T11:02:33.082728+00:00"
     },
     {
       "message_id": "<5815e1079814fce42902077974904f32fafac5741a81f4d1b9aafabd6c0ee02a@gmail.com>",
@@ -11027,8 +11019,8 @@
       "sent_at": "2026-12-09T12:49:08.820903+00:00"
     },
     {
-      "message_id": "<7ff3086bb92cba95f9e93a446f18eb72c5b6164feb1c6000cf0427996c1038ed@gmail.com>",
-      "sent_at": "2026-12-09T04:33:30.929790+00:00"
+      "message_id": "<826ae7b46b641d03f9a5e22e39bd36c347a527c06ba8183afacd28ac0b52f569@gmail.com>",
+      "sent_at": "2026-12-11T05:26:37.866818+00:00"
     },
     {
       "message_id": "<8cb9096adba1698cbd3eb0561104c292c0abadd3d33c8d99b033433d6f7c7e2f@gmail.com>",
@@ -11049,10 +11041,6 @@
     {
       "message_id": "<c7d1bdbec65ba1925f76dbc06dad07441c314313d8c5cd706bf5adca86708cb1@gmail.com>",
       "sent_at": "2026-12-09T11:49:09.381705+00:00"
-    },
-    {
-      "message_id": "<d0b89d7a78719353b0bbb335b9a675a0f0ca6f97cd0419d537dbdd4d3fc6aa46@gmail.com>",
-      "sent_at": "2026-12-08T13:07:33.272395+00:00"
     },
     {
       "message_id": "<df36f266ba0be6d8d40186a546d01dbe195324b04109574e60d26fea58912579@gmail.com>",
