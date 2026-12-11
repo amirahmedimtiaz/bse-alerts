@@ -10798,8 +10798,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-11T13:06:54.880751+00:00",
       "news_id": "106885105",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Price movement\", \"dt\": \"11-Dec-2026 18:35:11\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/-\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"11-Dec-2026 18:35:11\", \"sort_date\": \"2026-12-11 18:35:11\", \"seq_id\": \"106885105\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Significant movement in price has been observed in V Marc India Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"11-Dec-2026 18:35:12\", \"difference\": \"00:00:01\", \"fileSize\": \"-\", \"attFileSize\": \"-\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Price movement\", \"_published\": \"2026-12-11 18:35:11\", \"_category\": \"Price movement\", \"_headline\": \"Significant movement in price has been observed in V Marc India Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.\", \"_pdf_url\": null, \"_id\": \"106885105\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -11040,24 +11040,12 @@
       "sent_at": "2026-12-11T08:01:56.073256+00:00"
     },
     {
-      "message_id": "<3684e61ec74667729cddbc8fde865423099bcb8f078f4e9e84d20374af718f99@gmail.com>",
-      "sent_at": "2026-12-09T12:34:08.917936+00:00"
-    },
-    {
       "message_id": "<3af5a6da1d823a68454dce166b51a3116dfd04da617dbbf67bce178b90eecc27@gmail.com>",
       "sent_at": "2026-12-11T06:31:38.966742+00:00"
     },
     {
       "message_id": "<5815e1079814fce42902077974904f32fafac5741a81f4d1b9aafabd6c0ee02a@gmail.com>",
       "sent_at": "2026-12-10T09:25:20.686063+00:00"
-    },
-    {
-      "message_id": "<5d8e0b49ce78edabc1a751198026a74c26545dbf8608c19a0230534a6582b16d@gmail.com>",
-      "sent_at": "2026-12-09T12:39:09.159317+00:00"
-    },
-    {
-      "message_id": "<6b10c4eb3a3a1f86fa2a97b1c8498293197b614421ae91c2d848ce47e29f567d@gmail.com>",
-      "sent_at": "2026-12-09T12:49:08.820903+00:00"
     },
     {
       "message_id": "<826ae7b46b641d03f9a5e22e39bd36c347a527c06ba8183afacd28ac0b52f569@gmail.com>",
@@ -11096,8 +11084,8 @@
       "sent_at": "2026-12-10T07:00:21.876458+00:00"
     },
     {
-      "message_id": "<e801574af91ea4b19915cef4107d4788f4a9af56caadccccaa8e461315048d18@gmail.com>",
-      "sent_at": "2026-12-09T12:29:09.634591+00:00"
+      "message_id": "<ef192d81a23bb3ff5ac3cd2ea1e4d6b9379a6806a6f695993ede3671ca47f401@gmail.com>",
+      "sent_at": "2026-12-11T13:07:09.709021+00:00"
     }
   ],
   "metadata": [
