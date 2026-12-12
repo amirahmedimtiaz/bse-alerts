@@ -7207,8 +7207,8 @@
       "company_key": "544793",
       "discovered_at": "2026-12-12T12:43:00.342354+00:00",
       "news_id": "2c1cf1f4-9dc9-47de-bbbd-d9aaf639f82c",
-      "payload": "{\"NEWSID\": \"2c1cf1f4-9dc9-47de-bbbd-d9aaf639f82c\", \"SCRIP_CD\": 544793, \"XML_NAME\": \"ANN_544793_2C1CF1F4-9DC9-47DE-BBBD-D9AAF639F82C\", \"NEWSSUB\": \"Intimation Of Agreement Of Rent Entered By The Company\", \"DT_TM\": \"2026-12-12T18:09:17.09\", \"NEWS_DT\": \"2026-12-12T18:09:17.09\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"9e9e3257-0987-48b0-973c-939f79127f4f.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Agreement of Rent entered by the Company\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/\", \"SLONGNAME\": \"Susan Electricals India Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-12T18:09:17\", \"DissemDT\": \"2026-12-12T18:09:17.09\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 478890, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Susan Electricals India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/corp-announcements\", \"_subject\": \"Intimation Of Agreement Of Rent Entered By The Company\", \"_published\": \"2026-12-12T18:09:17.09\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of Agreement of Rent entered by the Company\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e9e3257-0987-48b0-973c-939f79127f4f.pdf\", \"_id\": \"2c1cf1f4-9dc9-47de-bbbd-d9aaf639f82c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544793",
@@ -11074,6 +11074,10 @@
   ],
   "deliveries": [
     {
+      "message_id": "<0d9155646fc8a94f4568c1e53da52d040f36c6827d99285db0da328337704626@gmail.com>",
+      "sent_at": "2026-12-12T12:43:21.450238+00:00"
+    },
+    {
       "message_id": "<0f1123ff9346241abff343d2ff02ca8737b2ea6fd4c0c54dbbce060502536b44@gmail.com>",
       "sent_at": "2026-12-11T16:22:12.354584+00:00"
     },
@@ -11100,10 +11104,6 @@
     {
       "message_id": "<8351e9339348215d40061b6e1671d85acf6493d89fe9bf594b15c376f24cd038@gmail.com>",
       "sent_at": "2026-12-11T12:16:56.158487+00:00"
-    },
-    {
-      "message_id": "<9a33f7a43645c84f3c1f8c178f418a1af4a5c68cb8ca79d2a0c8f076a83caf3e@gmail.com>",
-      "sent_at": "2026-12-10T10:25:19.840263+00:00"
     },
     {
       "message_id": "<a64a45781c5223cb19a8c75ec15d51f317cd3ec272c0c7dc7ec2b6f4bbf5fd59@gmail.com>",
