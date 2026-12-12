@@ -3308,8 +3308,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-12T06:42:46.134186+00:00",
       "news_id": "6bb41c22-5135-4810-a353-45cc6f5728ee",
-      "payload": "{\"NEWSID\": \"6bb41c22-5135-4810-a353-45cc6f5728ee\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_6BB41C22-5135-4810-A353-45CC6F5728EE\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Change in Directorate\", \"DT_TM\": \"2026-12-12T12:11:49.39\", \"NEWS_DT\": \"2026-12-12T12:11:49.39\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"33a5f0ad-815d-4fc5-aacb-2ee76abe180d.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith change in designation of Mr. Sunil Rathi\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 15, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-12T12:11:49\", \"DissemDT\": \"2026-12-12T12:11:49.39\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1115398, \"SUBCATNAME\": \"Change in Directorate\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Change in Directorate\", \"_published\": \"2026-12-12T12:11:49.39\", \"_category\": \"Company Update\", \"_headline\": \"Please find attached herewith change in designation of Mr. Sunil Rathi\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/33a5f0ad-815d-4fc5-aacb-2ee76abe180d.pdf\", \"_id\": \"6bb41c22-5135-4810-a353-45cc6f5728ee\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -11097,16 +11097,16 @@
       "sent_at": "2026-12-11T12:11:56.148928+00:00"
     },
     {
-      "message_id": "<df36f266ba0be6d8d40186a546d01dbe195324b04109574e60d26fea58912579@gmail.com>",
-      "sent_at": "2026-12-10T06:40:20.077398+00:00"
-    },
-    {
       "message_id": "<e5f120cbd5f279973673f3f3363983eaefd3c836aa731c23b907125147a34060@gmail.com>",
       "sent_at": "2026-12-10T07:00:21.876458+00:00"
     },
     {
       "message_id": "<ef192d81a23bb3ff5ac3cd2ea1e4d6b9379a6806a6f695993ede3671ca47f401@gmail.com>",
       "sent_at": "2026-12-11T13:07:09.709021+00:00"
+    },
+    {
+      "message_id": "<fb6be183cf5be23006bda97ec9cf159e777484d5ddb2d1cfbf086d65886c863d@gmail.com>",
+      "sent_at": "2026-12-12T06:43:00.394620+00:00"
     }
   ],
   "metadata": [
