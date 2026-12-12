@@ -3161,8 +3161,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-12T06:47:43.109718+00:00",
       "news_id": "0db7d89f-c3d7-4fc5-be92-df6a2d3f04ab",
-      "payload": "{\"NEWSID\": \"0db7d89f-c3d7-4fc5-be92-df6a2d3f04ab\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_0DB7D89F-C3D7-4FC5-BE92-DF6A2D3F04AB\", \"NEWSSUB\": \"Appointment Of Chief Executive Officer Of The Company\", \"DT_TM\": \"2026-12-12T12:16:40.833\", \"NEWS_DT\": \"2026-12-12T12:16:40.833\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"8533b55a-eff5-4c8e-89ed-9d3b40840690.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith intimation of appointment of Chief Financial Officer of the Company\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-12T12:16:40\", \"DissemDT\": \"2026-12-12T12:16:40.833\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1115398, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Appointment Of Chief Executive Officer Of The Company\", \"_published\": \"2026-12-12T12:16:40.833\", \"_category\": \"Company Update\", \"_headline\": \"Please find attached herewith intimation of appointment of Chief Financial Officer of the Company\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/8533b55a-eff5-4c8e-89ed-9d3b40840690.pdf\", \"_id\": \"0db7d89f-c3d7-4fc5-be92-df6a2d3f04ab\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -11078,6 +11078,10 @@
     {
       "message_id": "<3af5a6da1d823a68454dce166b51a3116dfd04da617dbbf67bce178b90eecc27@gmail.com>",
       "sent_at": "2026-12-11T06:31:38.966742+00:00"
+    },
+    {
+      "message_id": "<3e33d65d9e07c3593cbc20cecb12c84a6e020ed55aa49919cad3a49917bc1ca3@gmail.com>",
+      "sent_at": "2026-12-12T06:48:00.408293+00:00"
     },
     {
       "message_id": "<5815e1079814fce42902077974904f32fafac5741a81f4d1b9aafabd6c0ee02a@gmail.com>",
