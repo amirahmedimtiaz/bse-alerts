@@ -3308,8 +3308,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-12T06:32:45.613641+00:00",
       "news_id": "6e7dd950-f0a9-4b67-beee-9c7a4b6eec1c",
-      "payload": "{\"NEWSID\": \"6e7dd950-f0a9-4b67-beee-9c7a4b6eec1c\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_6E7DD950-F0A9-4B67-BEEE-9C7A4B6EEC1C\", \"NEWSSUB\": \"Board Meeting Outcome for Outcome Of The Board Meeting- Regulation 30 And Other Applicable Regulations Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations 2015.\", \"DT_TM\": \"2026-12-12T12:01:55.713\", \"NEWS_DT\": \"2026-12-12T12:01:55.713\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"5c96f0eb-aa2f-4185-831c-608168c24a7b.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith Outcome of Board Meeting held on 12th December 2026\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 223, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-12T12:01:52\", \"DissemDT\": \"2026-12-12T12:01:55.713\", \"TimeDiff\": \"00:00:03\", \"Fld_Attachsize\": 1115398, \"SUBCATNAME\": \"Outcome without intimation\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Board Meeting Outcome for Outcome Of The Board Meeting- Regulation 30 And Other Applicable Regulations Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations 2015.\", \"_published\": \"2026-12-12T12:01:55.713\", \"_category\": \"Others\", \"_headline\": \"Please find attached herewith Outcome of Board Meeting held on 12th December 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c96f0eb-aa2f-4185-831c-608168c24a7b.pdf\", \"_id\": \"6e7dd950-f0a9-4b67-beee-9c7a4b6eec1c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -11058,6 +11058,10 @@
       "sent_at": "2026-12-11T08:01:56.073256+00:00"
     },
     {
+      "message_id": "<2e177095db0584e526e44bb6d127d6e179a88df4db877839a654d6ea20eb6bcd@gmail.com>",
+      "sent_at": "2026-12-12T06:33:00.856215+00:00"
+    },
+    {
       "message_id": "<3af5a6da1d823a68454dce166b51a3116dfd04da617dbbf67bce178b90eecc27@gmail.com>",
       "sent_at": "2026-12-11T06:31:38.966742+00:00"
     },
@@ -11080,10 +11084,6 @@
     {
       "message_id": "<a64a45781c5223cb19a8c75ec15d51f317cd3ec272c0c7dc7ec2b6f4bbf5fd59@gmail.com>",
       "sent_at": "2026-12-11T07:11:42.117853+00:00"
-    },
-    {
-      "message_id": "<af5db86cea2ab702629d800296c38f78a3311b13187906e6dcef831b03954ae1@gmail.com>",
-      "sent_at": "2026-12-09T16:34:29.246438+00:00"
     },
     {
       "message_id": "<c84faa6b1890940cd98ad1d3a65212af3195a1a018d3595e03aa7e3ea49953f0@gmail.com>",
