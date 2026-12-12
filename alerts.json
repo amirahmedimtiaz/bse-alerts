@@ -8110,8 +8110,8 @@
       "company_key": "544905",
       "discovered_at": "2026-12-12T10:03:13.867911+00:00",
       "news_id": "b3e6f52a-8ccc-4851-8eb7-4c4ee01157b4",
-      "payload": "{\"NEWSID\": \"b3e6f52a-8ccc-4851-8eb7-4c4ee01157b4\", \"SCRIP_CD\": 544905, \"XML_NAME\": \"ANN_544905_B3E6F52A-8CCC-4851-8EB7-4C4EE01157B4\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-12T15:29:57.653\", \"NEWS_DT\": \"2026-12-12T15:29:57.653\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"62e84600-1e21-4709-8bee-04303be5933b.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Submission of Newspaper Advertisement for Publication of Notice of Postal Ballot\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/farm-peace-ltd/farmpeace/544905/\", \"SLONGNAME\": \"Farm Peace Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-12T15:29:57\", \"DissemDT\": \"2026-12-12T15:29:57.653\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1757204, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Farm Peace Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/farm-peace-ltd/farmpeace/544905/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-12T15:29:57.653\", \"_category\": \"Company Update\", \"_headline\": \"Submission of Newspaper Advertisement for Publication of Notice of Postal Ballot\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/62e84600-1e21-4709-8bee-04303be5933b.pdf\", \"_id\": \"b3e6f52a-8ccc-4851-8eb7-4c4ee01157b4\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544905",
@@ -11071,10 +11071,6 @@
       "sent_at": "2026-12-11T16:22:12.354584+00:00"
     },
     {
-      "message_id": "<1a33d4ed87118c628614e9b772ec848ec7d2499b2c040c7434160bd99a3de9c8@gmail.com>",
-      "sent_at": "2026-12-10T09:55:20.983222+00:00"
-    },
-    {
       "message_id": "<1cf835d9c844def7dfa7b6f16356ce2f7f82daf1ec336728d4be5c19c3471f74@gmail.com>",
       "sent_at": "2026-12-11T08:01:56.073256+00:00"
     },
@@ -11089,10 +11085,6 @@
     {
       "message_id": "<3e33d65d9e07c3593cbc20cecb12c84a6e020ed55aa49919cad3a49917bc1ca3@gmail.com>",
       "sent_at": "2026-12-12T06:48:00.408293+00:00"
-    },
-    {
-      "message_id": "<5815e1079814fce42902077974904f32fafac5741a81f4d1b9aafabd6c0ee02a@gmail.com>",
-      "sent_at": "2026-12-10T09:25:20.686063+00:00"
     },
     {
       "message_id": "<826ae7b46b641d03f9a5e22e39bd36c347a527c06ba8183afacd28ac0b52f569@gmail.com>",
@@ -11111,12 +11103,12 @@
       "sent_at": "2026-12-11T07:11:42.117853+00:00"
     },
     {
-      "message_id": "<c84faa6b1890940cd98ad1d3a65212af3195a1a018d3595e03aa7e3ea49953f0@gmail.com>",
-      "sent_at": "2026-12-11T12:11:56.148928+00:00"
+      "message_id": "<be80670d5bbe85bff384b4911f8232ea285d01697b5decb655d6323e163b362d@gmail.com>",
+      "sent_at": "2026-12-12T10:03:21.321214+00:00"
     },
     {
-      "message_id": "<e5f120cbd5f279973673f3f3363983eaefd3c836aa731c23b907125147a34060@gmail.com>",
-      "sent_at": "2026-12-10T07:00:21.876458+00:00"
+      "message_id": "<c84faa6b1890940cd98ad1d3a65212af3195a1a018d3595e03aa7e3ea49953f0@gmail.com>",
+      "sent_at": "2026-12-11T12:11:56.148928+00:00"
     },
     {
       "message_id": "<ef192d81a23bb3ff5ac3cd2ea1e4d6b9379a6806a6f695993ede3671ca47f401@gmail.com>",
