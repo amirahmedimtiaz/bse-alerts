@@ -10105,8 +10105,8 @@
       "company_key": "NSE:VIVIANA",
       "discovered_at": "2026-12-14T07:15:59.143377+00:00",
       "news_id": "nse-fallback:7e628ad3bda465ad1b51f653e21f85b0b6e4d3d6ec588bffcbf08903b6f6d494",
-      "payload": "{\"an_dt\": \"14-Dec-2026 12:44:31\", \"attFilePath\": null, \"attFileSize\": \"0 Bytes\", \"attchmntFile\": \"-\", \"attchmntText\": \"The Exchange has sought clarification from Viviana Power Tech Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.\", \"bflag\": null, \"csvName\": null, \"desc\": \"Clarification - Financial Results\", \"difference\": \"00:00:01\", \"dt\": \"14122026124431\", \"exchdisstime\": \"14-Dec-2026 12:44:32\", \"fileSize\": \"0 Bytes\", \"hasXbrl\": true, \"nasUploadFlag\": null, \"objUploadFlag\": null, \"old_new\": null, \"orgid\": null, \"seq_id\": \"106886161\", \"smIndustry\": null, \"sm_isin\": \"INE0MEG01014\", \"sm_name\": \"Viviana Power Tech Limited\", \"sort_date\": \"2026-12-14 12:44:31\", \"symbol\": \"VIVIANA\", \"voiceSummary\": null, \"voiceUrl\": null, \"_exchange\": \"NSE\", \"_company_name\": \"Viviana Power Tech Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VIVIANA/Viviana-Power-Tech-Limited\", \"_subject\": \"Clarification - Financial Results\", \"_published\": \"2026-12-14 12:44:31\", \"_category\": \"Clarification - Financial Results\", \"_headline\": \"The Exchange has sought clarification from Viviana Power Tech Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.\", \"_pdf_url\": \"-\", \"_id\": \"nse-fallback:7e628ad3bda465ad1b51f653e21f85b0b6e4d3d6ec588bffcbf08903b6f6d494\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VIVIANA",
@@ -11101,6 +11101,10 @@
     {
       "message_id": "<81ba34192fba8dcc61ba43bc3a078c24445260ed94493e324d07a4f421648b7a@gmail.com>",
       "sent_at": "2026-12-12T13:08:21.329852+00:00"
+    },
+    {
+      "message_id": "<834f80f9ebef40472d4b4c437df20cac71b2f05b10c56748155e6fcb9f5b30da@gmail.com>",
+      "sent_at": "2026-12-14T07:16:05.633492+00:00"
     },
     {
       "message_id": "<be80670d5bbe85bff384b4911f8232ea285d01697b5decb655d6323e163b362d@gmail.com>",
