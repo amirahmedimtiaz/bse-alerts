@@ -4603,8 +4603,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-14T10:46:10.230894+00:00",
       "news_id": "8a12a5fb-f808-4b53-b4c1-caf8a9dd62f1",
-      "payload": "{\"NEWSID\": \"8a12a5fb-f808-4b53-b4c1-caf8a9dd62f1\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_8A12A5FB-F808-4B53-B4C1-CAF8A9DD62F1\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Resignation of Chief Financial Officer (CFO)\", \"DT_TM\": \"2026-12-14T16:12:41.683\", \"NEWS_DT\": \"2026-12-14T16:12:41.683\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"93ecafe2-e841-460a-b8f0-b98535c6b702.pdf\", \"MORE\": \"Pursuant to Regulation 30 read with Para A, Part A of schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015, as amended, we wish to inform you that Mr. Ravi Dusad, presently serving as Chief Financial Officer (Key Managerial Personnel) of the company, shall relinquish his responsibilities as Chief Financial Officer (Key Managerial Personnel) with effect from the close of business hour on 14th December 2026.\", \"HEADLINE\": \"Pursuant to Regulation 30 read with Para A, Part A of schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015, as amended, ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 106, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-14T16:12:41\", \"DissemDT\": \"2026-12-14T16:12:41.683\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 837623, \"SUBCATNAME\": \"Resignation of Chief Financial Officer (CFO)\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Resignation of Chief Financial Officer (CFO)\", \"_published\": \"2026-12-14T16:12:41.683\", \"_category\": \"Company Update\", \"_headline\": \"Pursuant to Regulation 30 read with Para A, Part A of schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015, as amended, ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/93ecafe2-e841-460a-b8f0-b98535c6b702.pdf\", \"_id\": \"8a12a5fb-f808-4b53-b4c1-caf8a9dd62f1\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -11114,12 +11114,12 @@
       "sent_at": "2026-12-14T07:16:05.633492+00:00"
     },
     {
-      "message_id": "<be80670d5bbe85bff384b4911f8232ea285d01697b5decb655d6323e163b362d@gmail.com>",
-      "sent_at": "2026-12-12T10:03:21.321214+00:00"
-    },
-    {
       "message_id": "<ef231aa20ae2f0e136af09e0b5412d5ec79bc3d44bb8b36a90a0ba2a691a2938@gmail.com>",
       "sent_at": "2026-12-14T07:01:05.131060+00:00"
+    },
+    {
+      "message_id": "<ef89cb26f93b21ce9262b04bf3ac8902e222d4edb7f4341ecc1be81242a3c3b2@gmail.com>",
+      "sent_at": "2026-12-14T10:46:21.966455+00:00"
     }
   ],
   "metadata": [
