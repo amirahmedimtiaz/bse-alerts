@@ -8208,8 +8208,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-14T20:31:59.037686+00:00",
       "news_id": "block:recovery:2026-12-14T20:31:59.037686+00:00",
-      "payload": "{\"_id\": \"block:recovery:2026-12-14T20:31:59.037686+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage restored] block\", \"_body\": \"block recovered; successful window through 2026-12-15. Late items retained.\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-14T20:31:59.037686+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -8257,8 +8257,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-14T20:31:59.037686+00:00",
       "news_id": "bulk:recovery:2026-12-14T20:31:59.037686+00:00",
-      "payload": "{\"_id\": \"bulk:recovery:2026-12-14T20:31:59.037686+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage restored] bulk\", \"_body\": \"bulk recovered; successful window through 2026-12-15. Late items retained.\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-14T20:31:59.037686+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -8306,8 +8306,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-14T20:31:59.037686+00:00",
       "news_id": "capital:recovery:2026-12-14T20:31:59.037686+00:00",
-      "payload": "{\"_id\": \"capital:recovery:2026-12-14T20:31:59.037686+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage restored] capital\", \"_body\": \"capital recovered; successful window through 2026-12-15. Late items retained.\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-14T20:31:59.037686+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -8362,8 +8362,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-14T20:31:59.037686+00:00",
       "news_id": "pit:recovery:2026-12-14T20:31:59.037686+00:00",
-      "payload": "{\"_id\": \"pit:recovery:2026-12-14T20:31:59.037686+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage restored] pit\", \"_body\": \"pit recovered; successful window through 2026-12-15. Late items retained.\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-14T20:31:59.037686+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -8411,8 +8411,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-14T20:31:59.037686+00:00",
       "news_id": "pledge:recovery:2026-12-14T20:31:59.037686+00:00",
-      "payload": "{\"_id\": \"pledge:recovery:2026-12-14T20:31:59.037686+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage restored] pledge\", \"_body\": \"pledge recovered; successful window through 2026-12-15. Late items retained.\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-14T20:31:59.037686+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -8460,8 +8460,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-14T20:31:59.037686+00:00",
       "news_id": "sast:recovery:2026-12-14T20:31:59.037686+00:00",
-      "payload": "{\"_id\": \"sast:recovery:2026-12-14T20:31:59.037686+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage restored] sast\", \"_body\": \"sast recovered; successful window through 2026-12-15. Late items retained.\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-14T20:31:59.037686+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -8509,8 +8509,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-14T20:31:59.037686+00:00",
       "news_id": "shareholding:recovery:2026-12-14T20:31:59.037686+00:00",
-      "payload": "{\"_id\": \"shareholding:recovery:2026-12-14T20:31:59.037686+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage restored] shareholding\", \"_body\": \"shareholding recovered; successful window through 2026-12-15. Late items retained.\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-14T20:31:59.037686+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -11244,6 +11244,10 @@
     {
       "message_id": "<2714dd18cba9bcaebd2c00695e502d3d8f2c97bddb91093776ba04c4b0ea8acb@gmail.com>",
       "sent_at": "2026-12-14T12:56:22.067566+00:00"
+    },
+    {
+      "message_id": "<53cf25b798b7bb63f1bc6923116eba542e5eb3e6dce987f71aa3407f93e5e4ce@gmail.com>",
+      "sent_at": "2026-12-14T20:32:05.426784+00:00"
     },
     {
       "message_id": "<7190bc37dc9532830a307d6e4323050f9f7ae65e12fb6185b91276ba0db70051@gmail.com>",
