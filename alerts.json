@@ -9006,8 +9006,8 @@
       "company_key": "NSE:BHADORA",
       "discovered_at": "2026-12-14T12:56:07.107933+00:00",
       "news_id": "106886532",
-      "payload": "{\"symbol\": \"BHADORA\", \"desc\": \"Updates\", \"dt\": \"14-Dec-2026 18:24:49\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/BHADORA_14122026182435_Cover_1412.pdf\", \"sm_name\": \"Bhadora Industries Limited\", \"sm_isin\": null, \"an_dt\": \"14-Dec-2026 18:24:49\", \"sort_date\": \"2026-12-14 18:24:49\", \"seq_id\": \"106886532\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Bhadora Industries Limited has informed the Exchange regarding 'Commencement of New Manufacturing unit'.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"14-Dec-2026 18:24:50\", \"difference\": \"00:00:01\", \"fileSize\": \"999.28 KB\", \"attFileSize\": \"999.28 KB\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Bhadora Industries Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/BHADORA/Bhadora-Industries-Limited\", \"_subject\": \"Updates\", \"_published\": \"2026-12-14 18:24:49\", \"_category\": \"Updates\", \"_headline\": \"Bhadora Industries Limited has informed the Exchange regarding 'Commencement of New Manufacturing unit'.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/BHADORA_14122026182435_Cover_1412.pdf\", \"_id\": \"106886532\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:BIOPOL",
@@ -11137,8 +11137,8 @@
   ],
   "deliveries": [
     {
-      "message_id": "<0d9155646fc8a94f4568c1e53da52d040f36c6827d99285db0da328337704626@gmail.com>",
-      "sent_at": "2026-12-12T12:43:21.450238+00:00"
+      "message_id": "<2714dd18cba9bcaebd2c00695e502d3d8f2c97bddb91093776ba04c4b0ea8acb@gmail.com>",
+      "sent_at": "2026-12-14T12:56:22.067566+00:00"
     },
     {
       "message_id": "<7190bc37dc9532830a307d6e4323050f9f7ae65e12fb6185b91276ba0db70051@gmail.com>",
