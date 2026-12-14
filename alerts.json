@@ -3518,8 +3518,8 @@
       "company_key": "538706",
       "discovered_at": "2026-12-14T10:51:04.739561+00:00",
       "news_id": "513ef0ab-288b-4333-a33a-d0c4149471d6",
-      "payload": "{\"NEWSID\": \"513ef0ab-288b-4333-a33a-d0c4149471d6\", \"SCRIP_CD\": 538706, \"XML_NAME\": \"ANN_538706_513EF0AB-288B-4333-A33A-D0C4149471D6\", \"NEWSSUB\": \"Board Meeting Outcome for The Meeting Of The Board Of Directors Held On December 14, 2026.\", \"DT_TM\": \"2026-12-14T16:19:05.98\", \"NEWS_DT\": \"2026-12-14T16:19:05.98\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"9f165d52-3d40-4cb2-8a43-a4d60ead6134.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith the outcome of the Board meeting held today i.e., December 14, 2026, under Regulation 30 of the SEBI LODR Regulations, 2015.\", \"CATEGORYNAME\": \"Board Meeting\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/ultracab-(india)-ltd/ultracab/538706/\", \"SLONGNAME\": \"Ultracab (India) Ltd\", \"AGENDA_ID\": 198, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-14T16:19:04\", \"DissemDT\": \"2026-12-14T16:19:05.98\", \"TimeDiff\": \"00:00:01\", \"Fld_Attachsize\": 3426990, \"SUBCATNAME\": \"Outcome of Board Meeting\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Ultracab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/ultracab-india-ltd/ultracab/538706/corp-announcements\", \"_subject\": \"Board Meeting Outcome for The Meeting Of The Board Of Directors Held On December 14, 2026.\", \"_published\": \"2026-12-14T16:19:05.98\", \"_category\": \"Board Meeting\", \"_headline\": \"Enclosed herewith the outcome of the Board meeting held today i.e., December 14, 2026, under Regulation 30 of the SEBI LODR Regulations, 2015.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/9f165d52-3d40-4cb2-8a43-a4d60ead6134.pdf\", \"_id\": \"513ef0ab-288b-4333-a33a-d0c4149471d6\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "538706",
@@ -11119,6 +11119,10 @@
     {
       "message_id": "<834f80f9ebef40472d4b4c437df20cac71b2f05b10c56748155e6fcb9f5b30da@gmail.com>",
       "sent_at": "2026-12-14T07:16:05.633492+00:00"
+    },
+    {
+      "message_id": "<85606a896611bc440b0fd842b62a44c94374e5fd18c3a57676fcd28e49526677@gmail.com>",
+      "sent_at": "2026-12-14T10:51:22.111710+00:00"
     },
     {
       "message_id": "<ef231aa20ae2f0e136af09e0b5412d5ec79bc3d44bb8b36a90a0ba2a691a2938@gmail.com>",
