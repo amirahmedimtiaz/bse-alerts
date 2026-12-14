@@ -3602,8 +3602,8 @@
       "company_key": "538706",
       "discovered_at": "2026-12-14T14:11:06.267913+00:00",
       "news_id": "98ef75a6-6fa2-46d7-89bb-fe6c70a4ecb5",
-      "payload": "{\"NEWSID\": \"98ef75a6-6fa2-46d7-89bb-fe6c70a4ecb5\", \"SCRIP_CD\": 538706, \"XML_NAME\": \"ANN_538706_98EF75A6-6FA2-46D7-89BB-FE6C70A4ECB5\", \"NEWSSUB\": \"Shareholder Meeting / Postal Ballot-Notice of Postal Ballot\", \"DT_TM\": \"2026-12-14T19:40:49.73\", \"NEWS_DT\": \"2026-12-14T19:40:49.73\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"b7ae70c2-398d-4acb-8530-702a440dcd6c.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith Postal Ballot Notice\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/ultracab-(india)-ltd/ultracab/538706/\", \"SLONGNAME\": \"Ultracab (India) Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-14T19:40:49\", \"DissemDT\": \"2026-12-14T19:40:49.73\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3829468, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Ultracab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/ultracab-india-ltd/ultracab/538706/corp-announcements\", \"_subject\": \"Shareholder Meeting / Postal Ballot-Notice of Postal Ballot\", \"_published\": \"2026-12-14T19:40:49.73\", \"_category\": \"AGM/EGM\", \"_headline\": \"Enclosed herewith Postal Ballot Notice\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/b7ae70c2-398d-4acb-8530-702a440dcd6c.pdf\", \"_id\": \"98ef75a6-6fa2-46d7-89bb-fe6c70a4ecb5\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "538706",
@@ -11152,10 +11152,6 @@
       "sent_at": "2026-12-14T10:56:21.814434+00:00"
     },
     {
-      "message_id": "<81ba34192fba8dcc61ba43bc3a078c24445260ed94493e324d07a4f421648b7a@gmail.com>",
-      "sent_at": "2026-12-12T13:08:21.329852+00:00"
-    },
-    {
       "message_id": "<834f80f9ebef40472d4b4c437df20cac71b2f05b10c56748155e6fcb9f5b30da@gmail.com>",
       "sent_at": "2026-12-14T07:16:05.633492+00:00"
     },
@@ -11166,6 +11162,10 @@
     {
       "message_id": "<a347b525512ac161b932ba7e93daf501454c9ecc83a38134f9e620080a20a539@gmail.com>",
       "sent_at": "2026-12-14T12:26:21.998799+00:00"
+    },
+    {
+      "message_id": "<e359cc63fb9db93f8395416d6febd2b48fee3536dfc3629162cc57e9b89c13a0@gmail.com>",
+      "sent_at": "2026-12-14T14:11:22.349044+00:00"
     },
     {
       "message_id": "<ef231aa20ae2f0e136af09e0b5412d5ec79bc3d44bb8b36a90a0ba2a691a2938@gmail.com>",
