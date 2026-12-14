@@ -6241,8 +6241,8 @@
       "company_key": "544524",
       "discovered_at": "2026-12-14T07:00:44.205493+00:00",
       "news_id": "227d1301-04f5-4ee0-b339-92543f84d70a",
-      "payload": "{\"NEWSID\": \"227d1301-04f5-4ee0-b339-92543f84d70a\", \"SCRIP_CD\": 544524, \"XML_NAME\": \"ANN_544524_227D1301-04F5-4EE0-B339-92543F84D70A\", \"NEWSSUB\": \"Announcement Under Regulation 30 Of SEBI LODR Regulations 2015\", \"DT_TM\": \"2026-12-14T12:30:29.247\", \"NEWS_DT\": \"2026-12-14T12:30:29.247\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"4122c4e1-d980-493e-b0e2-1f72ce2cfd90.pdf\", \"MORE\": \"\", \"HEADLINE\": \"BSE Intimation regarding the record  highest turnover for the month of November 2026 by JD Cables Limited of Rs. 51.37 Crores under Cabel and Conductor Division.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/\", \"SLONGNAME\": \"JD Cables Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-14T12:30:29\", \"DissemDT\": \"2026-12-14T12:30:29.247\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 722661, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"JD Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 Of SEBI LODR Regulations 2015\", \"_published\": \"2026-12-14T12:30:29.247\", \"_category\": \"Company Update\", \"_headline\": \"BSE Intimation regarding the record  highest turnover for the month of November 2026 by JD Cables Limited of Rs. 51.37 Crores under Cabel and Conductor Division.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/4122c4e1-d980-493e-b0e2-1f72ce2cfd90.pdf\", \"_id\": \"227d1301-04f5-4ee0-b339-92543f84d70a\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544524",
@@ -11092,56 +11092,16 @@
       "sent_at": "2026-12-12T12:43:21.450238+00:00"
     },
     {
-      "message_id": "<0f1123ff9346241abff343d2ff02ca8737b2ea6fd4c0c54dbbce060502536b44@gmail.com>",
-      "sent_at": "2026-12-11T16:22:12.354584+00:00"
-    },
-    {
-      "message_id": "<1cf835d9c844def7dfa7b6f16356ce2f7f82daf1ec336728d4be5c19c3471f74@gmail.com>",
-      "sent_at": "2026-12-11T08:01:56.073256+00:00"
-    },
-    {
-      "message_id": "<2e177095db0584e526e44bb6d127d6e179a88df4db877839a654d6ea20eb6bcd@gmail.com>",
-      "sent_at": "2026-12-12T06:33:00.856215+00:00"
-    },
-    {
-      "message_id": "<3af5a6da1d823a68454dce166b51a3116dfd04da617dbbf67bce178b90eecc27@gmail.com>",
-      "sent_at": "2026-12-11T06:31:38.966742+00:00"
-    },
-    {
-      "message_id": "<3e33d65d9e07c3593cbc20cecb12c84a6e020ed55aa49919cad3a49917bc1ca3@gmail.com>",
-      "sent_at": "2026-12-12T06:48:00.408293+00:00"
-    },
-    {
       "message_id": "<81ba34192fba8dcc61ba43bc3a078c24445260ed94493e324d07a4f421648b7a@gmail.com>",
       "sent_at": "2026-12-12T13:08:21.329852+00:00"
-    },
-    {
-      "message_id": "<826ae7b46b641d03f9a5e22e39bd36c347a527c06ba8183afacd28ac0b52f569@gmail.com>",
-      "sent_at": "2026-12-11T05:26:37.866818+00:00"
-    },
-    {
-      "message_id": "<8351e9339348215d40061b6e1671d85acf6493d89fe9bf594b15c376f24cd038@gmail.com>",
-      "sent_at": "2026-12-11T12:16:56.158487+00:00"
-    },
-    {
-      "message_id": "<a64a45781c5223cb19a8c75ec15d51f317cd3ec272c0c7dc7ec2b6f4bbf5fd59@gmail.com>",
-      "sent_at": "2026-12-11T07:11:42.117853+00:00"
     },
     {
       "message_id": "<be80670d5bbe85bff384b4911f8232ea285d01697b5decb655d6323e163b362d@gmail.com>",
       "sent_at": "2026-12-12T10:03:21.321214+00:00"
     },
     {
-      "message_id": "<c84faa6b1890940cd98ad1d3a65212af3195a1a018d3595e03aa7e3ea49953f0@gmail.com>",
-      "sent_at": "2026-12-11T12:11:56.148928+00:00"
-    },
-    {
-      "message_id": "<ef192d81a23bb3ff5ac3cd2ea1e4d6b9379a6806a6f695993ede3671ca47f401@gmail.com>",
-      "sent_at": "2026-12-11T13:07:09.709021+00:00"
-    },
-    {
-      "message_id": "<fb6be183cf5be23006bda97ec9cf159e777484d5ddb2d1cfbf086d65886c863d@gmail.com>",
-      "sent_at": "2026-12-12T06:43:00.394620+00:00"
+      "message_id": "<ef231aa20ae2f0e136af09e0b5412d5ec79bc3d44bb8b36a90a0ba2a691a2938@gmail.com>",
+      "sent_at": "2026-12-14T07:01:05.131060+00:00"
     }
   ],
   "metadata": [
