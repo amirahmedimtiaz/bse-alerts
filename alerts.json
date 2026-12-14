@@ -3532,8 +3532,8 @@
       "company_key": "538706",
       "discovered_at": "2026-12-14T10:56:06.187652+00:00",
       "news_id": "757de54b-ebc7-41f8-9f7a-93a38a65678e",
-      "payload": "{\"NEWSID\": \"757de54b-ebc7-41f8-9f7a-93a38a65678e\", \"SCRIP_CD\": 538706, \"XML_NAME\": \"ANN_538706_757DE54B-EBC7-41F8-9F7A-93A38A65678E\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Preferential Issue\", \"DT_TM\": \"2026-12-14T16:21:28.727\", \"NEWS_DT\": \"2026-12-14T16:21:28.727\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"0f237135-af15-47f2-9233-a21d1fc08b45.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith Announcement under Regulation 30 of SEBI LODR Regulations, 2015 for Issuence of Convertible Warrants on Preferential basis.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/ultracab-(india)-ltd/ultracab/538706/\", \"SLONGNAME\": \"Ultracab (India) Ltd\", \"AGENDA_ID\": 140, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-14T16:21:28\", \"DissemDT\": \"2026-12-14T16:21:28.727\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3426990, \"SUBCATNAME\": \"Preferential Issue\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Ultracab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/ultracab-india-ltd/ultracab/538706/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Preferential Issue\", \"_published\": \"2026-12-14T16:21:28.727\", \"_category\": \"Company Update\", \"_headline\": \"Enclosed herewith Announcement under Regulation 30 of SEBI LODR Regulations, 2015 for Issuence of Convertible Warrants on Preferential basis.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/0f237135-af15-47f2-9233-a21d1fc08b45.pdf\", \"_id\": \"757de54b-ebc7-41f8-9f7a-93a38a65678e\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "538706",
@@ -3581,8 +3581,8 @@
       "company_key": "538706",
       "discovered_at": "2026-12-14T10:56:06.187766+00:00",
       "news_id": "95a79dad-52d4-4200-af4d-7fbaf372a7b2",
-      "payload": "{\"NEWSID\": \"95a79dad-52d4-4200-af4d-7fbaf372a7b2\", \"SCRIP_CD\": 538706, \"XML_NAME\": \"ANN_538706_95A79DAD-52D4-4200-AF4D-7FBAF372A7B2\", \"NEWSSUB\": \"Announcement Pursuant To Increase In Authorised Share Capital Of The Company\", \"DT_TM\": \"2026-12-14T16:23:12.527\", \"NEWS_DT\": \"2026-12-14T16:23:12.527\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"c0a7f7ec-1953-4235-8229-3d35f3250b18.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith announcement under Regulation 30 of SEBI LODR Regulation pursuant to increase in Authorised Share Capital of the Company.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/ultracab-(india)-ltd/ultracab/538706/\", \"SLONGNAME\": \"Ultracab (India) Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-14T16:23:12\", \"DissemDT\": \"2026-12-14T16:23:12.527\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3426990, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Ultracab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/ultracab-india-ltd/ultracab/538706/corp-announcements\", \"_subject\": \"Announcement Pursuant To Increase In Authorised Share Capital Of The Company\", \"_published\": \"2026-12-14T16:23:12.527\", \"_category\": \"Company Update\", \"_headline\": \"Enclosed herewith announcement under Regulation 30 of SEBI LODR Regulation pursuant to increase in Authorised Share Capital of the Company.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/c0a7f7ec-1953-4235-8229-3d35f3250b18.pdf\", \"_id\": \"95a79dad-52d4-4200-af4d-7fbaf372a7b2\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "538706",
@@ -11125,6 +11125,10 @@
     {
       "message_id": "<0d9155646fc8a94f4568c1e53da52d040f36c6827d99285db0da328337704626@gmail.com>",
       "sent_at": "2026-12-12T12:43:21.450238+00:00"
+    },
+    {
+      "message_id": "<7190bc37dc9532830a307d6e4323050f9f7ae65e12fb6185b91276ba0db70051@gmail.com>",
+      "sent_at": "2026-12-14T10:56:21.814434+00:00"
     },
     {
       "message_id": "<81ba34192fba8dcc61ba43bc3a078c24445260ed94493e324d07a4f421648b7a@gmail.com>",
