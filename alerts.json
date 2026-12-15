@@ -7095,8 +7095,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-15T09:22:23.591895+00:00",
       "news_id": "bda373c1-a121-4605-a5f5-ea9a4188a214",
-      "payload": "{\"NEWSID\": \"bda373c1-a121-4605-a5f5-ea9a4188a214\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_BDA373C1-A121-4605-A5F5-EA9A4188A214\", \"NEWSSUB\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"DT_TM\": \"2026-12-15T14:48:39.477\", \"NEWS_DT\": \"2026-12-15T14:48:39.477\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"BDA373C1_A121_4605_A5F5_EA9A4188A214_144830.pdf\", \"MORE\": \"\", \"HEADLINE\": \"The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Pawan Kumar Garg\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 57, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-15T14:48:39.477\", \"TimeDiff\": null, \"Fld_Attachsize\": 1466982, \"SUBCATNAME\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"_published\": \"2026-12-15T14:48:39.477\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Pawan Kumar Garg\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/BDA373C1_A121_4605_A5F5_EA9A4188A214_144830.pdf\", \"_id\": \"bda373c1-a121-4605-a5f5-ea9a4188a214\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -11344,6 +11344,10 @@
     {
       "message_id": "<a347b525512ac161b932ba7e93daf501454c9ecc83a38134f9e620080a20a539@gmail.com>",
       "sent_at": "2026-12-14T12:26:21.998799+00:00"
+    },
+    {
+      "message_id": "<aee5c7d821e1d78969ed644d3357ffe18354db4261f7c5245bd5bad85674a245@gmail.com>",
+      "sent_at": "2026-12-15T09:22:35.744992+00:00"
     },
     {
       "message_id": "<bc930894c5e2218e7653209563db1c20f211d944786f31cc84ce8959f5557b09@gmail.com>",
