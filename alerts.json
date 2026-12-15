@@ -3672,8 +3672,8 @@
       "company_key": "538706",
       "discovered_at": "2026-12-15T06:17:06.563938+00:00",
       "news_id": "e1e6abad-5166-460b-ae0a-ca3091cf2405",
-      "payload": "{\"NEWSID\": \"e1e6abad-5166-460b-ae0a-ca3091cf2405\", \"SCRIP_CD\": 538706, \"XML_NAME\": \"ANN_538706_E1E6ABAD-5166-460B-AE0A-CA3091CF2405\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-15T11:43:16.467\", \"NEWS_DT\": \"2026-12-15T11:43:16.467\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1950284c-d984-4c8b-96af-901cc2026d7a.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith copies of the Newspaper publication Pursuant to the Postal Ballot.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/ultracab-(india)-ltd/ultracab/538706/\", \"SLONGNAME\": \"Ultracab (India) Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-15T11:43:16\", \"DissemDT\": \"2026-12-15T11:43:16.467\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 16046601, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Ultracab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/ultracab-india-ltd/ultracab/538706/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-15T11:43:16.467\", \"_category\": \"Company Update\", \"_headline\": \"Enclosed herewith copies of the Newspaper publication Pursuant to the Postal Ballot.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1950284c-d984-4c8b-96af-901cc2026d7a.pdf\", \"_id\": \"e1e6abad-5166-460b-ae0a-ca3091cf2405\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "538786",
@@ -11248,6 +11248,10 @@
     }
   ],
   "deliveries": [
+    {
+      "message_id": "<0929cbba4c894c85495ba6473f464cfaabd762163f4e1b308c1fe4fb6e380368@gmail.com>",
+      "sent_at": "2026-12-15T06:17:20.971281+00:00"
+    },
     {
       "message_id": "<2714dd18cba9bcaebd2c00695e502d3d8f2c97bddb91093776ba04c4b0ea8acb@gmail.com>",
       "sent_at": "2026-12-14T12:56:22.067566+00:00"
