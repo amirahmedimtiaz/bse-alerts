@@ -4533,8 +4533,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-15T07:42:24.156615+00:00",
       "news_id": "003b7f1e-69dc-4d21-80a9-867127d420c3",
-      "payload": "{\"NEWSID\": \"003b7f1e-69dc-4d21-80a9-867127d420c3\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_003B7F1E-69DC-4D21-80A9-867127D420C3\", \"NEWSSUB\": \"Board Meeting Intimation for Consider And Evaluate The Proposal For Raising Of Funds By Issuance Of Equity Shares, Convertible Instruments, Any Other Securities By Any Of The Permissible Means, In One Or More Tranches As May Be Decided By The Board.\", \"DT_TM\": \"2026-12-15T13:11:57.413\", \"NEWS_DT\": \"2026-12-15T13:11:57.413\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"3dcd9b42-67d6-4502-a595-28cefabb3901.pdf\", \"MORE\": \"Insolation Energy Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 18/12/2026 ,inter alia, to consider and approve the proposal for raising of funds by issuance of equity shares, convertible instruments, any other securities by any of the permissible means, in one or more tranches as may be decided by the Board.\", \"HEADLINE\": \"Insolation Energy Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 18/12/2026 ,inter alia, to consider and approve the proposal for raising ....\", \"CATEGORYNAME\": \"Board Meeting\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 9, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-15T13:11:51\", \"DissemDT\": \"2026-12-15T13:11:57.413\", \"TimeDiff\": \"00:00:06\", \"Fld_Attachsize\": 1330094, \"SUBCATNAME\": \"Board Meeting\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Board Meeting Intimation for Consider And Evaluate The Proposal For Raising Of Funds By Issuance Of Equity Shares, Convertible Instruments, Any Other Securities By Any Of The Permissible Means, In One Or More Tranches As May Be Decided By The Board.\", \"_published\": \"2026-12-15T13:11:57.413\", \"_category\": \"Board Meeting\", \"_headline\": \"Insolation Energy Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 18/12/2026 ,inter alia, to consider and approve the proposal for raising ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dcd9b42-67d6-4502-a595-28cefabb3901.pdf\", \"_id\": \"003b7f1e-69dc-4d21-80a9-867127d420c3\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -11283,6 +11283,10 @@
     {
       "message_id": "<2714dd18cba9bcaebd2c00695e502d3d8f2c97bddb91093776ba04c4b0ea8acb@gmail.com>",
       "sent_at": "2026-12-14T12:56:22.067566+00:00"
+    },
+    {
+      "message_id": "<4668354f3dea64adb6d3334b6a9b99f739b589efbac791bc59f075d06a4d08df@gmail.com>",
+      "sent_at": "2026-12-15T07:42:35.465243+00:00"
     },
     {
       "message_id": "<53cf25b798b7bb63f1bc6923116eba542e5eb3e6dce987f71aa3407f93e5e4ce@gmail.com>",
