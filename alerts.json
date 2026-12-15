@@ -7004,8 +7004,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-15T07:57:22.496706+00:00",
       "news_id": "461173ea-3d2e-4f3b-a704-fd09621e0abe",
-      "payload": "{\"NEWSID\": \"461173ea-3d2e-4f3b-a704-fd09621e0abe\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_461173EA-3D2E-4F3B-A704-FD09621E0ABE\", \"NEWSSUB\": \"Disclosures under Reg. 10(6) of SEBI (SAST) Regulations, 2011\", \"DT_TM\": \"2026-12-15T13:24:51.197\", \"NEWS_DT\": \"2026-12-15T13:24:51.197\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"461173EA_3D2E_4F3B_A704_FD09621E0ABE_132442.pdf\", \"MORE\": \"\", \"HEADLINE\": \"The Exchange has received the disclosure under Regulation 10(6) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Shiv Kumar Garg\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 56, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-15T13:24:51.197\", \"TimeDiff\": null, \"Fld_Attachsize\": 860521, \"SUBCATNAME\": \"Disclosures under Reg. 10(6) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Disclosures under Reg. 10(6) of SEBI (SAST) Regulations, 2011\", \"_published\": \"2026-12-15T13:24:51.197\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received the disclosure under Regulation 10(6) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Shiv Kumar Garg\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/461173EA_3D2E_4F3B_A704_FD09621E0ABE_132442.pdf\", \"_id\": \"461173ea-3d2e-4f3b-a704-fd09621e0abe\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -11286,6 +11286,10 @@
     {
       "message_id": "<0929cbba4c894c85495ba6473f464cfaabd762163f4e1b308c1fe4fb6e380368@gmail.com>",
       "sent_at": "2026-12-15T06:17:20.971281+00:00"
+    },
+    {
+      "message_id": "<1a2af59f002be34231b7341c474432e1bf9cd9e359dc3a11d8e4ea11399b1125@gmail.com>",
+      "sent_at": "2026-12-15T07:57:35.612569+00:00"
     },
     {
       "message_id": "<2714dd18cba9bcaebd2c00695e502d3d8f2c97bddb91093776ba04c4b0ea8acb@gmail.com>",
