@@ -1607,8 +1607,8 @@
       "company_key": "517569",
       "discovered_at": "2026-12-15T10:32:12.605856+00:00",
       "news_id": "e65ac10e-f661-4f80-b843-c534733a4048",
-      "payload": "{\"NEWSID\": \"e65ac10e-f661-4f80-b843-c534733a4048\", \"SCRIP_CD\": 517569, \"XML_NAME\": \"ANN_517569_E65AC10E-F661-4F80-B843-C534733A4048\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-15T15:58:58.06\", \"NEWS_DT\": \"2026-12-15T15:58:58.06\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"ce655bc1-085c-449e-bafc-aef10a7816c6.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of newspaper publication - Special Window for Transfer and Dematerialisation of Physical Securities.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/kei-industries-ltd/kei/517569/\", \"SLONGNAME\": \"KEI Industries Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-15T15:58:58\", \"DissemDT\": \"2026-12-15T15:58:58.06\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1800119, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"KEI Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/kei-industries-ltd/kei/517569/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-15T15:58:58.06\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of newspaper publication - Special Window for Transfer and Dematerialisation of Physical Securities.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/ce655bc1-085c-449e-bafc-aef10a7816c6.pdf\", \"_id\": \"e65ac10e-f661-4f80-b843-c534733a4048\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "517569",
@@ -4470,8 +4470,8 @@
       "company_key": "543415",
       "discovered_at": "2026-12-15T10:32:28.608809+00:00",
       "news_id": "beb9f645-ad9d-4038-8eb3-adabb58cdc47",
-      "payload": "{\"NEWSID\": \"beb9f645-ad9d-4038-8eb3-adabb58cdc47\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_BEB9F645-AD9D-4038-8EB3-ADABB58CDC47\", \"NEWSSUB\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.\", \"DT_TM\": \"2026-12-15T16:00:54.46\", \"NEWS_DT\": \"2026-12-15T16:00:54.46\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"BEB9F645_AD9D_4038_8EB3_ADABB58CDC47_160044.pdf\", \"MORE\": \"The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 15, 2026 for Anand Rathi Financial Services Ltd\", \"HEADLINE\": \"The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 15, 2026 for Anand Rathi Financial ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 51, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-15T16:00:54.46\", \"TimeDiff\": null, \"Fld_Attachsize\": 616895, \"SUBCATNAME\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.\", \"_published\": \"2026-12-15T16:00:54.46\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 15, 2026 for Anand Rathi Financial ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/BEB9F645_AD9D_4038_8EB3_ADABB58CDC47_160044.pdf\", \"_id\": \"beb9f645-ad9d-4038-8eb3-adabb58cdc47\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -11392,6 +11392,10 @@
     {
       "message_id": "<e359cc63fb9db93f8395416d6febd2b48fee3536dfc3629162cc57e9b89c13a0@gmail.com>",
       "sent_at": "2026-12-14T14:11:22.349044+00:00"
+    },
+    {
+      "message_id": "<ee82ffcf7b5de52903f4ea13505a84e0f14b4d9c2bd9188d7d8912fdc4f3df23@gmail.com>",
+      "sent_at": "2026-12-15T10:32:35.484554+00:00"
     },
     {
       "message_id": "<ef231aa20ae2f0e136af09e0b5412d5ec79bc3d44bb8b36a90a0ba2a691a2938@gmail.com>",
