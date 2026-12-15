@@ -2342,8 +2342,8 @@
       "company_key": "532259",
       "discovered_at": "2026-12-15T15:42:29.557405+00:00",
       "news_id": "17671901-5222-4435-b287-81d1940869b5",
-      "payload": "{\"NEWSID\": \"17671901-5222-4435-b287-81d1940869b5\", \"SCRIP_CD\": 532259, \"XML_NAME\": \"ANN_532259_17671901-5222-4435-B287-81D1940869B5\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-15T21:11:32.9\", \"NEWS_DT\": \"2026-12-15T21:11:32.9\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"78fee703-0caa-4440-ab92-fdcf1c5d1ff7.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Announcement pertaining to APAR USA LLC, our Wholly Owned Subsidiary is attached.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/\", \"SLONGNAME\": \"Apar Industries Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-15T21:11:32\", \"DissemDT\": \"2026-12-15T21:11:32.9\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 398064, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Apar Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-15T21:11:32.9\", \"_category\": \"Company Update\", \"_headline\": \"Announcement pertaining to APAR USA LLC, our Wholly Owned Subsidiary is attached.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/78fee703-0caa-4440-ab92-fdcf1c5d1ff7.pdf\", \"_id\": \"17671901-5222-4435-b287-81d1940869b5\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532259",
@@ -11409,6 +11409,10 @@
     {
       "message_id": "<63a866c5b2f97c1628ac014e9af31223443106260ec1303622ae02f0e14a6c8f@gmail.com>",
       "sent_at": "2026-12-15T09:47:35.668020+00:00"
+    },
+    {
+      "message_id": "<69878957e5a7a5429e5e5dc8ec63114f5cce28fc98aa5219f2fd2628187c9fbe@gmail.com>",
+      "sent_at": "2026-12-15T15:42:50.801921+00:00"
     },
     {
       "message_id": "<6a0ce4a87b557381bdcf2123f24e4a16152fbc74013602089f62fe29d03217b3@gmail.com>",
