@@ -4631,8 +4631,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-15T08:07:24.583094+00:00",
       "news_id": "7f436b8c-e825-42bd-af28-5048c475c2b7",
-      "payload": "{\"NEWSID\": \"7f436b8c-e825-42bd-af28-5048c475c2b7\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_7F436B8C-E825-42BD-AF28-5048C475C2B7\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-15T13:34:19.05\", \"NEWS_DT\": \"2026-12-15T13:34:19.05\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"751a1a8a-1a3f-45c9-b91d-9429ff69fc60.pdf\", \"MORE\": \"Pursuant to the provisions of SEBI (Prohibition of Insider Trading) Regulations 2015, as amended or any other law for the time being in force and code of conduct and code of fair disclosure for the prohibition of insider trading and unpublished price sensitive information of Insolation Energy Limited, the Trading window  for dealing in the securities of the Company, for designated persons and their immediate relatives shall be closed from 15th December, 2026 till 48 hours after the conclusion of Board Meeting.\", \"HEADLINE\": \"Pursuant to the provisions of SEBI (Prohibition of Insider Trading) Regulations 2015, as amended or any other law for the time being in force and code of conduct and code of fair disclosure ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-15T13:34:19\", \"DissemDT\": \"2026-12-15T13:34:19.05\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1330094, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-15T13:34:19.05\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Pursuant to the provisions of SEBI (Prohibition of Insider Trading) Regulations 2015, as amended or any other law for the time being in force and code of conduct and code of fair disclosure ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/751a1a8a-1a3f-45c9-b91d-9429ff69fc60.pdf\", \"_id\": \"7f436b8c-e825-42bd-af28-5048c475c2b7\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -11337,6 +11337,10 @@
     {
       "message_id": "<a347b525512ac161b932ba7e93daf501454c9ecc83a38134f9e620080a20a539@gmail.com>",
       "sent_at": "2026-12-14T12:26:21.998799+00:00"
+    },
+    {
+      "message_id": "<bc930894c5e2218e7653209563db1c20f211d944786f31cc84ce8959f5557b09@gmail.com>",
+      "sent_at": "2026-12-15T08:07:35.628168+00:00"
     },
     {
       "message_id": "<e359cc63fb9db93f8395416d6febd2b48fee3536dfc3629162cc57e9b89c13a0@gmail.com>",
