@@ -5506,8 +5506,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-15T09:57:19.585817+00:00",
       "news_id": "77952194-4ce9-4b69-80d0-2fc4a33aba17",
-      "payload": "{\"NEWSID\": \"77952194-4ce9-4b69-80d0-2fc4a33aba17\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_77952194-4CE9-4B69-80D0-2FC4A33ABA17\", \"NEWSSUB\": \"Update\", \"DT_TM\": \"2026-12-15T15:25:23.197\", \"NEWS_DT\": \"2026-12-15T15:25:23.197\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"4d9877c4-d222-433e-9978-36add674035a.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation about Commissioning of Solar Power Facility.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-15T15:25:23\", \"DissemDT\": \"2026-12-15T15:25:23.197\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 226163, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Update\", \"_published\": \"2026-12-15T15:25:23.197\", \"_category\": \"Company Update\", \"_headline\": \"Intimation about Commissioning of Solar Power Facility.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d9877c4-d222-433e-9978-36add674035a.pdf\", \"_id\": \"77952194-4ce9-4b69-80d0-2fc4a33aba17\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -11370,6 +11370,10 @@
     {
       "message_id": "<bc930894c5e2218e7653209563db1c20f211d944786f31cc84ce8959f5557b09@gmail.com>",
       "sent_at": "2026-12-15T08:07:35.628168+00:00"
+    },
+    {
+      "message_id": "<cff34d82f709affed0acc81af3fbdb61d0549f03d675fc486d4b35cbf5ead880@gmail.com>",
+      "sent_at": "2026-12-15T09:57:35.867126+00:00"
     },
     {
       "message_id": "<e359cc63fb9db93f8395416d6febd2b48fee3536dfc3629162cc57e9b89c13a0@gmail.com>",
