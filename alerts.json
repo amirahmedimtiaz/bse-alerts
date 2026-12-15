@@ -5352,8 +5352,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-15T07:07:20.691537+00:00",
       "news_id": "1282d4a1-8a3b-47a2-b48b-c12ff241d2d1",
-      "payload": "{\"NEWSID\": \"1282d4a1-8a3b-47a2-b48b-c12ff241d2d1\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_1282D4A1-8A3B-47A2-B48B-C12FF241D2D1\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"DT_TM\": \"2026-12-15T12:37:16.18\", \"NEWS_DT\": \"2026-12-15T12:37:16.18\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"4aa25a65-fb46-4164-bb4d-21c2127d6f5c.pdf\", \"MORE\": \"\", \"HEADLINE\": \"ESG Rating\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 46, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-15T12:37:16\", \"DissemDT\": \"2026-12-15T12:37:16.18\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 227090, \"SUBCATNAME\": \"Credit Rating\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"_published\": \"2026-12-15T12:37:16.18\", \"_category\": \"Company Update\", \"_headline\": \"ESG Rating\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/4aa25a65-fb46-4164-bb4d-21c2127d6f5c.pdf\", \"_id\": \"1282d4a1-8a3b-47a2-b48b-c12ff241d2d1\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -11277,6 +11277,10 @@
     {
       "message_id": "<57d3d5ba7f68d457e6ef5dc20d0ebbdc01936e5280b14a079f5d116d8739f599@gmail.com>",
       "sent_at": "2026-12-15T06:42:36.274977+00:00"
+    },
+    {
+      "message_id": "<6a0ce4a87b557381bdcf2123f24e4a16152fbc74013602089f62fe29d03217b3@gmail.com>",
+      "sent_at": "2026-12-15T07:07:35.493470+00:00"
     },
     {
       "message_id": "<7190bc37dc9532830a307d6e4323050f9f7ae65e12fb6185b91276ba0db70051@gmail.com>",
