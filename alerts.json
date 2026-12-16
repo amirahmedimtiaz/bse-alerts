@@ -11274,8 +11274,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-16T11:28:53.610786+00:00",
       "news_id": "106888777",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Credit Rating\", \"dt\": \"16-Dec-2026 16:57:07\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_16122026165654_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"16-Dec-2026 16:57:07\", \"sort_date\": \"2026-12-16 16:57:07\", \"seq_id\": \"106888777\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange about Credit Rating\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"16-Dec-2026 16:57:08\", \"difference\": \"00:00:01\", \"fileSize\": \"633.76 KB\", \"attFileSize\": \"633.76 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_16122026165654_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited has upgraded its credit ratings for bank loan facilities. Infomerics Valuation and Rating Ltd upgraded long-term bank facilities to IVR A with a stable outlook from IVR A- with a stable outlook. The total long-term facility amount is Rs. 420.46 Crores, enhanced from Rs. 286.75 Crores. Short-term bank facilities were upgraded to IVR A1 from IVR A2+. The total short-term facility amount is Rs. 267.00 Crores, enhanced from Rs. 177.00 Crores. The total rated bank loan facilities amount to Rs. 687.46 Crores, enhanced from Rs. 463.75 Crores. The rating is valid for one year from December 15, 2027.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Credit Rating\", \"_published\": \"2026-12-16 16:57:07\", \"_category\": \"Credit Rating\", \"_headline\": \"V Marc India Limited has informed the Exchange about Credit Rating\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_16122026165654_VIL.pdf\", \"_id\": \"106888777\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -11560,20 +11560,16 @@
       "sent_at": "2026-12-15T07:07:35.493470+00:00"
     },
     {
-      "message_id": "<7190bc37dc9532830a307d6e4323050f9f7ae65e12fb6185b91276ba0db70051@gmail.com>",
-      "sent_at": "2026-12-14T10:56:21.814434+00:00"
-    },
-    {
       "message_id": "<7f6ad3d715c72f01262a3f4e4bd1de6c671a52821007411f7e55be8de953eb21@gmail.com>",
       "sent_at": "2026-12-16T07:34:08.416724+00:00"
     },
     {
-      "message_id": "<85606a896611bc440b0fd842b62a44c94374e5fd18c3a57676fcd28e49526677@gmail.com>",
-      "sent_at": "2026-12-14T10:51:22.111710+00:00"
-    },
-    {
       "message_id": "<9cb265a028d8a2fd522d27af4b5fea019b897a1eab7395283e92444b545ac2f7@gmail.com>",
       "sent_at": "2026-12-16T10:29:07.577212+00:00"
+    },
+    {
+      "message_id": "<a2f1a4e3e91cbc18d8fb422262f07d760db00131745c63778df68404ae330ee1@gmail.com>",
+      "sent_at": "2026-12-16T11:29:07.775243+00:00"
     },
     {
       "message_id": "<a347b525512ac161b932ba7e93daf501454c9ecc83a38134f9e620080a20a539@gmail.com>",
@@ -11614,10 +11610,6 @@
     {
       "message_id": "<ee82ffcf7b5de52903f4ea13505a84e0f14b4d9c2bd9188d7d8912fdc4f3df23@gmail.com>",
       "sent_at": "2026-12-15T10:32:35.484554+00:00"
-    },
-    {
-      "message_id": "<ef89cb26f93b21ce9262b04bf3ac8902e222d4edb7f4341ecc1be81242a3c3b2@gmail.com>",
-      "sent_at": "2026-12-14T10:46:21.966455+00:00"
     },
     {
       "message_id": "<f622270e149cf4e8431c25e7153cd63e063561a64c62c0dd3c9bb12eaeaf08f2@gmail.com>",
