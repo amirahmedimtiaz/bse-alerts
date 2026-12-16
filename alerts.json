@@ -2489,8 +2489,8 @@
       "company_key": "532259",
       "discovered_at": "2026-12-16T15:09:03.869464+00:00",
       "news_id": "8950161f-7e86-4927-85cd-4ba116092886",
-      "payload": "{\"NEWSID\": \"8950161f-7e86-4927-85cd-4ba116092886\", \"SCRIP_CD\": 532259, \"XML_NAME\": \"ANN_532259_8950161F-7E86-4927-85CD-4BA116092886\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"DT_TM\": \"2026-12-16T20:34:40.727\", \"NEWS_DT\": \"2026-12-16T20:34:40.727\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"808fbc53-1568-4760-8825-2d7bf894a0b4.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Acquisition by Wholly Owned Subsidiary of the Company. Details are attached.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/\", \"SLONGNAME\": \"Apar Industries Ltd\", \"AGENDA_ID\": 2, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-16T20:34:40\", \"DissemDT\": \"2026-12-16T20:34:40.727\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 566532, \"SUBCATNAME\": \"Acquisition\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Apar Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"_published\": \"2026-12-16T20:34:40.727\", \"_category\": \"Company Update\", \"_headline\": \"Acquisition by Wholly Owned Subsidiary of the Company. Details are attached.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/808fbc53-1568-4760-8825-2d7bf894a0b4.pdf\", \"_id\": \"8950161f-7e86-4927-85cd-4ba116092886\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532259",
@@ -11625,10 +11625,6 @@
       "sent_at": "2026-12-15T13:42:50.213266+00:00"
     },
     {
-      "message_id": "<e359cc63fb9db93f8395416d6febd2b48fee3536dfc3629162cc57e9b89c13a0@gmail.com>",
-      "sent_at": "2026-12-14T14:11:22.349044+00:00"
-    },
-    {
       "message_id": "<ee82ffcf7b5de52903f4ea13505a84e0f14b4d9c2bd9188d7d8912fdc4f3df23@gmail.com>",
       "sent_at": "2026-12-15T10:32:35.484554+00:00"
     },
@@ -11643,6 +11639,10 @@
     {
       "message_id": "<fe28e06b3474ce1bef22d3b7ddcd6085a6e084ec1c2697ca9dd4b8043ca3862d@gmail.com>",
       "sent_at": "2026-12-14T16:06:51.265881+00:00"
+    },
+    {
+      "message_id": "<fe4f7c17262c444ce5bb4908d462f6abe1d4cb814d8b4a042868cd71d6b704c1@gmail.com>",
+      "sent_at": "2026-12-16T15:09:23.674637+00:00"
     }
   ],
   "metadata": [
