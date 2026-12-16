@@ -11253,8 +11253,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-16T09:53:52.103934+00:00",
       "news_id": "106888661",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Shareholders meeting\", \"dt\": \"16-Dec-2026 15:23:32\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_16122026152324_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"16-Dec-2026 15:23:32\", \"sort_date\": \"2026-12-16 15:23:32\", \"seq_id\": \"106888661\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding Notice of Postal Ballot\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"16-Dec-2026 15:23:33\", \"difference\": \"00:00:01\", \"fileSize\": \"1.50 MB\", \"attFileSize\": \"1.50 MB\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Shareholders meeting\", \"_published\": \"2026-12-16 15:23:32\", \"_category\": \"Shareholders meeting\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding Notice of Postal Ballot\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_16122026152324_VIL.pdf\", \"_id\": \"106888661\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -11557,6 +11557,10 @@
     {
       "message_id": "<aee5c7d821e1d78969ed644d3357ffe18354db4261f7c5245bd5bad85674a245@gmail.com>",
       "sent_at": "2026-12-15T09:22:35.744992+00:00"
+    },
+    {
+      "message_id": "<b4be1cd0a788123c9c2e084e8ccd8295f0447ab03f9bcdbe9bb5a10062a7c9e5@gmail.com>",
+      "sent_at": "2026-12-16T09:54:08.293030+00:00"
     },
     {
       "message_id": "<bc930894c5e2218e7653209563db1c20f211d944786f31cc84ce8959f5557b09@gmail.com>",
