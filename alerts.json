@@ -7410,8 +7410,8 @@
       "company_key": "544793",
       "discovered_at": "2026-12-16T10:28:47.368254+00:00",
       "news_id": "2f886f4e-f014-4665-811f-ba987cc49b4d",
-      "payload": "{\"NEWSID\": \"2f886f4e-f014-4665-811f-ba987cc49b4d\", \"SCRIP_CD\": 544793, \"XML_NAME\": \"ANN_544793_2F886F4E-F014-4665-811F-BA987CC49B4D\", \"NEWSSUB\": \"Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Corrigendum To The Notice Of Extraordinary General Meeting Dated 27Th November 2026 (EGM Dated 23Rd December 2026)\", \"DT_TM\": \"2026-12-16T15:54:33.493\", \"NEWS_DT\": \"2026-12-16T15:54:33.493\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"ecacd078-198b-4f4e-a069-39ec7dda830d.pdf\", \"MORE\": \"Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Corrigendum to the Notice of Extraordinary General Meeting dated 27th November 2026 (EGM dated 23rd December 2026)\", \"HEADLINE\": \"Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Corrigendum to the Notice of Extraordinary General Meeting dated 27th November ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/\", \"SLONGNAME\": \"Susan Electricals India Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-16T15:54:33\", \"DissemDT\": \"2026-12-16T15:54:33.493\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 455053, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Susan Electricals India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/corp-announcements\", \"_subject\": \"Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Corrigendum To The Notice Of Extraordinary General Meeting Dated 27Th November 2026 (EGM Dated 23Rd December 2026)\", \"_published\": \"2026-12-16T15:54:33.493\", \"_category\": \"Company Update\", \"_headline\": \"Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Corrigendum to the Notice of Extraordinary General Meeting dated 27th November ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/ecacd078-198b-4f4e-a069-39ec7dda830d.pdf\", \"_id\": \"2f886f4e-f014-4665-811f-ba987cc49b4d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544793",
@@ -11563,6 +11563,10 @@
     {
       "message_id": "<85606a896611bc440b0fd842b62a44c94374e5fd18c3a57676fcd28e49526677@gmail.com>",
       "sent_at": "2026-12-14T10:51:22.111710+00:00"
+    },
+    {
+      "message_id": "<9cb265a028d8a2fd522d27af4b5fea019b897a1eab7395283e92444b545ac2f7@gmail.com>",
+      "sent_at": "2026-12-16T10:29:07.577212+00:00"
     },
     {
       "message_id": "<a347b525512ac161b932ba7e93daf501454c9ecc83a38134f9e620080a20a539@gmail.com>",
