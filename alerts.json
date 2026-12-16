@@ -5149,8 +5149,8 @@
       "company_key": "544238",
       "discovered_at": "2026-12-16T04:33:34.312417+00:00",
       "news_id": "3e97a96b-7ac8-4ceb-b20d-3d7044814cdd",
-      "payload": "{\"NEWSID\": \"3e97a96b-7ac8-4ceb-b20d-3d7044814cdd\", \"SCRIP_CD\": 544238, \"XML_NAME\": \"ANN_544238_3E97A96B-7AC8-4CEB-B20D-3D7044814CDD\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-16T09:59:34.537\", \"NEWS_DT\": \"2026-12-16T09:59:34.537\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"2cb8af14-2ab7-44b6-890e-365aa5902e60.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Premier Energies has intimated Stock Exchanges The Press Release regarding- Premier Energies Strengthens US Growth Strategy through Strategic Investment and Partnership with Heliene Inc USA\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/premierene/544238/\", \"SLONGNAME\": \"Premier Energies Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-16T09:59:34\", \"DissemDT\": \"2026-12-16T09:59:34.537\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 636684, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Premier Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/PREMIERENE/544238/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-16T09:59:34.537\", \"_category\": \"Company Update\", \"_headline\": \"Premier Energies has intimated Stock Exchanges The Press Release regarding- Premier Energies Strengthens US Growth Strategy through Strategic Investment and Partnership with Heliene Inc USA\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/2cb8af14-2ab7-44b6-890e-365aa5902e60.pdf\", \"_id\": \"3e97a96b-7ac8-4ceb-b20d-3d7044814cdd\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544238",
@@ -11457,6 +11457,10 @@
     {
       "message_id": "<57d3d5ba7f68d457e6ef5dc20d0ebbdc01936e5280b14a079f5d116d8739f599@gmail.com>",
       "sent_at": "2026-12-15T06:42:36.274977+00:00"
+    },
+    {
+      "message_id": "<5f23db8450af8356660239df289ec7385f9df1c2f36880b324256502f12fc4df@gmail.com>",
+      "sent_at": "2026-12-16T04:33:50.975717+00:00"
     },
     {
       "message_id": "<60dc34d24da107f6e52841f24c38fd3d1899bc59d85615ba794436634d364715@gmail.com>",
