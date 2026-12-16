@@ -7585,8 +7585,8 @@
       "company_key": "544793",
       "discovered_at": "2026-12-16T10:23:46.303405+00:00",
       "news_id": "c4553f23-6a28-4cf5-bbda-7f18cd2b9a8d",
-      "payload": "{\"NEWSID\": \"c4553f23-6a28-4cf5-bbda-7f18cd2b9a8d\", \"SCRIP_CD\": 544793, \"XML_NAME\": \"ANN_544793_C4553F23-6A28-4CF5-BBDA-7F18CD2B9A8D\", \"NEWSSUB\": \"Corrigendum To The Notice Of Extraordinary General Meeting Dated 27Th November 2026 (EGM To Be Held On 23Rd December 2026)\", \"DT_TM\": \"2026-12-16T15:49:07.26\", \"NEWS_DT\": \"2026-12-16T15:49:07.26\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"19add764-b705-452d-8d82-6a97ef762753.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Corrigendum to the Notice of Extraordinary General Meeting dated 27th November 2026 (EGM to be held on 23rd December 2026)\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/\", \"SLONGNAME\": \"Susan Electricals India Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-16T15:49:07\", \"DissemDT\": \"2026-12-16T15:49:07.26\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 455053, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Susan Electricals India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/corp-announcements\", \"_subject\": \"Corrigendum To The Notice Of Extraordinary General Meeting Dated 27Th November 2026 (EGM To Be Held On 23Rd December 2026)\", \"_published\": \"2026-12-16T15:49:07.26\", \"_category\": \"Company Update\", \"_headline\": \"Corrigendum to the Notice of Extraordinary General Meeting dated 27th November 2026 (EGM to be held on 23rd December 2026)\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/19add764-b705-452d-8d82-6a97ef762753.pdf\", \"_id\": \"c4553f23-6a28-4cf5-bbda-7f18cd2b9a8d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544793",
@@ -11493,6 +11493,10 @@
     }
   ],
   "deliveries": [
+    {
+      "message_id": "<064c766dd1d35c18e7421a571d530dd9db9ea13720e00a13c4510a03687b297c@gmail.com>",
+      "sent_at": "2026-12-16T10:24:07.567082+00:00"
+    },
     {
       "message_id": "<0929cbba4c894c85495ba6473f464cfaabd762163f4e1b308c1fe4fb6e380368@gmail.com>",
       "sent_at": "2026-12-15T06:17:20.971281+00:00"
