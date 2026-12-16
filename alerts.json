@@ -4043,8 +4043,8 @@
       "company_key": "542652",
       "discovered_at": "2026-12-16T13:44:08.185044+00:00",
       "news_id": "17290d0a-3fa0-48c5-8633-6aa8f7996521",
-      "payload": "{\"NEWSID\": \"17290d0a-3fa0-48c5-8633-6aa8f7996521\", \"SCRIP_CD\": 542652, \"XML_NAME\": \"ANN_542652_17290D0A-3FA0-48C5-8633-6AA8F7996521\", \"NEWSSUB\": \"Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation\", \"DT_TM\": \"2026-12-16T19:13:33.12\", \"NEWS_DT\": \"2026-12-16T19:13:33.12\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"bf186ceb-04bc-4b82-badb-76f744c1a613.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Institutional Analyst(s)/Investor(s) meet\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/polycab-india-ltd/polycab/542652/\", \"SLONGNAME\": \"Polycab India Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-16T19:13:33\", \"DissemDT\": \"2026-12-16T19:13:33.12\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 260573, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Polycab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/polycab-india-ltd/polycab/542652/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation\", \"_published\": \"2026-12-16T19:13:33.12\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of Institutional Analyst(s)/Investor(s) meet\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/bf186ceb-04bc-4b82-badb-76f744c1a613.pdf\", \"_id\": \"17290d0a-3fa0-48c5-8633-6aa8f7996521\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "542652",
@@ -11542,10 +11542,6 @@
       "sent_at": "2026-12-15T14:12:50.418894+00:00"
     },
     {
-      "message_id": "<2714dd18cba9bcaebd2c00695e502d3d8f2c97bddb91093776ba04c4b0ea8acb@gmail.com>",
-      "sent_at": "2026-12-14T12:56:22.067566+00:00"
-    },
-    {
       "message_id": "<4668354f3dea64adb6d3334b6a9b99f739b589efbac791bc59f075d06a4d08df@gmail.com>",
       "sent_at": "2026-12-15T07:42:35.465243+00:00"
     },
@@ -11578,6 +11574,10 @@
       "sent_at": "2026-12-15T07:07:35.493470+00:00"
     },
     {
+      "message_id": "<7c1179b0847aee98586ecd8603f769c11e7eba03d1de327c1c9b62f6ebd41249@gmail.com>",
+      "sent_at": "2026-12-16T13:44:24.150679+00:00"
+    },
+    {
       "message_id": "<7f6ad3d715c72f01262a3f4e4bd1de6c671a52821007411f7e55be8de953eb21@gmail.com>",
       "sent_at": "2026-12-16T07:34:08.416724+00:00"
     },
@@ -11588,10 +11588,6 @@
     {
       "message_id": "<a2f1a4e3e91cbc18d8fb422262f07d760db00131745c63778df68404ae330ee1@gmail.com>",
       "sent_at": "2026-12-16T11:29:07.775243+00:00"
-    },
-    {
-      "message_id": "<a347b525512ac161b932ba7e93daf501454c9ecc83a38134f9e620080a20a539@gmail.com>",
-      "sent_at": "2026-12-14T12:26:21.998799+00:00"
     },
     {
       "message_id": "<ad806421d0605d048a1e116a7e70ac56df3ca55fd26a00606d6df488a8ca9d64@gmail.com>",
