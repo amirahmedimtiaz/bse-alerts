@@ -445,8 +445,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-16T11:58:57.772802+00:00",
       "news_id": "998eae63-4ff2-44a4-9adc-47be9827c6f0",
-      "payload": "{\"NEWSID\": \"998eae63-4ff2-44a4-9adc-47be9827c6f0\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_998EAE63-4FF2-44A4-9ADC-47BE9827C6F0\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS\", \"DT_TM\": \"2026-12-16T17:25:34.713\", \"NEWS_DT\": \"2026-12-16T17:25:34.713\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1e9dffef-e6c9-4bac-9470-8be6cfb85117.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Allotment of Equity Shares of Rs 1 each  under Company''s ESOPS Scheme\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 115, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-16T17:25:34\", \"DissemDT\": \"2026-12-16T17:25:34.713\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 399858, \"SUBCATNAME\": \"Allotment of ESOP / ESPS\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS\", \"_published\": \"2026-12-16T17:25:34.713\", \"_category\": \"Company Update\", \"_headline\": \"Allotment of Equity Shares of Rs 1 each  under Company''s ESOPS Scheme\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e9dffef-e6c9-4bac-9470-8be6cfb85117.pdf\", \"_id\": \"998eae63-4ff2-44a4-9adc-47be9827c6f0\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -11517,6 +11517,10 @@
     {
       "message_id": "<064c766dd1d35c18e7421a571d530dd9db9ea13720e00a13c4510a03687b297c@gmail.com>",
       "sent_at": "2026-12-16T10:24:07.567082+00:00"
+    },
+    {
+      "message_id": "<083deaa45e35cf46a727d6136c74f8615370c110c18382958feb6e8d12f13496@gmail.com>",
+      "sent_at": "2026-12-16T11:59:07.872318+00:00"
     },
     {
       "message_id": "<0929cbba4c894c85495ba6473f464cfaabd762163f4e1b308c1fe4fb6e380368@gmail.com>",
