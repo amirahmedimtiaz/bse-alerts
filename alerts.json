@@ -7900,8 +7900,8 @@
       "company_key": "544822",
       "discovered_at": "2026-12-17T11:06:09.667487+00:00",
       "news_id": "eadff75c-1f3e-4e00-b4c8-0e1f0c581ee3",
-      "payload": "{\"NEWSID\": \"eadff75c-1f3e-4e00-b4c8-0e1f0c581ee3\", \"SCRIP_CD\": 544822, \"XML_NAME\": \"ANN_544822_EADFF75C-1F3E-4E00-B4C8-0E1F0C581EE3\", \"NEWSSUB\": \"Addendum To The Outcome Of The Board Meeting Held On 12Th November, 2026\", \"DT_TM\": \"2026-12-17T16:33:27.043\", \"NEWS_DT\": \"2026-12-17T16:33:27.043\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"7726fde7-b4ac-4484-89bd-b7812b9ef910.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Addendum to the Outcome of the Board Meeting held on 12th November, 2026\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/laser-power--infra-ltd/laserpower/544822/\", \"SLONGNAME\": \"Laser Power & Infra Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-17T16:33:27\", \"DissemDT\": \"2026-12-17T16:33:27.043\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 700500, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Laser Power Infra Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/laser-power-infra-ltd/LASERPOWER/544822/corp-announcements\", \"_subject\": \"Addendum To The Outcome Of The Board Meeting Held On 12Th November, 2026\", \"_published\": \"2026-12-17T16:33:27.043\", \"_category\": \"Company Update\", \"_headline\": \"Addendum to the Outcome of the Board Meeting held on 12th November, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/7726fde7-b4ac-4484-89bd-b7812b9ef910.pdf\", \"_id\": \"eadff75c-1f3e-4e00-b4c8-0e1f0c581ee3\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544822",
@@ -11580,6 +11580,10 @@
       "sent_at": "2026-12-15T14:12:50.418894+00:00"
     },
     {
+      "message_id": "<5e797fc556edd5b3bd485a26883aff545c96f78111bd4ff265fb3a1875476779@gmail.com>",
+      "sent_at": "2026-12-17T11:06:24.194178+00:00"
+    },
+    {
       "message_id": "<5f23db8450af8356660239df289ec7385f9df1c2f36880b324256502f12fc4df@gmail.com>",
       "sent_at": "2026-12-16T04:33:50.975717+00:00"
     },
@@ -11632,16 +11636,8 @@
       "sent_at": "2026-12-17T06:15:56.273074+00:00"
     },
     {
-      "message_id": "<ee82ffcf7b5de52903f4ea13505a84e0f14b4d9c2bd9188d7d8912fdc4f3df23@gmail.com>",
-      "sent_at": "2026-12-15T10:32:35.484554+00:00"
-    },
-    {
       "message_id": "<f622270e149cf4e8431c25e7153cd63e063561a64c62c0dd3c9bb12eaeaf08f2@gmail.com>",
       "sent_at": "2026-12-15T13:37:50.453911+00:00"
-    },
-    {
-      "message_id": "<f9f0a985c346b479e18636f96d53b385c3ddd17c7cf1c2d8afa10efef1924a37@gmail.com>",
-      "sent_at": "2026-12-15T10:42:36.025979+00:00"
     },
     {
       "message_id": "<fe4f7c17262c444ce5bb4908d462f6abe1d4cb814d8b4a042868cd71d6b704c1@gmail.com>",
