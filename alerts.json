@@ -7305,8 +7305,8 @@
       "company_key": "544641",
       "discovered_at": "2026-12-17T07:05:46.494782+00:00",
       "news_id": "0b1ddc77-df76-4a8a-87da-32b9784eb62d",
-      "payload": "{\"NEWSID\": \"0b1ddc77-df76-4a8a-87da-32b9784eb62d\", \"SCRIP_CD\": 544641, \"XML_NAME\": \"ANN_544641_0B1DDC77-DF76-4A8A-87DA-32B9784EB62D\", \"NEWSSUB\": \"Submission Of Industry Update\", \"DT_TM\": \"2026-12-17T12:33:07.33\", \"NEWS_DT\": \"2026-12-17T12:33:07.33\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d6d9f823-974a-4cf8-9a42-0465ece2d3cf.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find enclosed file.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/k-v-toys-india-ltd/kvtoys/544641/\", \"SLONGNAME\": \"K. V. Toys India Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-17T12:33:07\", \"DissemDT\": \"2026-12-17T12:33:07.33\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1716101, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"K V Toys India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/k-v-toys-india-ltd/kvtoys/544641\", \"_subject\": \"Submission Of Industry Update\", \"_published\": \"2026-12-17T12:33:07.33\", \"_category\": \"Company Update\", \"_headline\": \"Please find enclosed file.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6d9f823-974a-4cf8-9a42-0465ece2d3cf.pdf\", \"_id\": \"0b1ddc77-df76-4a8a-87da-32b9784eb62d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544641",
@@ -11551,10 +11551,6 @@
       "sent_at": "2026-12-16T11:59:07.872318+00:00"
     },
     {
-      "message_id": "<0929cbba4c894c85495ba6473f464cfaabd762163f4e1b308c1fe4fb6e380368@gmail.com>",
-      "sent_at": "2026-12-15T06:17:20.971281+00:00"
-    },
-    {
       "message_id": "<1a2af59f002be34231b7341c474432e1bf9cd9e359dc3a11d8e4ea11399b1125@gmail.com>",
       "sent_at": "2026-12-15T07:57:35.612569+00:00"
     },
@@ -11565,10 +11561,6 @@
     {
       "message_id": "<4668354f3dea64adb6d3334b6a9b99f739b589efbac791bc59f075d06a4d08df@gmail.com>",
       "sent_at": "2026-12-15T07:42:35.465243+00:00"
-    },
-    {
-      "message_id": "<57d3d5ba7f68d457e6ef5dc20d0ebbdc01936e5280b14a079f5d116d8739f599@gmail.com>",
-      "sent_at": "2026-12-15T06:42:36.274977+00:00"
     },
     {
       "message_id": "<5f23db8450af8356660239df289ec7385f9df1c2f36880b324256502f12fc4df@gmail.com>",
@@ -11597,6 +11589,10 @@
     {
       "message_id": "<7f6ad3d715c72f01262a3f4e4bd1de6c671a52821007411f7e55be8de953eb21@gmail.com>",
       "sent_at": "2026-12-16T07:34:08.416724+00:00"
+    },
+    {
+      "message_id": "<806ca7b107d9b3b1be200608775b7f4a901902136c4c716f2ae3b357407af188@gmail.com>",
+      "sent_at": "2026-12-17T07:05:55.325853+00:00"
     },
     {
       "message_id": "<9cb265a028d8a2fd522d27af4b5fea019b897a1eab7395283e92444b545ac2f7@gmail.com>",
