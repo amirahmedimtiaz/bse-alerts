@@ -11316,8 +11316,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-17T07:10:40.437558+00:00",
       "news_id": "106889682",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Copy of Newspaper Publication\", \"dt\": \"17-Dec-2026 12:35:43\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_17122026123513_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"17-Dec-2026 12:35:43\", \"sort_date\": \"2026-12-17 12:35:43\", \"seq_id\": \"106889682\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange about Copy of Newspaper Publication\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"17-Dec-2026 12:35:45\", \"difference\": \"00:00:02\", \"fileSize\": \"4.90 MB\", \"attFileSize\": \"4.90 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_17122026123513_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited filed a notice with the National Stock Exchange regarding the completion of dispatch and emailing of the Notice of Postal Ballot and E-voting particulars to its members. The company advertised this completion in newspapers and requested the exchange to take the notice on record. The document also contains excerpts from a Red Herring Prospectus for a separate entity, Sagar Defence Engineering Limited, detailing an initial public offer through the book building process. This offer includes allocations for Qualified Institutional Buyers, Anchor Investors, Non-Institutional Bidders, and Retail Individual Bidders. The equity shares are proposed to be listed on the BSE and NSE following in-principle approvals received on October 1, 2026. The authorized share capital is stated as 4,500,000,000, with an issued and paid-up capital of 4,169,462,514.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Copy of Newspaper Publication\", \"_published\": \"2026-12-17 12:35:43\", \"_category\": \"Copy of Newspaper Publication\", \"_headline\": \"V Marc India Limited has informed the Exchange about Copy of Newspaper Publication\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_17122026123513_VIL.pdf\", \"_id\": \"106889682\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -11558,6 +11558,10 @@
       "sent_at": "2026-12-16T11:59:07.872318+00:00"
     },
     {
+      "message_id": "<12261328b7e86d48eba15fc335d204cc71eefda59ba7f8bcd5c6b52e6f6d2de1@gmail.com>",
+      "sent_at": "2026-12-17T07:10:55.275343+00:00"
+    },
+    {
       "message_id": "<1a2af59f002be34231b7341c474432e1bf9cd9e359dc3a11d8e4ea11399b1125@gmail.com>",
       "sent_at": "2026-12-15T07:57:35.612569+00:00"
     },
@@ -11584,10 +11588,6 @@
     {
       "message_id": "<69878957e5a7a5429e5e5dc8ec63114f5cce28fc98aa5219f2fd2628187c9fbe@gmail.com>",
       "sent_at": "2026-12-15T15:42:50.801921+00:00"
-    },
-    {
-      "message_id": "<6a0ce4a87b557381bdcf2123f24e4a16152fbc74013602089f62fe29d03217b3@gmail.com>",
-      "sent_at": "2026-12-15T07:07:35.493470+00:00"
     },
     {
       "message_id": "<7c1179b0847aee98586ecd8603f769c11e7eba03d1de327c1c9b62f6ebd41249@gmail.com>",
