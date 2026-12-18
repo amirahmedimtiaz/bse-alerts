@@ -4659,8 +4659,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-18T13:03:12.106060+00:00",
       "news_id": "328f0237-083b-4be9-8350-d822ac14e725",
-      "payload": "{\"NEWSID\": \"328f0237-083b-4be9-8350-d822ac14e725\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_328F0237-083B-4BE9-8350-D822AC14E725\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS\", \"DT_TM\": \"2026-12-18T18:29:24.137\", \"NEWS_DT\": \"2026-12-18T18:29:24.137\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d01bffad-d4ef-477f-a88e-18e6cd0091f0.pdf\", \"MORE\": \"Pursuant to regulation 30 of SEBI (LODR) regulation, 2015, we would like to inform you that the nomination and remuneration committee of the board of the company has approved the allotment of 6,250 (Six thousand two hundred fifty) fully paid up equity shares of face value of Re.1/- each of the company, arising out of the exercise of vested options under the Insolation Energy Employee Stock Option plan 2024 (\\\"ESOP 2024\\\"/Plan\\\"). Pursuant to the aforesaid allotment of equity shares, the issued and paid-up equity share capital of the company stands increased from 22,04,98,625 divided into 22,04,98,625 equity shares of the face value of re. 1/- each to 22,05,04,875 divided into 22,05,04,875 equity shares of the face value of Re.1/- each.\", \"HEADLINE\": \"Pursuant to regulation 30 of SEBI (LODR) regulation, 2015, we would like to inform you that the nomination and remuneration committee of the board of the company has approved the allotment ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 115, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T18:29:24\", \"DissemDT\": \"2026-12-18T18:29:24.137\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 390560, \"SUBCATNAME\": \"Allotment of ESOP / ESPS\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS\", \"_published\": \"2026-12-18T18:29:24.137\", \"_category\": \"Company Update\", \"_headline\": \"Pursuant to regulation 30 of SEBI (LODR) regulation, 2015, we would like to inform you that the nomination and remuneration committee of the board of the company has approved the allotment ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d01bffad-d4ef-477f-a88e-18e6cd0091f0.pdf\", \"_id\": \"328f0237-083b-4be9-8350-d822ac14e725\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -11735,6 +11735,10 @@
     {
       "message_id": "<f0594b36112c31c95921bc1ce135a3d60682f32e617b79da6052ea8d8200a605@gmail.com>",
       "sent_at": "2026-12-18T06:47:55.542948+00:00"
+    },
+    {
+      "message_id": "<f757400b0cdf1cbd6cdc8567e48d4e10cc5f2bd5c0fabb679cb6e757f576f291@gmail.com>",
+      "sent_at": "2026-12-18T13:03:19.484270+00:00"
     },
     {
       "message_id": "<fb8387e2ec101ca8ac4625b02d57287f797034db84af76d82ddd14322f87c9e2@gmail.com>",
