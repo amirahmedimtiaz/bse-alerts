@@ -4813,8 +4813,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-18T12:48:08.095886+00:00",
       "news_id": "d5eb272d-7edc-4595-ae6c-fd4e0a7df6a8",
-      "payload": "{\"NEWSID\": \"d5eb272d-7edc-4595-ae6c-fd4e0a7df6a8\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_D5EB272D-7EDC-4595-AE6C-FD4E0A7DF6A8\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Change in Management\", \"DT_TM\": \"2026-12-18T18:15:52.427\", \"NEWS_DT\": \"2026-12-18T18:15:52.427\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"2af78ff7-595c-40cd-b256-d7c76a0f49b7.pdf\", \"MORE\": \"Pursuant to regulation 30 read with para A of Part A of schedule III of SEBI (LODR) regulations 2015, as amended, we hereby inform you that on the basis of recommendation of the nomination and remuneration committee and approval of audit committee of the board, the board of directors of the company at its meeting held today i.e. 18th December, 2026 approved the appointment of Mr. Pranshu Gupta as chief financial officer (Key managerial personnel) of the company w.e.f. 18th December,2026. Additionally, Mr. Pranshu Gupta will also serve as Chief Financial Officer (Key Managerial Personnel) of Insolation Green Energy Private Limited, a wholly owned subsidiary of Insolation Energy Limited.\", \"HEADLINE\": \"Pursuant to regulation 30 read with para A of Part A of schedule III of SEBI (LODR) regulations 2015, as amended, we hereby inform you that on the basis of recommendation of the nomination ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 124, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T18:15:52\", \"DissemDT\": \"2026-12-18T18:15:52.427\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 380872, \"SUBCATNAME\": \"Change in Management\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Change in Management\", \"_published\": \"2026-12-18T18:15:52.427\", \"_category\": \"Company Update\", \"_headline\": \"Pursuant to regulation 30 read with para A of Part A of schedule III of SEBI (LODR) regulations 2015, as amended, we hereby inform you that on the basis of recommendation of the nomination ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/2af78ff7-595c-40cd-b256-d7c76a0f49b7.pdf\", \"_id\": \"d5eb272d-7edc-4595-ae6c-fd4e0a7df6a8\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -11676,6 +11676,10 @@
     {
       "message_id": "<45c7a137dfac7e38e856eb5e9ada591646b046c1ef38c92757e604776bf10602@gmail.com>",
       "sent_at": "2026-12-18T11:33:19.048794+00:00"
+    },
+    {
+      "message_id": "<46b13ee5bdf1cd06c88e6476b6058c7ee4684e2954f510f5110c0ad256ed053f@gmail.com>",
+      "sent_at": "2026-12-18T12:48:19.321185+00:00"
     },
     {
       "message_id": "<4a1c97eae98c5df81f69d1d4d38cb05bb15c4f132c94ca1817bc03ff1f5bc41a@gmail.com>",
