@@ -1782,8 +1782,8 @@
       "company_key": "522163",
       "discovered_at": "2026-12-18T11:33:00.039494+00:00",
       "news_id": "62b624dd-d1b1-419c-8f2c-cc145e83f81a",
-      "payload": "{\"NEWSID\": \"62b624dd-d1b1-419c-8f2c-cc145e83f81a\", \"SCRIP_CD\": 522163, \"XML_NAME\": \"ANN_522163_62B624DD-D1B1-419C-8F2C-CC145E83F81A\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-18T16:58:07.053\", \"NEWS_DT\": \"2026-12-18T16:58:07.053\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"4d53008d-bb66-477d-bc3b-31afa17ff085.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Receipt of order from Cemindia Projects Limited\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/diamond-power-infrastructure-ltd/diacabs/522163/\", \"SLONGNAME\": \"Diamond Power Infrastructure Ltd-$\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T16:58:07\", \"DissemDT\": \"2026-12-18T16:58:07.053\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 438963, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Diamond Power Infrastructure Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/diamond-power-infrastructure-ltd/diacabs/522163/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-18T16:58:07.053\", \"_category\": \"Others\", \"_headline\": \"Receipt of order from Cemindia Projects Limited\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/4d53008d-bb66-477d-bc3b-31afa17ff085.pdf\", \"_id\": \"62b624dd-d1b1-419c-8f2c-cc145e83f81a\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "522163",
@@ -4757,8 +4757,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-18T11:33:08.077643+00:00",
       "news_id": "879f32fa-2fe3-4dc1-bebd-f8bb316813dc",
-      "payload": "{\"NEWSID\": \"879f32fa-2fe3-4dc1-bebd-f8bb316813dc\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_879F32FA-2FE3-4DC1-BEBD-F8BB316813DC\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Raising of Funds\", \"DT_TM\": \"2026-12-18T17:01:44.213\", \"NEWS_DT\": \"2026-12-18T17:01:44.213\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"eaeb512e-d371-479a-9ca9-d0a11180da97.pdf\", \"MORE\": \"Pursuant to Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulation, 2015,as amended from time to time, we would like to inform the board of Directors of the Company at their meeting held today (i.e Friday, 18th December, 2026) has inter alia considered and approved the raising of funds by the way of issue, offer and allotment of upto 1,40,00,000 (One Crore Forty Lakh) Fully convertible Warrants (\\\"Warrants\\\") carrying a right exercisable by the warrants holder to subscribe to one Equity Share per warrant of the Company having face value of Rs. 1 /- (Rupee One Only), by way of preferential allotment on private placement basis, to the persons belonging to \\\"Promoter/ Promoter Group & Non-Promoter Category, for an aggregate amount of up to Rs. 116,20,00,000 /- (Rupee One Hundred Sixteen Crore Twenty Lakh Only), at an issue price of Rs. 83 /- (Rupee Eighty-Three Only) Per warrant (including a premium of Rs. 82 /- (Rupee Eight Two Only) in one or more tranches.\", \"HEADLINE\": \"Pursuant to Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulation, 2015,as amended from time to time, we would like to inform the board of Directors of the Company ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 146, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T17:01:44\", \"DissemDT\": \"2026-12-18T17:01:44.213\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 402467, \"SUBCATNAME\": \"Raising of Funds\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Raising of Funds\", \"_published\": \"2026-12-18T17:01:44.213\", \"_category\": \"Company Update\", \"_headline\": \"Pursuant to Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulation, 2015,as amended from time to time, we would like to inform the board of Directors of the Company ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/eaeb512e-d371-479a-9ca9-d0a11180da97.pdf\", \"_id\": \"879f32fa-2fe3-4dc1-bebd-f8bb316813dc\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -11664,6 +11664,10 @@
       "sent_at": "2026-12-18T09:53:19.196432+00:00"
     },
     {
+      "message_id": "<45c7a137dfac7e38e856eb5e9ada591646b046c1ef38c92757e604776bf10602@gmail.com>",
+      "sent_at": "2026-12-18T11:33:19.048794+00:00"
+    },
+    {
       "message_id": "<546c6fc5f44cfdd62e9abd1434411c3337c3827d6678859dee4922884ed993b5@gmail.com>",
       "sent_at": "2026-12-18T05:07:55.140164+00:00"
     },
@@ -11686,10 +11690,6 @@
     {
       "message_id": "<a29965085250cc7048da1415346505d4bc66ee136271782c822f00945090f618@gmail.com>",
       "sent_at": "2026-12-17T10:11:24.315924+00:00"
-    },
-    {
-      "message_id": "<a2f1a4e3e91cbc18d8fb422262f07d760db00131745c63778df68404ae330ee1@gmail.com>",
-      "sent_at": "2026-12-16T11:29:07.775243+00:00"
     },
     {
       "message_id": "<b5c05248ce19b5ac77ce44fc5394ad8c3dd4c33012af3b9013042a552cc0cf08@gmail.com>",
