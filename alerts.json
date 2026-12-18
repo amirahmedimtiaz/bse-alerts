@@ -3672,8 +3672,8 @@
       "company_key": "538706",
       "discovered_at": "2026-12-18T05:07:37.319025+00:00",
       "news_id": "c3b927c6-0fe5-46cf-9aae-ea18040524dd",
-      "payload": "{\"NEWSID\": \"c3b927c6-0fe5-46cf-9aae-ea18040524dd\", \"SCRIP_CD\": 538706, \"XML_NAME\": \"ANN_538706_C3B927C6-0FE5-46CF-9AAE-EA18040524DD\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-18T10:34:11.343\", \"NEWS_DT\": \"2026-12-18T10:34:11.343\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"33faf1c9-b8f3-4c36-989a-9a8acad44eb9.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith intimation regarding Closure of Trading window for the quarter ending December 31, 2026, effective from January 01, 2027.\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/ultracab-(india)-ltd/ultracab/538706/\", \"SLONGNAME\": \"Ultracab (India) Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T10:34:11\", \"DissemDT\": \"2026-12-18T10:34:11.343\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3315342, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Ultracab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/ultracab-india-ltd/ultracab/538706/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-18T10:34:11.343\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Enclosed herewith intimation regarding Closure of Trading window for the quarter ending December 31, 2026, effective from January 01, 2027.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/33faf1c9-b8f3-4c36-989a-9a8acad44eb9.pdf\", \"_id\": \"c3b927c6-0fe5-46cf-9aae-ea18040524dd\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "538706",
@@ -11594,20 +11594,12 @@
       "sent_at": "2026-12-17T07:10:55.275343+00:00"
     },
     {
-      "message_id": "<1b0bbe6cd27c2d2d16d8b4eeab1a310eff977bac6f0b1a0f8ce739805f57ce47@gmail.com>",
-      "sent_at": "2026-12-15T14:12:50.418894+00:00"
+      "message_id": "<546c6fc5f44cfdd62e9abd1434411c3337c3827d6678859dee4922884ed993b5@gmail.com>",
+      "sent_at": "2026-12-18T05:07:55.140164+00:00"
     },
     {
       "message_id": "<5e797fc556edd5b3bd485a26883aff545c96f78111bd4ff265fb3a1875476779@gmail.com>",
       "sent_at": "2026-12-17T11:06:24.194178+00:00"
-    },
-    {
-      "message_id": "<5f23db8450af8356660239df289ec7385f9df1c2f36880b324256502f12fc4df@gmail.com>",
-      "sent_at": "2026-12-16T04:33:50.975717+00:00"
-    },
-    {
-      "message_id": "<69878957e5a7a5429e5e5dc8ec63114f5cce28fc98aa5219f2fd2628187c9fbe@gmail.com>",
-      "sent_at": "2026-12-15T15:42:50.801921+00:00"
     },
     {
       "message_id": "<7c1179b0847aee98586ecd8603f769c11e7eba03d1de327c1c9b62f6ebd41249@gmail.com>",
@@ -11634,28 +11626,12 @@
       "sent_at": "2026-12-16T11:29:07.775243+00:00"
     },
     {
-      "message_id": "<ad806421d0605d048a1e116a7e70ac56df3ca55fd26a00606d6df488a8ca9d64@gmail.com>",
-      "sent_at": "2026-12-15T12:42:50.556633+00:00"
-    },
-    {
       "message_id": "<b4be1cd0a788123c9c2e084e8ccd8295f0447ab03f9bcdbe9bb5a10062a7c9e5@gmail.com>",
       "sent_at": "2026-12-16T09:54:08.293030+00:00"
     },
     {
-      "message_id": "<d3eb8fcd4c2daa7ee11690557028ab0f173fedaec1ef5c9130f8afaf2af6bcb6@gmail.com>",
-      "sent_at": "2026-12-16T03:03:50.926408+00:00"
-    },
-    {
-      "message_id": "<e111f0a8ea63309133d86980e4fef0cf318902de5c58a06528462869cca209a1@gmail.com>",
-      "sent_at": "2026-12-15T13:42:50.213266+00:00"
-    },
-    {
       "message_id": "<e2eed20c2127b5c4129ba79d370d8fe871ddd6601a52a6ec87a2387277cdf2ab@gmail.com>",
       "sent_at": "2026-12-17T06:15:56.273074+00:00"
-    },
-    {
-      "message_id": "<f622270e149cf4e8431c25e7153cd63e063561a64c62c0dd3c9bb12eaeaf08f2@gmail.com>",
-      "sent_at": "2026-12-15T13:37:50.453911+00:00"
     },
     {
       "message_id": "<fe4f7c17262c444ce5bb4908d462f6abe1d4cb814d8b4a042868cd71d6b704c1@gmail.com>",
