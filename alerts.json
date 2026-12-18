@@ -7095,8 +7095,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-18T06:47:41.895658+00:00",
       "news_id": "31b6c301-4478-4578-92c5-184036b3dec0",
-      "payload": "{\"NEWSID\": \"31b6c301-4478-4578-92c5-184036b3dec0\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_31B6C301-4478-4578-92C5-184036B3DEC0\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"DT_TM\": \"2026-12-18T12:13:35.6\", \"NEWS_DT\": \"2026-12-18T12:13:35.6\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"7c151eaa-bf80-44e4-b707-fddf20908ed1.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange about Credit Ratings- Other\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 46, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T12:13:35\", \"DissemDT\": \"2026-12-18T12:13:35.6\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 277278, \"SUBCATNAME\": \"Credit Rating\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"_published\": \"2026-12-18T12:13:35.6\", \"_category\": \"Company Update\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange about Credit Ratings- Other\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/7c151eaa-bf80-44e4-b707-fddf20908ed1.pdf\", \"_id\": \"31b6c301-4478-4578-92c5-184036b3dec0\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -11639,6 +11639,10 @@
     {
       "message_id": "<e2eed20c2127b5c4129ba79d370d8fe871ddd6601a52a6ec87a2387277cdf2ab@gmail.com>",
       "sent_at": "2026-12-17T06:15:56.273074+00:00"
+    },
+    {
+      "message_id": "<f0594b36112c31c95921bc1ce135a3d60682f32e617b79da6052ea8d8200a605@gmail.com>",
+      "sent_at": "2026-12-18T06:47:55.542948+00:00"
     },
     {
       "message_id": "<fe4f7c17262c444ce5bb4908d462f6abe1d4cb814d8b4a042868cd71d6b704c1@gmail.com>",
