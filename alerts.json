@@ -4631,8 +4631,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-18T10:58:10.573832+00:00",
       "news_id": "0934675c-41a6-473e-aa4f-494099f34ec7",
-      "payload": "{\"NEWSID\": \"0934675c-41a6-473e-aa4f-494099f34ec7\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_0934675C-41A6-473E-AA4F-494099F34EC7\", \"NEWSSUB\": \"Board Meeting Outcome for Disclosure Under Regulation 30 And Other Applicable Regulations Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulations'): Outcome Of The Board Meeting\", \"DT_TM\": \"2026-12-18T16:27:10.943\", \"NEWS_DT\": \"2026-12-18T16:27:10.943\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"f04c8b32-0674-4da0-acb2-c1a0061d49ba.pdf\", \"MORE\": \"Board of Directors of the Company at their meeting held today (i.e. Friday, 18th December, 2026) has inter-alia \\r\\nconsidered and approved the issue, offer and allotment of upto 1,40,00,000 (One Crore Forty Lakh) Fully Convertible Warrants ('Warrants') carrying a right exercisable by the Warrant holder to subscribe to one Equity Share per Warrant of the Company having a face value of Re. 1/- (Rupee One Only), by way of preferential allotment on private placement basis, to the persons belonging to 'Promotor/Promotor Group & Non-Promoter Category' ('Proposed Allottees'), for an aggregate amount of up to Rs. 116,20,00,000/- (Rupees One Hundred Sixteen Crore Twenty Lakh Only), at an issue price of Rs. 83/- (Rupees Eighty Three Only) per Warrant (including a premium of Rs. 82/-(Rupees Eighty Two Only) per warrant in one or more tranches.\", \"HEADLINE\": \"Board of Directors of the Company at their meeting held today (i.e. Friday, 18th December, 2026) has inter-alia \\r\\nconsidered and approved the issue, offer and allotment of upto 1,40,00,000 ....\", \"CATEGORYNAME\": \"Board Meeting\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 198, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T16:27:09\", \"DissemDT\": \"2026-12-18T16:27:10.943\", \"TimeDiff\": \"00:00:01\", \"Fld_Attachsize\": 438760, \"SUBCATNAME\": \"Outcome of Board Meeting\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Board Meeting Outcome for Disclosure Under Regulation 30 And Other Applicable Regulations Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulations'): Outcome Of The Board Meeting\", \"_published\": \"2026-12-18T16:27:10.943\", \"_category\": \"Board Meeting\", \"_headline\": \"Board of Directors of the Company at their meeting held today (i.e. Friday, 18th December, 2026) has inter-alia \\r\\nconsidered and approved the issue, offer and allotment of upto 1,40,00,000 ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/f04c8b32-0674-4da0-acb2-c1a0061d49ba.pdf\", \"_id\": \"0934675c-41a6-473e-aa4f-494099f34ec7\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -11627,10 +11627,6 @@
   ],
   "deliveries": [
     {
-      "message_id": "<064c766dd1d35c18e7421a571d530dd9db9ea13720e00a13c4510a03687b297c@gmail.com>",
-      "sent_at": "2026-12-16T10:24:07.567082+00:00"
-    },
-    {
       "message_id": "<06640392433ca7e9c5de9159d88b87ab714a8ef09c72665a317a955121349c02@gmail.com>",
       "sent_at": "2026-12-17T11:41:24.129313+00:00"
     },
@@ -11667,10 +11663,6 @@
       "sent_at": "2026-12-18T10:18:19.706942+00:00"
     },
     {
-      "message_id": "<9cb265a028d8a2fd522d27af4b5fea019b897a1eab7395283e92444b545ac2f7@gmail.com>",
-      "sent_at": "2026-12-16T10:29:07.577212+00:00"
-    },
-    {
       "message_id": "<a29965085250cc7048da1415346505d4bc66ee136271782c822f00945090f618@gmail.com>",
       "sent_at": "2026-12-17T10:11:24.315924+00:00"
     },
@@ -11685,6 +11677,10 @@
     {
       "message_id": "<e2eed20c2127b5c4129ba79d370d8fe871ddd6601a52a6ec87a2387277cdf2ab@gmail.com>",
       "sent_at": "2026-12-17T06:15:56.273074+00:00"
+    },
+    {
+      "message_id": "<ed12d04bf846bb1137692c3538451a8b0a7ea60e2b09c77e1f6a56b5f8a2f9f8@gmail.com>",
+      "sent_at": "2026-12-18T10:58:19.129024+00:00"
     },
     {
       "message_id": "<f0594b36112c31c95921bc1ce135a3d60682f32e617b79da6052ea8d8200a605@gmail.com>",
