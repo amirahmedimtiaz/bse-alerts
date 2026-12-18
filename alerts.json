@@ -2391,8 +2391,8 @@
       "company_key": "532259",
       "discovered_at": "2026-12-18T07:42:34.339241+00:00",
       "news_id": "49005971-f81b-4d1a-b394-509d42650429",
-      "payload": "{\"NEWSID\": \"49005971-f81b-4d1a-b394-509d42650429\", \"SCRIP_CD\": 532259, \"XML_NAME\": \"ANN_532259_49005971-F81B-4D1A-B394-509D42650429\", \"NEWSSUB\": \"Amalgamation Of Promoter Group Entities And Subsequent Change In Name Of Entity Forming Part Of Promoter Group\", \"DT_TM\": \"2026-12-18T13:08:29.277\", \"NEWS_DT\": \"2026-12-18T13:08:29.277\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"a51ce577-2786-4425-a850-4528892478a7.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Amalgamation of Promoter Group entities and subsequent Change in name of entity forming part of Promoter Group. Details are attached.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/\", \"SLONGNAME\": \"Apar Industries Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T13:08:29\", \"DissemDT\": \"2026-12-18T13:08:29.277\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 264462, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Apar Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/corp-announcements\", \"_subject\": \"Amalgamation Of Promoter Group Entities And Subsequent Change In Name Of Entity Forming Part Of Promoter Group\", \"_published\": \"2026-12-18T13:08:29.277\", \"_category\": \"Company Update\", \"_headline\": \"Amalgamation of Promoter Group entities and subsequent Change in name of entity forming part of Promoter Group. Details are attached.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/a51ce577-2786-4425-a850-4528892478a7.pdf\", \"_id\": \"49005971-f81b-4d1a-b394-509d42650429\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532259",
@@ -11627,10 +11627,6 @@
       "sent_at": "2026-12-16T13:44:24.150679+00:00"
     },
     {
-      "message_id": "<7f6ad3d715c72f01262a3f4e4bd1de6c671a52821007411f7e55be8de953eb21@gmail.com>",
-      "sent_at": "2026-12-16T07:34:08.416724+00:00"
-    },
-    {
       "message_id": "<806ca7b107d9b3b1be200608775b7f4a901902136c4c716f2ae3b357407af188@gmail.com>",
       "sent_at": "2026-12-17T07:05:55.325853+00:00"
     },
@@ -11661,6 +11657,10 @@
     {
       "message_id": "<f0594b36112c31c95921bc1ce135a3d60682f32e617b79da6052ea8d8200a605@gmail.com>",
       "sent_at": "2026-12-18T06:47:55.542948+00:00"
+    },
+    {
+      "message_id": "<fb8387e2ec101ca8ac4625b02d57287f797034db84af76d82ddd14322f87c9e2@gmail.com>",
+      "sent_at": "2026-12-18T07:42:54.771141+00:00"
     },
     {
       "message_id": "<fe4f7c17262c444ce5bb4908d462f6abe1d4cb814d8b4a042868cd71d6b704c1@gmail.com>",
