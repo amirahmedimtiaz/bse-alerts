@@ -5863,8 +5863,8 @@
       "company_key": "544291",
       "discovered_at": "2026-12-18T09:53:08.497296+00:00",
       "news_id": "09ff8d17-31eb-49a7-840e-a7abf9896b22",
-      "payload": "{\"NEWSID\": \"09ff8d17-31eb-49a7-840e-a7abf9896b22\", \"SCRIP_CD\": 544291, \"XML_NAME\": \"ANN_544291_09FF8D17-31EB-49A7-840E-A7ABF9896B22\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-18T15:18:25.887\", \"NEWS_DT\": \"2026-12-18T15:18:25.887\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1a70d3eb-c919-4bdb-b524-c2168b80aa95.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Press Release for receipt of order from Gujarat Energy Transmission Corporation Limited (GETCO).\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/rajesh-power-services-ltd/rajesh/544291/\", \"SLONGNAME\": \"Rajesh Power Services Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T15:18:25\", \"DissemDT\": \"2026-12-18T15:18:25.887\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 544174, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Rajesh Power Services Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/rajesh-power-services-ltd/RAJESH/544291/\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-18T15:18:25.887\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of Press Release for receipt of order from Gujarat Energy Transmission Corporation Limited (GETCO).\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a70d3eb-c919-4bdb-b524-c2168b80aa95.pdf\", \"_id\": \"09ff8d17-31eb-49a7-840e-a7abf9896b22\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544291",
@@ -9461,8 +9461,8 @@
       "company_key": "NSE:BHADORA",
       "discovered_at": "2026-12-18T09:53:04.107988+00:00",
       "news_id": "106890966",
-      "payload": "{\"symbol\": \"BHADORA\", \"desc\": \"Press Release\", \"dt\": \"18-Dec-2026 15:20:59\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/BHADORA_18122026152047_Final_pressrelease_upload_S.pdf\", \"sm_name\": \"Bhadora Industries Limited\", \"sm_isin\": null, \"an_dt\": \"18-Dec-2026 15:20:59\", \"sort_date\": \"2026-12-18 15:20:59\", \"seq_id\": \"106890966\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Bhadora Industries Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \\\"Inaugurates New Manufacturing Plant\\\".\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"18-Dec-2026 15:20:59\", \"difference\": \"00:00:00\", \"fileSize\": \"1.49 MB\", \"attFileSize\": \"1.49 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/BHADORA_18122026152047_Final_pressrelease_upload_S.mp3\", \"voiceSummary\": \"Bhadora Industries Limited inaugurated a new manufacturing facility in Madhya Pradesh on December 14, 2026. The company invested Rs. 92.15 crore in the approximately 15-acre site. The facility expands aluminium capacity from 200 MT per month to 800 MT per month. Copper capacity increases from 20 MT per month to 220 MT per month. The company targets 50% capacity utilisation during FY26-27 and 70% during FY27-28. The expansion supports production of HT Power Cables and Medium Voltage Covered Conductors up to 33 kV. The press release was filed with the National Stock Exchange on December 18, 2026. The information is also available on the company website www.vidhutcables.com.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Bhadora Industries Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/BHADORA/Bhadora-Industries-Limited\", \"_subject\": \"Press Release\", \"_published\": \"2026-12-18 15:20:59\", \"_category\": \"Press Release\", \"_headline\": \"Bhadora Industries Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \\\"Inaugurates New Manufacturing Plant\\\".\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/BHADORA_18122026152047_Final_pressrelease_upload_S.pdf\", \"_id\": \"106890966\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:BIOPOL",
@@ -11627,6 +11627,10 @@
     {
       "message_id": "<12261328b7e86d48eba15fc335d204cc71eefda59ba7f8bcd5c6b52e6f6d2de1@gmail.com>",
       "sent_at": "2026-12-17T07:10:55.275343+00:00"
+    },
+    {
+      "message_id": "<14a57aeb0a4172bf558344ca15b4ae98ed87f9945a47d528437080fe6613144b@gmail.com>",
+      "sent_at": "2026-12-18T09:53:19.196432+00:00"
     },
     {
       "message_id": "<546c6fc5f44cfdd62e9abd1434411c3337c3827d6678859dee4922884ed993b5@gmail.com>",
