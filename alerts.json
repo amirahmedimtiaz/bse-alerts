@@ -7361,8 +7361,8 @@
       "company_key": "544641",
       "discovered_at": "2026-12-18T11:08:10.080287+00:00",
       "news_id": "1c6b9a6c-8168-40ec-8dcb-858766fa0895",
-      "payload": "{\"NEWSID\": \"1c6b9a6c-8168-40ec-8dcb-858766fa0895\", \"SCRIP_CD\": 544641, \"XML_NAME\": \"ANN_544641_1C6B9A6C-8168-40EC-8DCB-858766FA0895\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-18T16:34:56.353\", \"NEWS_DT\": \"2026-12-18T16:34:56.353\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1e6d3e18-ce38-48d1-b0e2-3ca420c036c9.pdf\", \"MORE\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that K.V. Toys India Limited has received international orders for the manufacture and supply of toys and games from customers based in Japan and Dubai, UAE, aggregating to Rs. 1,12,60,584/- (Rupees One Crore Twelve Lakh Sixty Thousand Five Hundred Eighty-Four Only), exclusive of taxes, including orders already dispatched and pending open purchase orders.\\r\\n\\r\\nThe names of the customers have been withheld due to commercial confidentiality and competitive sensitivity.\\r\\n\\r\\nThe detailed disclosure in the prescribed format is attached herewith as Annexure A for your information and records.\", \"HEADLINE\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that K.V. Toys India Limited has received international ....\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/k-v-toys-india-ltd/kvtoys/544641/\", \"SLONGNAME\": \"K. V. Toys India Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T16:34:56\", \"DissemDT\": \"2026-12-18T16:34:56.353\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 2667955, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"K V Toys India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/k-v-toys-india-ltd/kvtoys/544641\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-18T16:34:56.353\", \"_category\": \"Others\", \"_headline\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that K.V. Toys India Limited has received international ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e6d3e18-ce38-48d1-b0e2-3ca420c036c9.pdf\", \"_id\": \"1c6b9a6c-8168-40ec-8dcb-858766fa0895\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544641",
@@ -11676,6 +11676,10 @@
     {
       "message_id": "<a2f1a4e3e91cbc18d8fb422262f07d760db00131745c63778df68404ae330ee1@gmail.com>",
       "sent_at": "2026-12-16T11:29:07.775243+00:00"
+    },
+    {
+      "message_id": "<b5c05248ce19b5ac77ce44fc5394ad8c3dd4c33012af3b9013042a552cc0cf08@gmail.com>",
+      "sent_at": "2026-12-18T11:08:19.330726+00:00"
     },
     {
       "message_id": "<c995383f0af55717405ae0d7a2570e03bef4347af2deb56ca7397a237a1cea38@gmail.com>",
