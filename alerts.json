@@ -8068,8 +8068,8 @@
       "company_key": "544851",
       "discovered_at": "2026-12-18T10:18:10.567871+00:00",
       "news_id": "95de7b1d-1c4d-4b41-aed9-d7a64862bf1c",
-      "payload": "{\"NEWSID\": \"95de7b1d-1c4d-4b41-aed9-d7a64862bf1c\", \"SCRIP_CD\": 544851, \"XML_NAME\": \"ANN_544851_95DE7B1D-1C4D-4B41-AED9-D7A64862BF1C\", \"NEWSSUB\": \" Shareholder Meeting / Postal Ballot-Scrutinizer\\\"s Report\", \"DT_TM\": \"2026-12-18T15:44:37.317\", \"NEWS_DT\": \"2026-12-18T15:44:37.317\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d1ff2a85-5c97-4aae-8b3d-e0d5a47a7b7d.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Scrutinizer''s Report and Evoting Results\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/mv-electrosystems-ltd/mvelectro/544851/\", \"SLONGNAME\": \"MV Electrosystems Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T15:44:37\", \"DissemDT\": \"2026-12-18T15:44:37.317\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 2179032, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"MV Electrosystems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/mv-electrosystems-ltd/mvelectro/544851/corp-announcements\", \"_subject\": \" Shareholder Meeting / Postal Ballot-Scrutinizer\\\"s Report\", \"_published\": \"2026-12-18T15:44:37.317\", \"_category\": \"AGM/EGM\", \"_headline\": \"Scrutinizer''s Report and Evoting Results\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1ff2a85-5c97-4aae-8b3d-e0d5a47a7b7d.pdf\", \"_id\": \"95de7b1d-1c4d-4b41-aed9-d7a64862bf1c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544851",
@@ -11656,6 +11656,10 @@
       "sent_at": "2026-12-17T07:05:55.325853+00:00"
     },
     {
+      "message_id": "<8eb9e4dc930daf7550291c8a00eae351094b9ca2d30f9276a9913007365cd9a7@gmail.com>",
+      "sent_at": "2026-12-18T10:18:19.706942+00:00"
+    },
+    {
       "message_id": "<9cb265a028d8a2fd522d27af4b5fea019b897a1eab7395283e92444b545ac2f7@gmail.com>",
       "sent_at": "2026-12-16T10:29:07.577212+00:00"
     },
@@ -11666,10 +11670,6 @@
     {
       "message_id": "<a2f1a4e3e91cbc18d8fb422262f07d760db00131745c63778df68404ae330ee1@gmail.com>",
       "sent_at": "2026-12-16T11:29:07.775243+00:00"
-    },
-    {
-      "message_id": "<b4be1cd0a788123c9c2e084e8ccd8295f0447ab03f9bcdbe9bb5a10062a7c9e5@gmail.com>",
-      "sent_at": "2026-12-16T09:54:08.293030+00:00"
     },
     {
       "message_id": "<c995383f0af55717405ae0d7a2570e03bef4347af2deb56ca7397a237a1cea38@gmail.com>",
