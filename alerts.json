@@ -543,8 +543,8 @@
       "company_key": "504212",
       "discovered_at": "2026-12-19T08:41:34.357505+00:00",
       "news_id": "0d03ecf5-e9ed-46f1-addf-d8be4824f558",
-      "payload": "{\"NEWSID\": \"0d03ecf5-e9ed-46f1-addf-d8be4824f558\", \"SCRIP_CD\": 504212, \"XML_NAME\": \"ANN_504212_0D03ECF5-E9ED-46F1-ADDF-D8BE4824F558\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Change in Directorate\", \"DT_TM\": \"2026-12-19T14:07:49.213\", \"NEWS_DT\": \"2026-12-19T14:07:49.213\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d42976e1-6430-44fc-800a-f03c68a2cc4c.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Disclosure under Regulation 30 of SEBI (LODR) Regulations - Change in Designation of the Director.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/\", \"SLONGNAME\": \"Universal Cables Ltd\", \"AGENDA_ID\": 15, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-19T14:07:49\", \"DissemDT\": \"2026-12-19T14:07:49.213\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 305344, \"SUBCATNAME\": \"Change in Directorate\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Universal Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Change in Directorate\", \"_published\": \"2026-12-19T14:07:49.213\", \"_category\": \"Company Update\", \"_headline\": \"Disclosure under Regulation 30 of SEBI (LODR) Regulations - Change in Designation of the Director.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d42976e1-6430-44fc-800a-f03c68a2cc4c.pdf\", \"_id\": \"0d03ecf5-e9ed-46f1-addf-d8be4824f558\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "504212",
@@ -11904,6 +11904,10 @@
     {
       "message_id": "<a29965085250cc7048da1415346505d4bc66ee136271782c822f00945090f618@gmail.com>",
       "sent_at": "2026-12-17T10:11:24.315924+00:00"
+    },
+    {
+      "message_id": "<aaf5c84f1325383a70429737405a1158cc8f5f28a834091e41dc48c23ba1b412@gmail.com>",
+      "sent_at": "2026-12-19T08:41:54.800250+00:00"
     },
     {
       "message_id": "<b5c05248ce19b5ac77ce44fc5394ad8c3dd4c33012af3b9013042a552cc0cf08@gmail.com>",
