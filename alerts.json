@@ -683,8 +683,8 @@
       "company_key": "504212",
       "discovered_at": "2026-12-19T08:01:33.830559+00:00",
       "news_id": "b7b37b9a-50f3-4440-b132-1f4186d51a98",
-      "payload": "{\"NEWSID\": \"b7b37b9a-50f3-4440-b132-1f4186d51a98\", \"SCRIP_CD\": 504212, \"XML_NAME\": \"ANN_504212_B7B37B9A-50F3-4440-B132-1F4186D51A98\", \"NEWSSUB\": \" Shareholder Meeting / Postal Ballot-Scrutinizer\\\"s Report\", \"DT_TM\": \"2026-12-19T13:29:39.95\", \"NEWS_DT\": \"2026-12-19T13:29:39.95\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"5ce2a369-4ff6-4953-a7f2-f5de28e40432.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Disclosure of Voting Results - Postal Ballot Notice dated 4th November, 2026.\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/\", \"SLONGNAME\": \"Universal Cables Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-19T13:29:39\", \"DissemDT\": \"2026-12-19T13:29:39.95\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 2860798, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Universal Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/corp-announcements\", \"_subject\": \" Shareholder Meeting / Postal Ballot-Scrutinizer\\\"s Report\", \"_published\": \"2026-12-19T13:29:39.95\", \"_category\": \"AGM/EGM\", \"_headline\": \"Disclosure of Voting Results - Postal Ballot Notice dated 4th November, 2026.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/5ce2a369-4ff6-4953-a7f2-f5de28e40432.pdf\", \"_id\": \"b7b37b9a-50f3-4440-b132-1f4186d51a98\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "504212",
@@ -11887,6 +11887,10 @@
     {
       "message_id": "<c995383f0af55717405ae0d7a2570e03bef4347af2deb56ca7397a237a1cea38@gmail.com>",
       "sent_at": "2026-12-18T07:12:55.355459+00:00"
+    },
+    {
+      "message_id": "<e3d513ded3a8fadef611ac30430aa8dc9d8591f1c9f9ddcff3eafa55e426ce1c@gmail.com>",
+      "sent_at": "2026-12-19T08:01:55.104097+00:00"
     },
     {
       "message_id": "<e708aa2d98752aeb702fbb6f70d60592522d7312d09aebe43b50470fc70198a1@gmail.com>",
