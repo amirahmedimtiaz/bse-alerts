@@ -7865,8 +7865,8 @@
       "company_key": "544793",
       "discovered_at": "2026-12-19T13:26:53.994088+00:00",
       "news_id": "e3373de1-9e9b-4b7f-946b-e3a09fad6d3f",
-      "payload": "{\"NEWSID\": \"e3373de1-9e9b-4b7f-946b-e3a09fad6d3f\", \"SCRIP_CD\": 544793, \"XML_NAME\": \"ANN_544793_E3373DE1-9E9B-4B7F-946B-E3A09FAD6D3F\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"DT_TM\": \"2026-12-19T18:56:27.863\", \"NEWS_DT\": \"2026-12-19T18:56:27.863\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"3c8f7b11-7909-49c9-8341-453df015a9a2.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Analyst/Institutional Investor Meeting scheduled to be held on 24th December, 2026.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/\", \"SLONGNAME\": \"Susan Electricals India Ltd\", \"AGENDA_ID\": 80, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-19T18:56:27\", \"DissemDT\": \"2026-12-19T18:56:27.863\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 324340, \"SUBCATNAME\": \"Analyst / Investor Meet\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Susan Electricals India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"_published\": \"2026-12-19T18:56:27.863\", \"_category\": \"Company Update\", \"_headline\": \"Analyst/Institutional Investor Meeting scheduled to be held on 24th December, 2026.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/3c8f7b11-7909-49c9-8341-453df015a9a2.pdf\", \"_id\": \"e3373de1-9e9b-4b7f-946b-e3a09fad6d3f\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544793",
@@ -11872,10 +11872,6 @@
   ],
   "deliveries": [
     {
-      "message_id": "<06640392433ca7e9c5de9159d88b87ab714a8ef09c72665a317a955121349c02@gmail.com>",
-      "sent_at": "2026-12-17T11:41:24.129313+00:00"
-    },
-    {
       "message_id": "<0fb1135759efca4008cf747bcb234e2044dceede1c9e1f7a644f0295637ae997@gmail.com>",
       "sent_at": "2026-12-19T08:36:54.991510+00:00"
     },
@@ -11904,10 +11900,6 @@
       "sent_at": "2026-12-18T05:07:55.140164+00:00"
     },
     {
-      "message_id": "<5e797fc556edd5b3bd485a26883aff545c96f78111bd4ff265fb3a1875476779@gmail.com>",
-      "sent_at": "2026-12-17T11:06:24.194178+00:00"
-    },
-    {
       "message_id": "<64860c24a52950e7d3f29d8541ff2dd51dc5a990770048be5763871b7d467447@gmail.com>",
       "sent_at": "2026-12-19T07:36:54.889330+00:00"
     },
@@ -11920,8 +11912,8 @@
       "sent_at": "2026-12-18T10:18:19.706942+00:00"
     },
     {
-      "message_id": "<a29965085250cc7048da1415346505d4bc66ee136271782c822f00945090f618@gmail.com>",
-      "sent_at": "2026-12-17T10:11:24.315924+00:00"
+      "message_id": "<9516d07ded5fc30274c63fd54b1c89086b51a8c87afcd6abc3b24263ea392b01@gmail.com>",
+      "sent_at": "2026-12-19T13:27:13.682301+00:00"
     },
     {
       "message_id": "<aaf5c84f1325383a70429737405a1158cc8f5f28a834091e41dc48c23ba1b412@gmail.com>",
