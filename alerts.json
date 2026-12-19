@@ -536,8 +536,8 @@
       "company_key": "504212",
       "discovered_at": "2026-12-18T14:02:58.091605+00:00",
       "news_id": "05276da1-aebd-422e-8209-dbe06760fa9d",
-      "payload": "{\"NEWSID\": \"05276da1-aebd-422e-8209-dbe06760fa9d\", \"SCRIP_CD\": 504212, \"XML_NAME\": \"ANN_504212_05276DA1-AEBD-422E-8209-DBE06760FA9D\", \"NEWSSUB\": \"Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot\", \"DT_TM\": \"2026-12-18T19:32:02.8\", \"NEWS_DT\": \"2026-12-18T19:32:02.8\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"a17fe1e8-f3b7-4dcb-8a0a-c80755359b4c.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Summary of the Proceedings - Postal Ballot Notice dated 4th November, 2026.\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/\", \"SLONGNAME\": \"Universal Cables Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T19:32:02\", \"DissemDT\": \"2026-12-18T19:32:02.8\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 332464, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Universal Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/corp-announcements\", \"_subject\": \"Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot\", \"_published\": \"2026-12-18T19:32:02.8\", \"_category\": \"AGM/EGM\", \"_headline\": \"Summary of the Proceedings - Postal Ballot Notice dated 4th November, 2026.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/a17fe1e8-f3b7-4dcb-8a0a-c80755359b4c.pdf\", \"_id\": \"05276da1-aebd-422e-8209-dbe06760fa9d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "504212",
@@ -606,8 +606,8 @@
       "company_key": "504212",
       "discovered_at": "2026-12-19T07:07:22.476599+00:00",
       "news_id": "526ecd0c-43d0-4eea-b1d4-f44c50cf358a",
-      "payload": "{\"NEWSID\": \"526ecd0c-43d0-4eea-b1d4-f44c50cf358a\", \"SCRIP_CD\": 504212, \"XML_NAME\": \"ANN_504212_526ECD0C-43D0-4EEA-B1D4-F44C50CF358A\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-19T12:33:06.677\", \"NEWS_DT\": \"2026-12-19T12:33:06.677\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"121e20d2-8f70-4ae9-9624-14d7b18d9f68.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Newspaper Advertisement regarding Special Window for transfer of Dematerialisation of Physical Securities.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/\", \"SLONGNAME\": \"Universal Cables Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-19T12:33:06\", \"DissemDT\": \"2026-12-19T12:33:06.677\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1983695, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Universal Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-19T12:33:06.677\", \"_category\": \"Company Update\", \"_headline\": \"Newspaper Advertisement regarding Special Window for transfer of Dematerialisation of Physical Securities.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/121e20d2-8f70-4ae9-9624-14d7b18d9f68.pdf\", \"_id\": \"526ecd0c-43d0-4eea-b1d4-f44c50cf358a\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "504212",
@@ -1117,8 +1117,8 @@
       "company_key": "517498",
       "discovered_at": "2026-12-19T06:17:26.874047+00:00",
       "news_id": "4d37c185-f944-4156-9c11-2a7a90aba6a8",
-      "payload": "{\"NEWSID\": \"4d37c185-f944-4156-9c11-2a7a90aba6a8\", \"SCRIP_CD\": 517498, \"XML_NAME\": \"ANN_517498_4D37C185-F944-4156-9C11-2A7A90ABA6A8\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"DT_TM\": \"2026-12-19T11:42:37.617\", \"NEWS_DT\": \"2026-12-19T11:42:37.617\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"b6ad0f4c-b3c3-4eb0-bb11-c2c63d9230f8.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Upgradation of Credit Rating under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/\", \"SLONGNAME\": \"Websol Energy System Ltd\", \"AGENDA_ID\": 46, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-19T11:42:37\", \"DissemDT\": \"2026-12-19T11:42:37.617\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 718159, \"SUBCATNAME\": \"Credit Rating\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Websol Energy System Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"_published\": \"2026-12-19T11:42:37.617\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of Upgradation of Credit Rating under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/b6ad0f4c-b3c3-4eb0-bb11-c2c63d9230f8.pdf\", \"_id\": \"4d37c185-f944-4156-9c11-2a7a90aba6a8\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "517498",
@@ -4757,8 +4757,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-18T13:18:08.020875+00:00",
       "news_id": "6a463658-72e1-415e-be20-3fd25852e78b",
-      "payload": "{\"NEWSID\": \"6a463658-72e1-415e-be20-3fd25852e78b\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_6A463658-72E1-415E-BE20-3FD25852E78B\", \"NEWSSUB\": \"Grant Of Options To The Eligible Employees Under - Insolation Energy Employee Stock Option Plan 2024 ('ESOP 2024'/'Plan')\", \"DT_TM\": \"2026-12-18T18:46:40.097\", \"NEWS_DT\": \"2026-12-18T18:46:40.097\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"89efefbe-035f-47b1-985f-c1adb8f771e9.pdf\", \"MORE\": \"Pursuant to Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, this is to inform that the Nomination and Remuneration Committee of the Board of Directors of the Company at its meeting held on today i.e. 18th December, 2026 has approved the grant of 90,000 (Ninety Thousand Only) options pursuant to the Insolation Energy Employee Stock Plan 2024 (\\\"ESOP 2024\\\"/\\\"Plan\\\") at the exercise price of Rs. 3.80/- (Three rupees and eighty paise only) to the eligible employees of the Company and its subsidiary, associate, group companies.  \\r\\n\\r\\nFurther, the Committee has also approved the cancellation of 1,500 Options granted on 9th September, 2024 and 5,000 options granted on 28th October, 2024, under Insolation Energy Employee Stock Option Plan 2024.\", \"HEADLINE\": \"Pursuant to Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, this is to ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T18:46:40\", \"DissemDT\": \"2026-12-18T18:46:40.097\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 389908, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Grant Of Options To The Eligible Employees Under - Insolation Energy Employee Stock Option Plan 2024 ('ESOP 2024'/'Plan')\", \"_published\": \"2026-12-18T18:46:40.097\", \"_category\": \"Company Update\", \"_headline\": \"Pursuant to Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, this is to ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/89efefbe-035f-47b1-985f-c1adb8f771e9.pdf\", \"_id\": \"6a463658-72e1-415e-be20-3fd25852e78b\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -4869,8 +4869,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-18T13:28:12.182988+00:00",
       "news_id": "e60f325f-276d-46f1-98e9-3e9930f0fd26",
-      "payload": "{\"NEWSID\": \"e60f325f-276d-46f1-98e9-3e9930f0fd26\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_E60F325F-276D-46F1-98E9-3E9930F0FD26\", \"NEWSSUB\": \"Intimation Under Regulation 30(5) Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulations')\", \"DT_TM\": \"2026-12-18T18:56:13.787\", \"NEWS_DT\": \"2026-12-18T18:56:13.787\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"03c2d823-3f98-4b22-ac93-c8cd3a792462.pdf\", \"MORE\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 (SEBI Listing Regulations), as amended, the Board of Directors of the Company at its meeting held 18th December, 2026, have authorised the following officials for determining the materiality of events or information and for the purpose of making requisite disclosures to the Stock Exchanges in terms of Regulation 30 of the SEBI Listing Regulations.\", \"HEADLINE\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 (SEBI Listing Regulations), as amended, the Board of Directors of the Company at ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T18:56:13\", \"DissemDT\": \"2026-12-18T18:56:13.787\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 368267, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Intimation Under Regulation 30(5) Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulations')\", \"_published\": \"2026-12-18T18:56:13.787\", \"_category\": \"Company Update\", \"_headline\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 (SEBI Listing Regulations), as amended, the Board of Directors of the Company at ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/03c2d823-3f98-4b22-ac93-c8cd3a792462.pdf\", \"_id\": \"e60f325f-276d-46f1-98e9-3e9930f0fd26\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -6178,15 +6178,15 @@
       "company_key": "544387",
       "discovered_at": "2026-12-18T17:03:35.505148+00:00",
       "news_id": "a0708824-5b49-4d20-8234-20007577fbf5",
-      "payload": "{\"NEWSID\": \"a0708824-5b49-4d20-8234-20007577fbf5\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_A0708824-5B49-4D20-8234-20007577FBF5\", \"NEWSSUB\": \"Board Meeting Outcome for Outcome Of Board Meeting Held On December 18, 2026\", \"DT_TM\": \"2026-12-18T22:30:39.79\", \"NEWS_DT\": \"2026-12-18T22:30:39.79\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"70889800-4503-43f2-a101-7c231963af7d.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Outcome of Board Meeting held on December 18, 2026\", \"CATEGORYNAME\": \"Board Meeting\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 198, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T22:30:38\", \"DissemDT\": \"2026-12-18T22:30:39.79\", \"TimeDiff\": \"00:00:01\", \"Fld_Attachsize\": 409070, \"SUBCATNAME\": \"Outcome of Board Meeting\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Board Meeting Outcome for Outcome Of Board Meeting Held On December 18, 2026\", \"_published\": \"2026-12-18T22:30:39.79\", \"_category\": \"Board Meeting\", \"_headline\": \"Outcome of Board Meeting held on December 18, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/70889800-4503-43f2-a101-7c231963af7d.pdf\", \"_id\": \"a0708824-5b49-4d20-8234-20007577fbf5\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
       "discovered_at": "2026-12-18T17:03:35.505322+00:00",
       "news_id": "b73e6bfa-6d68-48cc-a756-faf6ad9c6563",
-      "payload": "{\"NEWSID\": \"b73e6bfa-6d68-48cc-a756-faf6ad9c6563\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_B73E6BFA-6D68-48CC-A756-FAF6AD9C6563\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Preferential Issue\", \"DT_TM\": \"2026-12-18T22:33:08.793\", \"NEWS_DT\": \"2026-12-18T22:33:08.793\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"78b3e94e-a010-4912-8fb8-638886197da7.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Company informed regarding the issuance of Equity Shares and Convertible Warrants of the Company on the preferential basis.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 140, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-18T22:33:08\", \"DissemDT\": \"2026-12-18T22:33:08.793\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 409070, \"SUBCATNAME\": \"Preferential Issue\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Preferential Issue\", \"_published\": \"2026-12-18T22:33:08.793\", \"_category\": \"Company Update\", \"_headline\": \"Company informed regarding the issuance of Equity Shares and Convertible Warrants of the Company on the preferential basis.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/78b3e94e-a010-4912-8fb8-638886197da7.pdf\", \"_id\": \"b73e6bfa-6d68-48cc-a756-faf6ad9c6563\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -6696,8 +6696,8 @@
       "company_key": "544524",
       "discovered_at": "2026-12-19T03:07:01.598786+00:00",
       "news_id": "965da3fc-480c-4a82-b57a-c7e3cf0e03db",
-      "payload": "{\"NEWSID\": \"965da3fc-480c-4a82-b57a-c7e3cf0e03db\", \"SCRIP_CD\": 544524, \"XML_NAME\": \"ANN_544524_965DA3FC-480C-4A82-B57A-C7E3CF0E03DB\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"DT_TM\": \"2026-12-19T08:34:35.167\", \"NEWS_DT\": \"2026-12-19T08:34:35.167\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"b363fa41-4a7c-4dde-867f-1dfbf2165546.pdf\", \"MORE\": \"\", \"HEADLINE\": \"BSE Intimation for Regulation 30 of SEBI LODR 2015 regarding the order received.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/\", \"SLONGNAME\": \"JD Cables Ltd\", \"AGENDA_ID\": 8, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-19T08:34:35\", \"DissemDT\": \"2026-12-19T08:34:35.167\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 613476, \"SUBCATNAME\": \"Award of Order / Receipt of Order\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"JD Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order\", \"_published\": \"2026-12-19T08:34:35.167\", \"_category\": \"Company Update\", \"_headline\": \"BSE Intimation for Regulation 30 of SEBI LODR 2015 regarding the order received.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/b363fa41-4a7c-4dde-867f-1dfbf2165546.pdf\", \"_id\": \"965da3fc-480c-4a82-b57a-c7e3cf0e03db\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544524",
@@ -10798,8 +10798,8 @@
       "company_key": "NSE:VIVIANA",
       "discovered_at": "2026-12-18T17:18:35.416914+00:00",
       "news_id": "nse-fallback:7e04fc103e9bbf27f722d7e691161721e030f60d6ddf2e9ca37092aa85d5bab1",
-      "payload": "{\"an_dt\": \"18-Dec-2026 22:45:34\", \"attFilePath\": null, \"attFileSize\": \"9.00 MB\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/VIVIANA_18122026224256_OUTCOME_OF_BM_REVISED.pdf\", \"attchmntText\": \"Viviana Power Tech Limited has submitted to the Exchange, the revised financial results for the period ended September 30, 2026.\", \"bflag\": null, \"csvName\": null, \"desc\": \"Outcome of Board Meeting\", \"difference\": \"00:00:02\", \"dt\": \"18122026224534\", \"exchdisstime\": \"18-Dec-2026 22:45:36\", \"fileSize\": \"9.00 MB\", \"hasXbrl\": true, \"nasUploadFlag\": null, \"objUploadFlag\": null, \"old_new\": null, \"orgid\": null, \"seq_id\": \"106891519\", \"smIndustry\": null, \"sm_isin\": \"INE0MEG01014\", \"sm_name\": \"Viviana Power Tech Limited\", \"sort_date\": \"2026-12-18 22:45:34\", \"symbol\": \"VIVIANA\", \"voiceSummary\": \"Viviana Power Tech Limited submitted a revised outcome of its Board Meeting held on 02nd November 2026 to the National Stock Exchange. The revision addresses a previous observation regarding the non-submission of Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended 30th September 2026 in machine-readable format. The company clarified that while results were submitted, the last page containing the Statutory Auditor's Certificate was in landscape orientation, preventing proper machine reading. Viviana Power Tech Limited has rectified this formatting issue and resubmitted the complete Financial Results in machine-readable format. All other terms and particulars of the Board Meeting outcome remain unchanged. The financial results show a profit before tax of 1,639.44 lakhs for the quarter ended 30th September 2026.\", \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/VIVIANA_18122026224256_OUTCOME_OF_BM_REVISED.mp3\", \"_exchange\": \"NSE\", \"_company_name\": \"Viviana Power Tech Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VIVIANA/Viviana-Power-Tech-Limited\", \"_subject\": \"Outcome of Board Meeting\", \"_published\": \"2026-12-18 22:45:34\", \"_category\": \"Outcome of Board Meeting\", \"_headline\": \"Viviana Power Tech Limited has submitted to the Exchange, the revised financial results for the period ended September 30, 2026.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/VIVIANA_18122026224256_OUTCOME_OF_BM_REVISED.pdf\", \"_id\": \"nse-fallback:7e04fc103e9bbf27f722d7e691161721e030f60d6ddf2e9ca37092aa85d5bab1\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VIVIANA",
@@ -11820,10 +11820,6 @@
       "sent_at": "2026-12-17T11:41:24.129313+00:00"
     },
     {
-      "message_id": "<12261328b7e86d48eba15fc335d204cc71eefda59ba7f8bcd5c6b52e6f6d2de1@gmail.com>",
-      "sent_at": "2026-12-17T07:10:55.275343+00:00"
-    },
-    {
       "message_id": "<14a57aeb0a4172bf558344ca15b4ae98ed87f9945a47d528437080fe6613144b@gmail.com>",
       "sent_at": "2026-12-18T09:53:19.196432+00:00"
     },
@@ -11848,12 +11844,8 @@
       "sent_at": "2026-12-17T11:06:24.194178+00:00"
     },
     {
-      "message_id": "<7c1179b0847aee98586ecd8603f769c11e7eba03d1de327c1c9b62f6ebd41249@gmail.com>",
-      "sent_at": "2026-12-16T13:44:24.150679+00:00"
-    },
-    {
-      "message_id": "<806ca7b107d9b3b1be200608775b7f4a901902136c4c716f2ae3b357407af188@gmail.com>",
-      "sent_at": "2026-12-17T07:05:55.325853+00:00"
+      "message_id": "<64860c24a52950e7d3f29d8541ff2dd51dc5a990770048be5763871b7d467447@gmail.com>",
+      "sent_at": "2026-12-19T07:36:54.889330+00:00"
     },
     {
       "message_id": "<8eb9e4dc930daf7550291c8a00eae351094b9ca2d30f9276a9913007365cd9a7@gmail.com>",
@@ -11872,10 +11864,6 @@
       "sent_at": "2026-12-18T07:12:55.355459+00:00"
     },
     {
-      "message_id": "<e2eed20c2127b5c4129ba79d370d8fe871ddd6601a52a6ec87a2387277cdf2ab@gmail.com>",
-      "sent_at": "2026-12-17T06:15:56.273074+00:00"
-    },
-    {
       "message_id": "<ed12d04bf846bb1137692c3538451a8b0a7ea60e2b09c77e1f6a56b5f8a2f9f8@gmail.com>",
       "sent_at": "2026-12-18T10:58:19.129024+00:00"
     },
@@ -11890,10 +11878,6 @@
     {
       "message_id": "<fb8387e2ec101ca8ac4625b02d57287f797034db84af76d82ddd14322f87c9e2@gmail.com>",
       "sent_at": "2026-12-18T07:42:54.771141+00:00"
-    },
-    {
-      "message_id": "<fe4f7c17262c444ce5bb4908d462f6abe1d4cb814d8b4a042868cd71d6b704c1@gmail.com>",
-      "sent_at": "2026-12-16T15:09:23.674637+00:00"
     }
   ],
   "metadata": [
