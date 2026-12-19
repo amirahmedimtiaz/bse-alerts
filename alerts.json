@@ -711,8 +711,8 @@
       "company_key": "504212",
       "discovered_at": "2026-12-19T08:51:38.856374+00:00",
       "news_id": "e734e31c-5e64-453c-b6a2-c2bfd5f97c7b",
-      "payload": "{\"NEWSID\": \"e734e31c-5e64-453c-b6a2-c2bfd5f97c7b\", \"SCRIP_CD\": 504212, \"XML_NAME\": \"ANN_504212_E734E31C-5E64-453C-B6A2-C2BFD5F97C7B\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Change in Management\", \"DT_TM\": \"2026-12-19T14:18:36.96\", \"NEWS_DT\": \"2026-12-19T14:18:36.96\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"f493e488-2d4d-4e35-aa1c-c33480940bc8.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Announcement under Regulation 30 of SEBI (LODR) Regulations - Change in designation of Director.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/\", \"SLONGNAME\": \"Universal Cables Ltd\", \"AGENDA_ID\": 124, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-19T14:18:36\", \"DissemDT\": \"2026-12-19T14:18:36.96\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 305344, \"SUBCATNAME\": \"Change in Management\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Universal Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/universal-cables-ltd/univcables/504212/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Change in Management\", \"_published\": \"2026-12-19T14:18:36.96\", \"_category\": \"Company Update\", \"_headline\": \"Announcement under Regulation 30 of SEBI (LODR) Regulations - Change in designation of Director.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/f493e488-2d4d-4e35-aa1c-c33480940bc8.pdf\", \"_id\": \"e734e31c-5e64-453c-b6a2-c2bfd5f97c7b\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "504212",
@@ -11875,6 +11875,10 @@
     {
       "message_id": "<14a57aeb0a4172bf558344ca15b4ae98ed87f9945a47d528437080fe6613144b@gmail.com>",
       "sent_at": "2026-12-18T09:53:19.196432+00:00"
+    },
+    {
+      "message_id": "<42cbb7053da8e02d7955be45e846b5a509e578273a64f586c06aac14cb81b221@gmail.com>",
+      "sent_at": "2026-12-19T08:51:54.902669+00:00"
     },
     {
       "message_id": "<45c7a137dfac7e38e856eb5e9ada591646b046c1ef38c92757e604776bf10602@gmail.com>",
