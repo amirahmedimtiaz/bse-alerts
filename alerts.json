@@ -9349,8 +9349,8 @@
       "company_key": "NSE:ALPEXSOLAR",
       "discovered_at": "2026-12-19T08:36:40.787479+00:00",
       "news_id": "106891792",
-      "payload": "{\"symbol\": \"ALPEXSOLAR\", \"desc\": \"Shareholders meeting\", \"dt\": \"19-Dec-2026 14:06:11\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_19122026140544_Final_file.pdf\", \"sm_name\": \"Alpex Solar Limited\", \"sm_isin\": null, \"an_dt\": \"19-Dec-2026 14:06:11\", \"sort_date\": \"2026-12-19 14:06:11\", \"seq_id\": \"106891792\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Alpex Solar Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"19-Dec-2026 14:06:12\", \"difference\": \"00:00:01\", \"fileSize\": \"2.97 MB\", \"attFileSize\": \"2.97 MB\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/ALPEXSOLAR/Alpex-Solar-Limited\", \"_subject\": \"[ALPEX][Capital filing] Shareholders meeting\", \"_published\": \"2026-12-19 14:06:11\", \"_category\": \"Shareholders meeting\", \"_headline\": \"Alpex Solar Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_19122026140544_Final_file.pdf\", \"_alpex\": true, \"_alpex_view\": {\"type\": \"events\", \"events\": [{\"kind\": \"capital\", \"source_id\": \"106891792\", \"published_at\": \"2026-12-19T14:06:11\", \"event_date\": \"2026-12-19\", \"source_url\": \"https://www.nseindia.com/get-quote/equity/ALPEXSOLAR/Alpex-Solar-Limited\", \"document_url\": \"https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_19122026140544_Final_file.pdf\", \"details\": {\"subject\": \"Shareholders meeting\", \"headline\": \"Alpex Solar Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.\"}}], \"history\": []}, \"_body\": \"[ALPEX][Capital filing] Shareholders meeting\\nPublished: 2026-12-19 14:06:11 IST / 2026-12-19 17:36:11 JST\\nAlpex Solar Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.\\nSource: https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_19122026140544_Final_file.pdf\\nSource wording only: proposals and approvals must not be treated as completed issuance.\", \"_id\": \"106891792\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:APS",
@@ -11853,6 +11853,10 @@
     {
       "message_id": "<06640392433ca7e9c5de9159d88b87ab714a8ef09c72665a317a955121349c02@gmail.com>",
       "sent_at": "2026-12-17T11:41:24.129313+00:00"
+    },
+    {
+      "message_id": "<0fb1135759efca4008cf747bcb234e2044dceede1c9e1f7a644f0295637ae997@gmail.com>",
+      "sent_at": "2026-12-19T08:36:54.991510+00:00"
     },
     {
       "message_id": "<14a57aeb0a4172bf558344ca15b4ae98ed87f9945a47d528437080fe6613144b@gmail.com>",
