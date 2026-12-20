@@ -4820,8 +4820,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-20T12:53:27.725062+00:00",
       "news_id": "80bb4128-db33-470a-9ae5-00b39f31e51c",
-      "payload": "{\"NEWSID\": \"80bb4128-db33-470a-9ae5-00b39f31e51c\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_80BB4128-DB33-470A-9AE5-00B39F31E51C\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-20T18:19:04.513\", \"NEWS_DT\": \"2026-12-20T18:19:04.513\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d0d3c85d-bb30-4d81-9620-43afbce7a9db.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Newspaper publication Information regarding Extraordinary General Meeting Meeting to be held through Video Conference(VC)/Other Audio Visual Means (OAVM).\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-20T18:19:04\", \"DissemDT\": \"2026-12-20T18:19:04.513\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 6355274, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-20T18:19:04.513\", \"_category\": \"Company Update\", \"_headline\": \"Newspaper publication Information regarding Extraordinary General Meeting Meeting to be held through Video Conference(VC)/Other Audio Visual Means (OAVM).\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0d3c85d-bb30-4d81-9620-43afbce7a9db.pdf\", \"_id\": \"80bb4128-db33-470a-9ae5-00b39f31e51c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -11883,28 +11883,8 @@
       "sent_at": "2026-12-19T08:36:54.991510+00:00"
     },
     {
-      "message_id": "<14a57aeb0a4172bf558344ca15b4ae98ed87f9945a47d528437080fe6613144b@gmail.com>",
-      "sent_at": "2026-12-18T09:53:19.196432+00:00"
-    },
-    {
       "message_id": "<42cbb7053da8e02d7955be45e846b5a509e578273a64f586c06aac14cb81b221@gmail.com>",
       "sent_at": "2026-12-19T08:51:54.902669+00:00"
-    },
-    {
-      "message_id": "<45c7a137dfac7e38e856eb5e9ada591646b046c1ef38c92757e604776bf10602@gmail.com>",
-      "sent_at": "2026-12-18T11:33:19.048794+00:00"
-    },
-    {
-      "message_id": "<46b13ee5bdf1cd06c88e6476b6058c7ee4684e2954f510f5110c0ad256ed053f@gmail.com>",
-      "sent_at": "2026-12-18T12:48:19.321185+00:00"
-    },
-    {
-      "message_id": "<4a1c97eae98c5df81f69d1d4d38cb05bb15c4f132c94ca1817bc03ff1f5bc41a@gmail.com>",
-      "sent_at": "2026-12-18T12:03:19.628077+00:00"
-    },
-    {
-      "message_id": "<546c6fc5f44cfdd62e9abd1434411c3337c3827d6678859dee4922884ed993b5@gmail.com>",
-      "sent_at": "2026-12-18T05:07:55.140164+00:00"
     },
     {
       "message_id": "<64860c24a52950e7d3f29d8541ff2dd51dc5a990770048be5763871b7d467447@gmail.com>",
@@ -11915,10 +11895,6 @@
       "sent_at": "2026-12-19T07:36:56.552580+00:00"
     },
     {
-      "message_id": "<8eb9e4dc930daf7550291c8a00eae351094b9ca2d30f9276a9913007365cd9a7@gmail.com>",
-      "sent_at": "2026-12-18T10:18:19.706942+00:00"
-    },
-    {
       "message_id": "<9516d07ded5fc30274c63fd54b1c89086b51a8c87afcd6abc3b24263ea392b01@gmail.com>",
       "sent_at": "2026-12-19T13:27:13.682301+00:00"
     },
@@ -11927,16 +11903,12 @@
       "sent_at": "2026-12-19T08:41:54.800250+00:00"
     },
     {
-      "message_id": "<b5c05248ce19b5ac77ce44fc5394ad8c3dd4c33012af3b9013042a552cc0cf08@gmail.com>",
-      "sent_at": "2026-12-18T11:08:19.330726+00:00"
-    },
-    {
       "message_id": "<bcc45c883ff1fcaf4de6377155471f25138d9ac5ff3de8007499dadb0e03cd99@gmail.com>",
       "sent_at": "2026-12-19T08:06:54.923508+00:00"
     },
     {
-      "message_id": "<c995383f0af55717405ae0d7a2570e03bef4347af2deb56ca7397a237a1cea38@gmail.com>",
-      "sent_at": "2026-12-18T07:12:55.355459+00:00"
+      "message_id": "<be8d4cc8dd268b63d79a5c79ca7eb1f834467144a1055c07dbbe772c6511ffd8@gmail.com>",
+      "sent_at": "2026-12-20T12:53:38.397810+00:00"
     },
     {
       "message_id": "<e3d513ded3a8fadef611ac30430aa8dc9d8591f1c9f9ddcff3eafa55e426ce1c@gmail.com>",
@@ -11947,24 +11919,12 @@
       "sent_at": "2026-12-19T07:41:54.991328+00:00"
     },
     {
-      "message_id": "<ed12d04bf846bb1137692c3538451a8b0a7ea60e2b09c77e1f6a56b5f8a2f9f8@gmail.com>",
-      "sent_at": "2026-12-18T10:58:19.129024+00:00"
-    },
-    {
-      "message_id": "<f0594b36112c31c95921bc1ce135a3d60682f32e617b79da6052ea8d8200a605@gmail.com>",
-      "sent_at": "2026-12-18T06:47:55.542948+00:00"
-    },
-    {
       "message_id": "<f0e1eadb4329b1b9985b531309ecb5c9c1baf1c7db8f0c70f75f414754f6b11f@gmail.com>",
       "sent_at": "2026-12-19T07:46:54.960468+00:00"
     },
     {
       "message_id": "<f757400b0cdf1cbd6cdc8567e48d4e10cc5f2bd5c0fabb679cb6e757f576f291@gmail.com>",
       "sent_at": "2026-12-18T13:03:19.484270+00:00"
-    },
-    {
-      "message_id": "<fb8387e2ec101ca8ac4625b02d57287f797034db84af76d82ddd14322f87c9e2@gmail.com>",
-      "sent_at": "2026-12-18T07:42:54.771141+00:00"
     }
   ],
   "metadata": [
