@@ -6206,8 +6206,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-21T06:20:07.329580+00:00",
       "news_id": "669e9195-4102-488d-af06-ed342e9f8e04",
-      "payload": "{\"NEWSID\": \"669e9195-4102-488d-af06-ed342e9f8e04\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_669E9195-4102-488D-AF06-ED342E9F8E04\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-21T11:45:23.027\", \"NEWS_DT\": \"2026-12-21T11:45:23.027\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"e0910416-31e2-4081-9174-ee6a1e55e038.pdf\", \"MORE\": \"\", \"HEADLINE\": \"The Company has received Work Order from Suroj Buildcon Pvt Ltd amounting to Rs. 44.21 Million\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-21T11:45:23\", \"DissemDT\": \"2026-12-21T11:45:23.027\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1438364, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-21T11:45:23.027\", \"_category\": \"Others\", \"_headline\": \"The Company has received Work Order from Suroj Buildcon Pvt Ltd amounting to Rs. 44.21 Million\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0910416-31e2-4081-9174-ee6a1e55e038.pdf\", \"_id\": \"669e9195-4102-488d-af06-ed342e9f8e04\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -6241,8 +6241,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-21T06:20:07.329767+00:00",
       "news_id": "adb95dc4-b068-48cb-85ad-66f3a7e550b5",
-      "payload": "{\"NEWSID\": \"adb95dc4-b068-48cb-85ad-66f3a7e550b5\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_ADB95DC4-B068-48CB-85AD-66F3A7E550B5\", \"NEWSSUB\": \"Announcement Under Regulation 30 Of SEBI LODR - General Updates\", \"DT_TM\": \"2026-12-21T11:48:22.63\", \"NEWS_DT\": \"2026-12-21T11:48:22.63\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"589331ad-e37f-4991-bd30-570617b45d73.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Proposed Acquisition of Devnics LLP through Subsidiary of the Company\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-21T11:48:22\", \"DissemDT\": \"2026-12-21T11:48:22.63\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 221356, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 Of SEBI LODR - General Updates\", \"_published\": \"2026-12-21T11:48:22.63\", \"_category\": \"Company Update\", \"_headline\": \"Proposed Acquisition of Devnics LLP through Subsidiary of the Company\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/589331ad-e37f-4991-bd30-570617b45d73.pdf\", \"_id\": \"adb95dc4-b068-48cb-85ad-66f3a7e550b5\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -11901,6 +11901,10 @@
       "sent_at": "2026-12-19T08:51:54.902669+00:00"
     },
     {
+      "message_id": "<6344a72e72cf6c8e701bdbb41a9b52405a6388651758187736f2d2b20d1bf13a@gmail.com>",
+      "sent_at": "2026-12-21T06:20:13.803781+00:00"
+    },
+    {
       "message_id": "<64860c24a52950e7d3f29d8541ff2dd51dc5a990770048be5763871b7d467447@gmail.com>",
       "sent_at": "2026-12-19T07:36:54.889330+00:00"
     },
@@ -11935,10 +11939,6 @@
     {
       "message_id": "<f0e1eadb4329b1b9985b531309ecb5c9c1baf1c7db8f0c70f75f414754f6b11f@gmail.com>",
       "sent_at": "2026-12-19T07:46:54.960468+00:00"
-    },
-    {
-      "message_id": "<f757400b0cdf1cbd6cdc8567e48d4e10cc5f2bd5c0fabb679cb6e757f576f291@gmail.com>",
-      "sent_at": "2026-12-18T13:03:19.484270+00:00"
     }
   ],
   "metadata": [
