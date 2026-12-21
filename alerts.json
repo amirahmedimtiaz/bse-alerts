@@ -8117,8 +8117,8 @@
       "company_key": "544822",
       "discovered_at": "2026-12-21T11:55:23.070073+00:00",
       "news_id": "e4182a5a-0f6f-4bcb-9881-fec8da4ff10a",
-      "payload": "{\"NEWSID\": \"e4182a5a-0f6f-4bcb-9881-fec8da4ff10a\", \"SCRIP_CD\": 544822, \"XML_NAME\": \"ANN_544822_E4182A5A-0F6F-4BCB-9881-FEC8DA4FF10A\", \"NEWSSUB\": \"Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot\", \"DT_TM\": \"2026-12-21T17:23:23.607\", \"NEWS_DT\": \"2026-12-21T17:23:23.607\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"ba82da11-cd9a-4709-8a96-cd9826ea166b.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Voting Result along with Scrutinizer''s Report\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/laser-power--infra-ltd/laserpower/544822/\", \"SLONGNAME\": \"Laser Power & Infra Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-21T17:23:23\", \"DissemDT\": \"2026-12-21T17:23:23.607\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 6153139, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Laser Power Infra Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/laser-power-infra-ltd/LASERPOWER/544822/corp-announcements\", \"_subject\": \"Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot\", \"_published\": \"2026-12-21T17:23:23.607\", \"_category\": \"AGM/EGM\", \"_headline\": \"Voting Result along with Scrutinizer''s Report\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/ba82da11-cd9a-4709-8a96-cd9826ea166b.pdf\", \"_id\": \"e4182a5a-0f6f-4bcb-9881-fec8da4ff10a\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544822",
@@ -11928,6 +11928,10 @@
     {
       "message_id": "<9516d07ded5fc30274c63fd54b1c89086b51a8c87afcd6abc3b24263ea392b01@gmail.com>",
       "sent_at": "2026-12-19T13:27:13.682301+00:00"
+    },
+    {
+      "message_id": "<9fc90e15e49a19ba88cd952d3941d8b49a261cf2ff007ade3b3d496592909abd@gmail.com>",
+      "sent_at": "2026-12-21T11:55:37.209246+00:00"
     },
     {
       "message_id": "<be8d4cc8dd268b63d79a5c79ca7eb1f834467144a1055c07dbbe772c6511ffd8@gmail.com>",
