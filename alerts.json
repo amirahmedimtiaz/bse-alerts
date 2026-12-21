@@ -6311,8 +6311,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-21T10:15:32.133698+00:00",
       "news_id": "f65847ae-2246-4b94-b34b-93b95097d589",
-      "payload": "{\"NEWSID\": \"f65847ae-2246-4b94-b34b-93b95097d589\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_F65847AE-2246-4B94-B34B-93B95097D589\", \"NEWSSUB\": \"Announcement Under Regulation 30 Of SEBI LODR\", \"DT_TM\": \"2026-12-21T15:42:54.423\", \"NEWS_DT\": \"2026-12-21T15:42:54.423\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"f575db91-3b35-4a92-9b03-9268c2218721.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Announcement under Regulation 30\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-21T15:42:54\", \"DissemDT\": \"2026-12-21T15:42:54.423\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 223472, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 Of SEBI LODR\", \"_published\": \"2026-12-21T15:42:54.423\", \"_category\": \"Company Update\", \"_headline\": \"Announcement under Regulation 30\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/f575db91-3b35-4a92-9b03-9268c2218721.pdf\", \"_id\": \"f65847ae-2246-4b94-b34b-93b95097d589\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544442",
@@ -11900,52 +11900,20 @@
   ],
   "deliveries": [
     {
-      "message_id": "<0fb1135759efca4008cf747bcb234e2044dceede1c9e1f7a644f0295637ae997@gmail.com>",
-      "sent_at": "2026-12-19T08:36:54.991510+00:00"
-    },
-    {
-      "message_id": "<42cbb7053da8e02d7955be45e846b5a509e578273a64f586c06aac14cb81b221@gmail.com>",
-      "sent_at": "2026-12-19T08:51:54.902669+00:00"
+      "message_id": "<5012585e2182f896f17ef7e8c2f52235f4137d192b00e773b7889d7dc2ca0b18@gmail.com>",
+      "sent_at": "2026-12-21T10:15:37.921407+00:00"
     },
     {
       "message_id": "<6344a72e72cf6c8e701bdbb41a9b52405a6388651758187736f2d2b20d1bf13a@gmail.com>",
       "sent_at": "2026-12-21T06:20:13.803781+00:00"
     },
     {
-      "message_id": "<64860c24a52950e7d3f29d8541ff2dd51dc5a990770048be5763871b7d467447@gmail.com>",
-      "sent_at": "2026-12-19T07:36:54.889330+00:00"
-    },
-    {
-      "message_id": "<78b6e958231f1a461680bd3861c23ff3eae906039fa4ddb91794c18792121ff9@gmail.com>",
-      "sent_at": "2026-12-19T07:36:56.552580+00:00"
-    },
-    {
       "message_id": "<9516d07ded5fc30274c63fd54b1c89086b51a8c87afcd6abc3b24263ea392b01@gmail.com>",
       "sent_at": "2026-12-19T13:27:13.682301+00:00"
     },
     {
-      "message_id": "<aaf5c84f1325383a70429737405a1158cc8f5f28a834091e41dc48c23ba1b412@gmail.com>",
-      "sent_at": "2026-12-19T08:41:54.800250+00:00"
-    },
-    {
-      "message_id": "<bcc45c883ff1fcaf4de6377155471f25138d9ac5ff3de8007499dadb0e03cd99@gmail.com>",
-      "sent_at": "2026-12-19T08:06:54.923508+00:00"
-    },
-    {
       "message_id": "<be8d4cc8dd268b63d79a5c79ca7eb1f834467144a1055c07dbbe772c6511ffd8@gmail.com>",
       "sent_at": "2026-12-20T12:53:38.397810+00:00"
-    },
-    {
-      "message_id": "<e3d513ded3a8fadef611ac30430aa8dc9d8591f1c9f9ddcff3eafa55e426ce1c@gmail.com>",
-      "sent_at": "2026-12-19T08:01:55.104097+00:00"
-    },
-    {
-      "message_id": "<e708aa2d98752aeb702fbb6f70d60592522d7312d09aebe43b50470fc70198a1@gmail.com>",
-      "sent_at": "2026-12-19T07:41:54.991328+00:00"
-    },
-    {
-      "message_id": "<f0e1eadb4329b1b9985b531309ecb5c9c1baf1c7db8f0c70f75f414754f6b11f@gmail.com>",
-      "sent_at": "2026-12-19T07:46:54.960468+00:00"
     }
   ],
   "metadata": [
