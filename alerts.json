@@ -9762,8 +9762,8 @@
       "company_key": "NSE:BHADORA",
       "discovered_at": "2026-12-21T12:45:23.867968+00:00",
       "news_id": "106892848",
-      "payload": "{\"symbol\": \"BHADORA\", \"desc\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"dt\": \"21-Dec-2026 18:13:25\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/BHADORA_21122026181227_finalinvestormeet2112.pdf\", \"sm_name\": \"Bhadora Industries Limited\", \"sm_isin\": null, \"an_dt\": \"21-Dec-2026 18:13:25\", \"sort_date\": \"2026-12-21 18:13:25\", \"seq_id\": \"106892848\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Bhadora Industries Limited has informed the Exchange about Schedule of meet\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"21-Dec-2026 18:13:26\", \"difference\": \"00:00:01\", \"fileSize\": \"1.47 MB\", \"attFileSize\": \"1.47 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/BHADORA_21122026181227_finalinvestormeet2112.mp3\", \"voiceSummary\": \"Bhadora Industries Limited has intimated the National Stock Exchange regarding an investor conference call scheduled for 24th December 2026 at 04.00 pm. The event will be conducted through Orim Connect. Mr Shashank Bhadora, Chairman and Managing Director, will participate in the call to discuss business operations and general updates. The company confirmed that discussions will rely on information already in the public domain. No unpublished price-sensitive information will be disclosed. The link to attend the meeting is available on the company website at www.vidhutcables.com. This notice is filed under Regulation 30 of SEBI LODR Regulations, 2015.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Bhadora Industries Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/BHADORA/Bhadora-Industries-Limited\", \"_subject\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_published\": \"2026-12-21 18:13:25\", \"_category\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_headline\": \"Bhadora Industries Limited has informed the Exchange about Schedule of meet\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/BHADORA_21122026181227_finalinvestormeet2112.pdf\", \"_id\": \"106892848\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:BIOPOL",
@@ -11943,6 +11943,10 @@
     {
       "message_id": "<be8d4cc8dd268b63d79a5c79ca7eb1f834467144a1055c07dbbe772c6511ffd8@gmail.com>",
       "sent_at": "2026-12-20T12:53:38.397810+00:00"
+    },
+    {
+      "message_id": "<de6d4d5d7695d7be766486d96929029ef275be44b5bb0d609d2f96fb5a732f0b@gmail.com>",
+      "sent_at": "2026-12-21T12:45:38.398556+00:00"
     }
   ],
   "metadata": [
