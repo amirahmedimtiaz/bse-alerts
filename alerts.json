@@ -6521,8 +6521,8 @@
       "company_key": "544488",
       "discovered_at": "2026-12-22T11:27:43.555644+00:00",
       "news_id": "ab54bc7c-f18a-4977-a770-f75835946518",
-      "payload": "{\"NEWSID\": \"ab54bc7c-f18a-4977-a770-f75835946518\", \"SCRIP_CD\": 544488, \"XML_NAME\": \"ANN_544488_AB54BC7C-F18A-4977-A770-F75835946518\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-22T16:55:11.21\", \"NEWS_DT\": \"2026-12-22T16:55:11.21\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"62163f56-0816-4829-b68c-4e571f0a95f6.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Newspaper Publication - Postal Ballot Notice\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/vikram-solar-ltd/vikramsolr/544488/\", \"SLONGNAME\": \"Vikram Solar Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-22T16:55:11\", \"DissemDT\": \"2026-12-22T16:55:11.21\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 13020858, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Vikram Solar Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/vikram-solar-ltd/vikramsolr/544488/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-22T16:55:11.21\", \"_category\": \"Company Update\", \"_headline\": \"Newspaper Publication - Postal Ballot Notice\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/62163f56-0816-4829-b68c-4e571f0a95f6.pdf\", \"_id\": \"ab54bc7c-f18a-4977-a770-f75835946518\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544488",
@@ -11976,6 +11976,10 @@
     {
       "message_id": "<03b93b480411723eaa3fe56d52409b0a55e377bd7efac6964afd0e2db48e09dc@gmail.com>",
       "sent_at": "2026-12-21T11:50:37.880471+00:00"
+    },
+    {
+      "message_id": "<3048fe1dd5564c225ca0d422636770736d2f5260d9c6d768b36db6876cd056d6@gmail.com>",
+      "sent_at": "2026-12-22T11:27:50.803573+00:00"
     },
     {
       "message_id": "<5012585e2182f896f17ef7e8c2f52235f4137d192b00e773b7889d7dc2ca0b18@gmail.com>",
