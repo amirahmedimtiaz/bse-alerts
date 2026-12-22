@@ -3,10 +3,10 @@
     "armed": true,
     "consecutive_failures": 0,
     "failure_notified": false,
-    "last_checked": "2026-12-22 01:20 IST",
+    "last_checked": "2026-12-22 16:16 IST",
     "last_error": null,
-    "last_pe": 10.913,
-    "last_price": 667.0,
+    "last_pe": 10.684,
+    "last_price": 653.0,
     "setup_confirmed": true,
     "shares": 10124800,
     "stale_notified": [
