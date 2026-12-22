@@ -11715,8 +11715,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-22T08:47:11.301458+00:00",
       "news_id": "106893808",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Updates\", \"dt\": \"22-Dec-2026 14:13:45\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_22122026141333_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"22-Dec-2026 14:13:45\", \"sort_date\": \"2026-12-22 14:13:45\", \"seq_id\": \"106893808\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"22-Dec-2026 14:13:46\", \"difference\": \"00:00:01\", \"fileSize\": \"695.29 KB\", \"attFileSize\": \"695.29 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_22122026141333_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited received an intimation from Mrs. Meenakshi Garg, Promoter and Executive Director, regarding the purchase of 30,750 equity shares on 21.12.2026. The shares were acquired in the open market. This disclosure is pursuant to Regulation 7(2)(a) of the SEBI Prohibition of Insider Trading Regulations 2015. The company is submitting this information to the National Stock Exchange under Regulation 7(2)(b) of the same regulations. A copy of the disclosure from Mrs. Garg is enclosed with the intimation. The company requests the exchange to take this information on record.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Updates\", \"_published\": \"2026-12-22 14:13:45\", \"_category\": \"Updates\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_22122026141333_VIL.pdf\", \"_id\": \"106893808\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -11975,6 +11975,10 @@
     {
       "message_id": "<be8d4cc8dd268b63d79a5c79ca7eb1f834467144a1055c07dbbe772c6511ffd8@gmail.com>",
       "sent_at": "2026-12-20T12:53:38.397810+00:00"
+    },
+    {
+      "message_id": "<bf22143312e7b111111e5a239bd753428168d378679ab75eb600b30a965b7d15@gmail.com>",
+      "sent_at": "2026-12-22T08:47:26.922274+00:00"
     },
     {
       "message_id": "<de6d4d5d7695d7be766486d96929029ef275be44b5bb0d609d2f96fb5a732f0b@gmail.com>",
