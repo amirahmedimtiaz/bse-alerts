@@ -452,8 +452,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-22T10:37:17.775509+00:00",
       "news_id": "a858a5c8-003b-46e2-8b59-82490cacbd41",
-      "payload": "{\"NEWSID\": \"a858a5c8-003b-46e2-8b59-82490cacbd41\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_A858A5C8-003B-46E2-8B59-82490CACBD41\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-22T16:03:47.377\", \"NEWS_DT\": \"2026-12-22T16:03:47.377\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"e620543f-7360-4daf-9c04-e6aaae08902e.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Newspaper Advertisement\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-22T16:03:47\", \"DissemDT\": \"2026-12-22T16:03:47.377\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1023687, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-22T16:03:47.377\", \"_category\": \"Company Update\", \"_headline\": \"Newspaper Advertisement\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/e620543f-7360-4daf-9c04-e6aaae08902e.pdf\", \"_id\": \"a858a5c8-003b-46e2-8b59-82490cacbd41\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -11977,6 +11977,10 @@
     {
       "message_id": "<6344a72e72cf6c8e701bdbb41a9b52405a6388651758187736f2d2b20d1bf13a@gmail.com>",
       "sent_at": "2026-12-21T06:20:13.803781+00:00"
+    },
+    {
+      "message_id": "<71540e1ac68b290a4e4330be0fc23fde3be982c8c01ca141016a7185587e0b4e@gmail.com>",
+      "sent_at": "2026-12-22T10:37:26.565582+00:00"
     },
     {
       "message_id": "<9fc90e15e49a19ba88cd952d3941d8b49a261cf2ff007ade3b3d496592909abd@gmail.com>",
