@@ -3637,8 +3637,8 @@
       "company_key": "538706",
       "discovered_at": "2026-12-22T08:07:09.442445+00:00",
       "news_id": "187e00e0-787d-4dff-bd95-c3b9abbf1c97",
-      "payload": "{\"NEWSID\": \"187e00e0-787d-4dff-bd95-c3b9abbf1c97\", \"SCRIP_CD\": 538706, \"XML_NAME\": \"ANN_538706_187E00E0-787D-4DFF-BD95-C3B9ABBF1C97\", \"NEWSSUB\": \"Corrigendum To The Postal Ballot Notice Dated December 14, 2026\", \"DT_TM\": \"2026-12-22T13:35:04.773\", \"NEWS_DT\": \"2026-12-22T13:35:04.773\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d9595d8a-98ec-4562-85c8-21173e46c6d6.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith Corrigendum to the Postal Ballot Notice.\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/ultracab-(india)-ltd/ultracab/538706/\", \"SLONGNAME\": \"Ultracab (India) Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-22T13:35:04\", \"DissemDT\": \"2026-12-22T13:35:04.773\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3528623, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Ultracab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/ultracab-india-ltd/ultracab/538706/corp-announcements\", \"_subject\": \"Corrigendum To The Postal Ballot Notice Dated December 14, 2026\", \"_published\": \"2026-12-22T13:35:04.773\", \"_category\": \"AGM/EGM\", \"_headline\": \"Enclosed herewith Corrigendum to the Postal Ballot Notice.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d9595d8a-98ec-4562-85c8-21173e46c6d6.pdf\", \"_id\": \"187e00e0-787d-4dff-bd95-c3b9abbf1c97\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "538706",
@@ -11941,6 +11941,10 @@
     }
   ],
   "deliveries": [
+    {
+      "message_id": "<0057cd4899dec880c2abec5a2c3fa2dfedef9863ab2a7bbce1996ed63f30e870@gmail.com>",
+      "sent_at": "2026-12-22T08:07:27.079534+00:00"
+    },
     {
       "message_id": "<03b93b480411723eaa3fe56d52409b0a55e377bd7efac6964afd0e2db48e09dc@gmail.com>",
       "sent_at": "2026-12-21T11:50:37.880471+00:00"
