@@ -6241,8 +6241,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-22T07:17:21.937792+00:00",
       "news_id": "a49a04c0-df17-461c-ac33-e44c71c3f9e9",
-      "payload": "{\"NEWSID\": \"a49a04c0-df17-461c-ac33-e44c71c3f9e9\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_A49A04C0-DF17-461C-AC33-E44C71C3F9E9\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-22T12:47:04.45\", \"NEWS_DT\": \"2026-12-22T12:47:04.45\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"94806165-88fd-45fa-933c-ca9669eb6a27.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Six Letter of Intents received from Oswal Energies Limited amounting to Rs. 130.53 Million for DCTL & DPL - OSPL Pipeline - Hydrogen & Propylene works at Dahej\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-22T12:47:04\", \"DissemDT\": \"2026-12-22T12:47:04.45\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 224798, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-22T12:47:04.45\", \"_category\": \"Others\", \"_headline\": \"Six Letter of Intents received from Oswal Energies Limited amounting to Rs. 130.53 Million for DCTL & DPL - OSPL Pipeline - Hydrogen & Propylene works at Dahej\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/94806165-88fd-45fa-933c-ca9669eb6a27.pdf\", \"_id\": \"a49a04c0-df17-461c-ac33-e44c71c3f9e9\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -11947,10 +11947,6 @@
       "sent_at": "2026-12-21T06:20:13.803781+00:00"
     },
     {
-      "message_id": "<9516d07ded5fc30274c63fd54b1c89086b51a8c87afcd6abc3b24263ea392b01@gmail.com>",
-      "sent_at": "2026-12-19T13:27:13.682301+00:00"
-    },
-    {
       "message_id": "<9fc90e15e49a19ba88cd952d3941d8b49a261cf2ff007ade3b3d496592909abd@gmail.com>",
       "sent_at": "2026-12-21T11:55:37.209246+00:00"
     },
@@ -11965,6 +11961,10 @@
     {
       "message_id": "<de6d4d5d7695d7be766486d96929029ef275be44b5bb0d609d2f96fb5a732f0b@gmail.com>",
       "sent_at": "2026-12-21T12:45:38.398556+00:00"
+    },
+    {
+      "message_id": "<e106a7655b0a09408dfd1e7cb0c097425958f068804feae86f28ba329b52ca87@gmail.com>",
+      "sent_at": "2026-12-22T07:17:28.166792+00:00"
     }
   ],
   "metadata": [
