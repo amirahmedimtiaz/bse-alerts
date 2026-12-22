@@ -3210,8 +3210,8 @@
       "company_key": "532941",
       "discovered_at": "2026-12-22T10:17:11.858381+00:00",
       "news_id": "8f107cf6-3bd5-463e-abc4-4d167986b21e",
-      "payload": "{\"NEWSID\": \"8f107cf6-3bd5-463e-abc4-4d167986b21e\", \"SCRIP_CD\": 532941, \"XML_NAME\": \"ANN_532941_8F107CF6-3BD5-463E-ABC4-4D167986B21E\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-22T15:45:50.92\", \"NEWS_DT\": \"2026-12-22T15:45:50.92\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"753adae4-1ef7-4756-931b-40cb933a3b9d.pdf\", \"MORE\": \"This is to inform the exchanges  that in accordance  with SEBI (PIT) Regulation, 2015 and company''s code for prevention of Insider Trading , the trading window for dealing in the securities of the company shall remain closed from Friday 1st January, 2027 for the Directors, designated employees, Insiders and their immediate relative till 48 hours after the declaration of Un-audited financial results along with Limited Review Report for the 3rd quarter/9 months ended on 31st December, 2026 is made public.\", \"HEADLINE\": \"This is to inform the exchanges  that in accordance  with SEBI (PIT) Regulation, 2015 and company''s code for prevention of Insider Trading , the trading window for dealing in the securities ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/cords-cable-industries-ltd/cordscable/532941/\", \"SLONGNAME\": \"Cords Cable Industries Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-22T15:45:50\", \"DissemDT\": \"2026-12-22T15:45:50.92\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 314597, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Cords Cable Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/cords-cable-industries-ltd/cordscable/532941/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-22T15:45:50.92\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"This is to inform the exchanges  that in accordance  with SEBI (PIT) Regulation, 2015 and company''s code for prevention of Insider Trading , the trading window for dealing in the securities ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/753adae4-1ef7-4756-931b-40cb933a3b9d.pdf\", \"_id\": \"8f107cf6-3bd5-463e-abc4-4d167986b21e\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532941",
@@ -11974,6 +11974,10 @@
     {
       "message_id": "<9fc90e15e49a19ba88cd952d3941d8b49a261cf2ff007ade3b3d496592909abd@gmail.com>",
       "sent_at": "2026-12-21T11:55:37.209246+00:00"
+    },
+    {
+      "message_id": "<a4f7ea65d0eb4827176c3d1c289e9e6f5a056dde4598d1863850953df393c2d1@gmail.com>",
+      "sent_at": "2026-12-22T10:17:27.160746+00:00"
     },
     {
       "message_id": "<a76c071d2252a0cb120197fbce98bd015df32880754fa3cc89163ca03d327f05@gmail.com>",
