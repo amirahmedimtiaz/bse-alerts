@@ -7697,8 +7697,8 @@
       "company_key": "544793",
       "discovered_at": "2026-12-23T10:49:18.654546+00:00",
       "news_id": "1c0f5aa5-ae99-412f-b65a-647c091b0201",
-      "payload": "{\"NEWSID\": \"1c0f5aa5-ae99-412f-b65a-647c091b0201\", \"SCRIP_CD\": 544793, \"XML_NAME\": \"ANN_544793_1C0F5AA5-AE99-412F-B65A-647C091B0201\", \"NEWSSUB\": \"Shareholder Meeting / Postal Ballot-Outcome of EGM\", \"DT_TM\": \"2026-12-23T16:17:15.783\", \"NEWS_DT\": \"2026-12-23T16:17:15.783\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"4374b92b-4709-4f74-9f1a-786c8f366343.pdf\", \"MORE\": \"Submission of the proceedings of the Extra-Ordinary General Meeting held on 23rd December, 2026 pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.\", \"HEADLINE\": \"Submission of the proceedings of the Extra-Ordinary General Meeting held on 23rd December, 2026 pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, ....\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/\", \"SLONGNAME\": \"Susan Electricals India Ltd\", \"AGENDA_ID\": 28, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-23T16:17:15\", \"DissemDT\": \"2026-12-23T16:17:15.783\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 379428, \"SUBCATNAME\": \"EGM\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Susan Electricals India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/corp-announcements\", \"_subject\": \"Shareholder Meeting / Postal Ballot-Outcome of EGM\", \"_published\": \"2026-12-23T16:17:15.783\", \"_category\": \"AGM/EGM\", \"_headline\": \"Submission of the proceedings of the Extra-Ordinary General Meeting held on 23rd December, 2026 pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/4374b92b-4709-4f74-9f1a-786c8f366343.pdf\", \"_id\": \"1c0f5aa5-ae99-412f-b65a-647c091b0201\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544793",
@@ -12020,12 +12020,12 @@
       "sent_at": "2026-12-21T11:50:37.880471+00:00"
     },
     {
-      "message_id": "<3048fe1dd5564c225ca0d422636770736d2f5260d9c6d768b36db6876cd056d6@gmail.com>",
-      "sent_at": "2026-12-22T11:27:50.803573+00:00"
+      "message_id": "<1a7875b2bd4f4826472ac23ed3aae52fe2b9f8500d23fd5096f4c9adce780435@gmail.com>",
+      "sent_at": "2026-12-23T10:49:39.138982+00:00"
     },
     {
-      "message_id": "<5012585e2182f896f17ef7e8c2f52235f4137d192b00e773b7889d7dc2ca0b18@gmail.com>",
-      "sent_at": "2026-12-21T10:15:37.921407+00:00"
+      "message_id": "<3048fe1dd5564c225ca0d422636770736d2f5260d9c6d768b36db6876cd056d6@gmail.com>",
+      "sent_at": "2026-12-22T11:27:50.803573+00:00"
     },
     {
       "message_id": "<5316723f80909c8d83cff5d4d8fe31449a89e6bfd789b9b703fc26fe3c3e2789@gmail.com>",
