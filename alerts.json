@@ -7445,8 +7445,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-23T12:19:47.647938+00:00",
       "news_id": "70623066-3951-4b83-a7ed-509233da992d",
-      "payload": "{\"NEWSID\": \"70623066-3951-4b83-a7ed-509233da992d\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_70623066-3951-4B83-A7ED-509233DA992D\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-23T17:48:57.603\", \"NEWS_DT\": \"2026-12-23T17:48:57.603\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"8bc1b79d-eb69-4d52-9a71-b9135a2876a8.pdf\", \"MORE\": \"Fujiyama Power Systems Limited has informed the Exchange regarding the Press Release dated December 23, 2026 Titled  \\\" Fujiyama Commissions 0.5 GWh Tubular Battery Manufacturing Facility at Hathras, Uttar Pradesh \\\"\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange regarding the Press Release dated December 23, 2026 Titled  \\\" Fujiyama Commissions 0.5 GWh Tubular Battery Manufacturing Facility ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-23T17:48:57\", \"DissemDT\": \"2026-12-23T17:48:57.603\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1102147, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-23T17:48:57.603\", \"_category\": \"Company Update\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange regarding the Press Release dated December 23, 2026 Titled  \\\" Fujiyama Commissions 0.5 GWh Tubular Battery Manufacturing Facility ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/8bc1b79d-eb69-4d52-9a71-b9135a2876a8.pdf\", \"_id\": \"70623066-3951-4b83-a7ed-509233da992d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -12055,6 +12055,10 @@
     {
       "message_id": "<71540e1ac68b290a4e4330be0fc23fde3be982c8c01ca141016a7185587e0b4e@gmail.com>",
       "sent_at": "2026-12-22T10:37:26.565582+00:00"
+    },
+    {
+      "message_id": "<7ae991a837c3368c42e57cc745c188c16e0f703568322d9435dfa1e01e873631@gmail.com>",
+      "sent_at": "2026-12-23T12:20:00.299333+00:00"
     },
     {
       "message_id": "<9cbd8af034c154b18f64643c3218bfbb5a9d3d90d8469878853ac1861367261e@gmail.com>",
