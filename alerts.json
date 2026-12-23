@@ -4575,8 +4575,8 @@
       "company_key": "543415",
       "discovered_at": "2026-12-23T09:54:34.154124+00:00",
       "news_id": "44537086-8f4b-41eb-a6b3-af0697db84d5",
-      "payload": "{\"NEWSID\": \"44537086-8f4b-41eb-a6b3-af0697db84d5\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_44537086-8F4B-41EB-A6B3-AF0697DB84D5\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-23T15:22:13.79\", \"NEWS_DT\": \"2026-12-23T15:22:13.79\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"8e891f87-fc96-4b16-b051-95b12cef6c2e.pdf\", \"MORE\": \"Intimation of Closure of Trading Window for dealing in the securities of Anand Rathi Wealth Limited from Friday, 01st January, 2027 till 48 hours after the declaration of the Financial Results for the third quarter and nine months ended 31st December, 2026\", \"HEADLINE\": \"Intimation of Closure of Trading Window for dealing in the securities of Anand Rathi Wealth Limited from Friday, 01st January, 2027 till 48 hours after the declaration of the Financial ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-23T15:22:13\", \"DissemDT\": \"2026-12-23T15:22:13.79\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 370268, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-23T15:22:13.79\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation of Closure of Trading Window for dealing in the securities of Anand Rathi Wealth Limited from Friday, 01st January, 2027 till 48 hours after the declaration of the Financial ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e891f87-fc96-4b16-b051-95b12cef6c2e.pdf\", \"_id\": \"44537086-8f4b-41eb-a6b3-af0697db84d5\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -12019,6 +12019,10 @@
     {
       "message_id": "<5012585e2182f896f17ef7e8c2f52235f4137d192b00e773b7889d7dc2ca0b18@gmail.com>",
       "sent_at": "2026-12-21T10:15:37.921407+00:00"
+    },
+    {
+      "message_id": "<5316723f80909c8d83cff5d4d8fe31449a89e6bfd789b9b703fc26fe3c3e2789@gmail.com>",
+      "sent_at": "2026-12-23T09:54:42.987038+00:00"
     },
     {
       "message_id": "<71540e1ac68b290a4e4330be0fc23fde3be982c8c01ca141016a7185587e0b4e@gmail.com>",
