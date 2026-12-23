@@ -5737,8 +5737,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-23T11:34:24.696895+00:00",
       "news_id": "4451cfbc-e58b-4010-9ce9-daaf52a768f7",
-      "payload": "{\"NEWSID\": \"4451cfbc-e58b-4010-9ce9-daaf52a768f7\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_4451CFBC-E58B-4010-9CE9-DAAF52A768F7\", \"NEWSSUB\": \"Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015\", \"DT_TM\": \"2026-12-23T17:04:01.75\", \"NEWS_DT\": \"2026-12-23T17:04:01.75\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1273f09c-57d8-4544-9785-f6a629328f65.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-23T17:04:01\", \"DissemDT\": \"2026-12-23T17:04:01.75\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 214207, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015\", \"_published\": \"2026-12-23T17:04:01.75\", \"_category\": \"Company Update\", \"_headline\": \"Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1273f09c-57d8-4544-9785-f6a629328f65.pdf\", \"_id\": \"4451cfbc-e58b-4010-9ce9-daaf52a768f7\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -12033,6 +12033,10 @@
     {
       "message_id": "<3048fe1dd5564c225ca0d422636770736d2f5260d9c6d768b36db6876cd056d6@gmail.com>",
       "sent_at": "2026-12-22T11:27:50.803573+00:00"
+    },
+    {
+      "message_id": "<3fff6a7a5627d7a3e913358b7c31ac72f962b33666b0db74f18f26bfdb702242@gmail.com>",
+      "sent_at": "2026-12-23T11:34:40.391935+00:00"
     },
     {
       "message_id": "<5316723f80909c8d83cff5d4d8fe31449a89e6bfd789b9b703fc26fe3c3e2789@gmail.com>",
