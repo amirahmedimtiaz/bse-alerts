@@ -3287,8 +3287,8 @@
       "company_key": "532941",
       "discovered_at": "2026-12-23T07:14:22.471869+00:00",
       "news_id": "e916684c-1d42-4524-9543-6e363f920bb5",
-      "payload": "{\"NEWSID\": \"e916684c-1d42-4524-9543-6e363f920bb5\", \"SCRIP_CD\": 532941, \"XML_NAME\": \"ANN_532941_E916684C-1D42-4524-9543-6E363F920BB5\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-23T12:43:05.387\", \"NEWS_DT\": \"2026-12-23T12:43:05.387\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"59dea609-3649-455f-a7fb-336db114ecab.pdf\", \"MORE\": \"Pursuant to the provisions of SEBI (PIT) Regulations, 2015, as amended, Please find enclosed herewith copy of newspaper publication regarding intimation of closure of trading window from Friday, 1st January, 2027 till 48 hours after the declaration of Un-audited financial results along with Limited Review Report for the 3rd quarter/9 months ended on 31st December,2026 is made public.\", \"HEADLINE\": \"Pursuant to the provisions of SEBI (PIT) Regulations, 2015, as amended, Please find enclosed herewith copy of newspaper publication regarding intimation of closure of trading window from ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/cords-cable-industries-ltd/cordscable/532941/\", \"SLONGNAME\": \"Cords Cable Industries Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-23T12:43:05\", \"DissemDT\": \"2026-12-23T12:43:05.387\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3095213, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Cords Cable Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/cords-cable-industries-ltd/cordscable/532941/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-23T12:43:05.387\", \"_category\": \"Company Update\", \"_headline\": \"Pursuant to the provisions of SEBI (PIT) Regulations, 2015, as amended, Please find enclosed herewith copy of newspaper publication regarding intimation of closure of trading window from ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/59dea609-3649-455f-a7fb-336db114ecab.pdf\", \"_id\": \"e916684c-1d42-4524-9543-6e363f920bb5\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532941",
@@ -12025,6 +12025,10 @@
     {
       "message_id": "<a76c071d2252a0cb120197fbce98bd015df32880754fa3cc89163ca03d327f05@gmail.com>",
       "sent_at": "2026-12-21T13:10:38.334342+00:00"
+    },
+    {
+      "message_id": "<aceb01e7e2b86c2e2769f142d3e2d481f313c4e1cc5283aad9d1ee9cfcd0f3b6@gmail.com>",
+      "sent_at": "2026-12-23T07:14:47.831495+00:00"
     },
     {
       "message_id": "<bf22143312e7b111111e5a239bd753428168d378679ab75eb600b30a965b7d15@gmail.com>",
