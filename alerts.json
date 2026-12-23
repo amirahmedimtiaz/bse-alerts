@@ -3049,8 +3049,8 @@
       "company_key": "532374",
       "discovered_at": "2026-12-23T12:39:45.256727+00:00",
       "news_id": "d5341d29-cafd-450f-9d35-fd57d9119dcc",
-      "payload": "{\"NEWSID\": \"d5341d29-cafd-450f-9d35-fd57d9119dcc\", \"SCRIP_CD\": 532374, \"XML_NAME\": \"ANN_532374_D5341D29-CAFD-450F-9D35-FD57D9119DCC\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-23T18:06:32.087\", \"NEWS_DT\": \"2026-12-23T18:06:32.087\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"e1b96e24-5b75-43a3-bad5-f39e1df44fbb.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation regarding Newspaper Advertisement for opening of Special Window for Lodgment/ Re-Lodgment of transfer of shares in physical form.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/sterlite-technologies-ltd/stltech/532374/\", \"SLONGNAME\": \"Sterlite Technologies Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-23T18:06:32\", \"DissemDT\": \"2026-12-23T18:06:32.087\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1757845, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Sterlite Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/sterlite-technologies-ltd/stltech/532374/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-23T18:06:32.087\", \"_category\": \"Company Update\", \"_headline\": \"Intimation regarding Newspaper Advertisement for opening of Special Window for Lodgment/ Re-Lodgment of transfer of shares in physical form.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/e1b96e24-5b75-43a3-bad5-f39e1df44fbb.pdf\", \"_id\": \"d5341d29-cafd-450f-9d35-fd57d9119dcc\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532374",
@@ -12109,6 +12109,10 @@
     {
       "message_id": "<e106a7655b0a09408dfd1e7cb0c097425958f068804feae86f28ba329b52ca87@gmail.com>",
       "sent_at": "2026-12-22T07:17:28.166792+00:00"
+    },
+    {
+      "message_id": "<ec43dd068339a198e4fc6f9b94513f521ff3786191b0f1c4bd9b5d7b8e3a30ca@gmail.com>",
+      "sent_at": "2026-12-23T12:40:00.047770+00:00"
     },
     {
       "message_id": "<ef46cbed950a96471db622f35c453a0c3653feca066fe0af87daa29920638c0c@gmail.com>",
