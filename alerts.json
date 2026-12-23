@@ -4946,8 +4946,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-23T12:29:49.410117+00:00",
       "news_id": "d3bfb825-6284-4c57-b6ca-49655a2ea93c",
-      "payload": "{\"NEWSID\": \"d3bfb825-6284-4c57-b6ca-49655a2ea93c\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_D3BFB825-6284-4C57-B6CA-49655A2EA93C\", \"NEWSSUB\": \"Extraordinary General Meeting (''EGM'') Of The Company Will Be Held On Saturday, 16Th January, 2027 At 03:00 P.M. (IST) Through Video Conferencing / Other Audio-Visual Means\", \"DT_TM\": \"2026-12-23T17:55:05.613\", \"NEWS_DT\": \"2026-12-23T17:55:05.613\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"324bd008-f87d-4a17-8e0c-e7cb8a78077d.pdf\", \"MORE\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015, It is hereby informed that the Extraordinary General Meeting (\\\"EGM\\\") of the company will be held on Saturday, 16th January 2027 at 03:00 P.M. (IST) through video conferencing / other audio-visual means.\", \"HEADLINE\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015, It is hereby informed that the Extraordinary General Meeting (\\\"EGM\\\") of the company ....\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 28, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-23T17:55:05\", \"DissemDT\": \"2026-12-23T17:55:05.613\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 950198, \"SUBCATNAME\": \"EGM\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Extraordinary General Meeting (''EGM'') Of The Company Will Be Held On Saturday, 16Th January, 2027 At 03:00 P.M. (IST) Through Video Conferencing / Other Audio-Visual Means\", \"_published\": \"2026-12-23T17:55:05.613\", \"_category\": \"AGM/EGM\", \"_headline\": \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015, It is hereby informed that the Extraordinary General Meeting (\\\"EGM\\\") of the company ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/324bd008-f87d-4a17-8e0c-e7cb8a78077d.pdf\", \"_id\": \"d3bfb825-6284-4c57-b6ca-49655a2ea93c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -12046,6 +12046,10 @@
     {
       "message_id": "<1a7875b2bd4f4826472ac23ed3aae52fe2b9f8500d23fd5096f4c9adce780435@gmail.com>",
       "sent_at": "2026-12-23T10:49:39.138982+00:00"
+    },
+    {
+      "message_id": "<251d1e83a13e48f2056b4032f28c3df8982b68ff363239465184b76c5c407987@gmail.com>",
+      "sent_at": "2026-12-23T12:30:00.561886+00:00"
     },
     {
       "message_id": "<3048fe1dd5564c225ca0d422636770736d2f5260d9c6d768b36db6876cd056d6@gmail.com>",
