@@ -7445,8 +7445,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-23T12:09:47.438808+00:00",
       "news_id": "75246ad6-4b81-44fa-becc-55a047b612b1",
-      "payload": "{\"NEWSID\": \"75246ad6-4b81-44fa-becc-55a047b612b1\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_75246AD6-4B81-44FA-BECC-55A047B612B1\", \"NEWSSUB\": \"Intimation Regarding Commissioning Of 0.5 Gwh Tubular Battery Manufacturing Facility At Its Hathras Plant, Uttar Pradesh\", \"DT_TM\": \"2026-12-23T17:35:12.247\", \"NEWS_DT\": \"2026-12-23T17:35:12.247\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"2bd243d6-4a8b-41a9-b6fe-630a42632993.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange about Commissioning of 0.5 GWh Tubular Battery Manufacturing Facility at its Hathras Plant, Uttar Pradesh.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-23T17:35:12\", \"DissemDT\": \"2026-12-23T17:35:12.247\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 685189, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Intimation Regarding Commissioning Of 0.5 Gwh Tubular Battery Manufacturing Facility At Its Hathras Plant, Uttar Pradesh\", \"_published\": \"2026-12-23T17:35:12.247\", \"_category\": \"Company Update\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange about Commissioning of 0.5 GWh Tubular Battery Manufacturing Facility at its Hathras Plant, Uttar Pradesh.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/2bd243d6-4a8b-41a9-b6fe-630a42632993.pdf\", \"_id\": \"75246ad6-4b81-44fa-becc-55a047b612b1\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -12030,10 +12030,6 @@
       "sent_at": "2026-12-22T08:07:27.079534+00:00"
     },
     {
-      "message_id": "<03b93b480411723eaa3fe56d52409b0a55e377bd7efac6964afd0e2db48e09dc@gmail.com>",
-      "sent_at": "2026-12-21T11:50:37.880471+00:00"
-    },
-    {
       "message_id": "<1a7875b2bd4f4826472ac23ed3aae52fe2b9f8500d23fd5096f4c9adce780435@gmail.com>",
       "sent_at": "2026-12-23T10:49:39.138982+00:00"
     },
@@ -12062,10 +12058,6 @@
       "sent_at": "2026-12-23T09:35:00.673321+00:00"
     },
     {
-      "message_id": "<9fc90e15e49a19ba88cd952d3941d8b49a261cf2ff007ade3b3d496592909abd@gmail.com>",
-      "sent_at": "2026-12-21T11:55:37.209246+00:00"
-    },
-    {
       "message_id": "<a4f7ea65d0eb4827176c3d1c289e9e6f5a056dde4598d1863850953df393c2d1@gmail.com>",
       "sent_at": "2026-12-22T10:17:27.160746+00:00"
     },
@@ -12092,6 +12084,10 @@
     {
       "message_id": "<ef46cbed950a96471db622f35c453a0c3653feca066fe0af87daa29920638c0c@gmail.com>",
       "sent_at": "2026-12-23T06:04:20.121799+00:00"
+    },
+    {
+      "message_id": "<f6a39fe0acb698acd264109eb87b4f33a75808e2b236cfb4b8a1d73f9ffa9446@gmail.com>",
+      "sent_at": "2026-12-23T12:10:00.054096+00:00"
     }
   ],
   "metadata": [
