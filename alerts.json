@@ -8264,8 +8264,8 @@
       "company_key": "544822",
       "discovered_at": "2026-12-24T05:46:01.463902+00:00",
       "news_id": "ef10c47b-6bcf-4651-85f1-070ea2fab92f",
-      "payload": "{\"NEWSID\": \"ef10c47b-6bcf-4651-85f1-070ea2fab92f\", \"SCRIP_CD\": 544822, \"XML_NAME\": \"ANN_544822_EF10C47B-6BCF-4651-85F1-070EA2FAB92F\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-24T11:12:17.08\", \"NEWS_DT\": \"2026-12-24T11:12:17.08\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"a71f95b9-d225-4a1d-bd47-1325c25252e9.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Trading Window Closure\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/laser-power--infra-ltd/laserpower/544822/\", \"SLONGNAME\": \"Laser Power & Infra Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-24T11:12:17\", \"DissemDT\": \"2026-12-24T11:12:17.08\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 698723, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Laser Power Infra Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/laser-power-infra-ltd/LASERPOWER/544822/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-24T11:12:17.08\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Trading Window Closure\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/a71f95b9-d225-4a1d-bd47-1325c25252e9.pdf\", \"_id\": \"ef10c47b-6bcf-4651-85f1-070ea2fab92f\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544822",
@@ -12109,10 +12109,6 @@
       "sent_at": "2026-12-22T10:17:27.160746+00:00"
     },
     {
-      "message_id": "<a76c071d2252a0cb120197fbce98bd015df32880754fa3cc89163ca03d327f05@gmail.com>",
-      "sent_at": "2026-12-21T13:10:38.334342+00:00"
-    },
-    {
       "message_id": "<aceb01e7e2b86c2e2769f142d3e2d481f313c4e1cc5283aad9d1ee9cfcd0f3b6@gmail.com>",
       "sent_at": "2026-12-23T07:14:47.831495+00:00"
     },
@@ -12121,8 +12117,8 @@
       "sent_at": "2026-12-22T08:47:26.922274+00:00"
     },
     {
-      "message_id": "<de6d4d5d7695d7be766486d96929029ef275be44b5bb0d609d2f96fb5a732f0b@gmail.com>",
-      "sent_at": "2026-12-21T12:45:38.398556+00:00"
+      "message_id": "<d2bd4d6836578a32ca230d0b978c368bc2352a6dbdfb86795fa7aa9ad0bf8a94@gmail.com>",
+      "sent_at": "2026-12-24T05:46:24.989550+00:00"
     },
     {
       "message_id": "<e106a7655b0a09408dfd1e7cb0c097425958f068804feae86f28ba329b52ca87@gmail.com>",
