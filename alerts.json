@@ -9587,8 +9587,8 @@
       "company_key": "NSE:ALPEXSOLAR",
       "discovered_at": "2026-12-24T10:56:24.953212+00:00",
       "news_id": "106897295",
-      "payload": "{\"symbol\": \"ALPEXSOLAR\", \"desc\": \"Clarification - Financial Results\", \"dt\": \"24-Dec-2026 16:24:32\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/-\", \"sm_name\": \"Alpex Solar Limited\", \"sm_isin\": null, \"an_dt\": \"24-Dec-2026 16:24:32\", \"sort_date\": \"2026-12-24 16:24:32\", \"seq_id\": \"106897295\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"The Exchange has sought clarification from Alpex Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"24-Dec-2026 16:24:33\", \"difference\": \"00:00:01\", \"fileSize\": \"-\", \"attFileSize\": \"-\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/ALPEXSOLAR/Alpex-Solar-Limited\", \"_subject\": \"Clarification - Financial Results\", \"_published\": \"2026-12-24 16:24:32\", \"_category\": \"Clarification - Financial Results\", \"_headline\": \"The Exchange has sought clarification from Alpex Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.\", \"_pdf_url\": null, \"_id\": \"106897295\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:APS",
@@ -12117,6 +12117,10 @@
   ],
   "deliveries": [
     {
+      "message_id": "<0668fe252e51ee91218365adcca78e6a9c69e78a616ed794c79b88adfcfb3dd7@gmail.com>",
+      "sent_at": "2026-12-24T10:56:41.087791+00:00"
+    },
+    {
       "message_id": "<152a9599a4ba4b97ab98ea91a8e13cdb1bd83450404012b432e75ad3b84c8de4@gmail.com>",
       "sent_at": "2026-12-23T12:45:00.048102+00:00"
     },
@@ -12157,10 +12161,6 @@
       "sent_at": "2026-12-24T06:46:20.553990+00:00"
     },
     {
-      "message_id": "<71540e1ac68b290a4e4330be0fc23fde3be982c8c01ca141016a7185587e0b4e@gmail.com>",
-      "sent_at": "2026-12-22T10:37:26.565582+00:00"
-    },
-    {
       "message_id": "<7ae991a837c3368c42e57cc745c188c16e0f703568322d9435dfa1e01e873631@gmail.com>",
       "sent_at": "2026-12-23T12:20:00.299333+00:00"
     },
@@ -12179,10 +12179,6 @@
     {
       "message_id": "<9e2ba192388f025775183776847eb478eb768490003086593e3146a673640efc@gmail.com>",
       "sent_at": "2026-12-24T10:11:56.115842+00:00"
-    },
-    {
-      "message_id": "<a4f7ea65d0eb4827176c3d1c289e9e6f5a056dde4598d1863850953df393c2d1@gmail.com>",
-      "sent_at": "2026-12-22T10:17:27.160746+00:00"
     },
     {
       "message_id": "<aceb01e7e2b86c2e2769f142d3e2d481f313c4e1cc5283aad9d1ee9cfcd0f3b6@gmail.com>",
