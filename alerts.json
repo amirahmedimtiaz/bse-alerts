@@ -6297,8 +6297,8 @@
       "company_key": "544387",
       "discovered_at": "2026-12-24T07:06:04.322837+00:00",
       "news_id": "84289cd8-7935-498d-932c-27ec64b43c98",
-      "payload": "{\"NEWSID\": \"84289cd8-7935-498d-932c-27ec64b43c98\", \"SCRIP_CD\": 544387, \"XML_NAME\": \"ANN_544387_84289CD8-7935-498D-932C-27EC64B43C98\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-24T12:34:06.133\", \"NEWS_DT\": \"2026-12-24T12:34:06.133\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"73e4021f-fb65-4ed0-9dc0-e81ab526b70e.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Purchase Order received from Adani Total Gas Limited of Rs. 45.45 Million\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/\", \"SLONGNAME\": \"Desco Infratech Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-24T12:34:06\", \"DissemDT\": \"2026-12-24T12:34:06.133\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 223401, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Desco Infratech Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/desco-infratech-ltd/desco/544387/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-24T12:34:06.133\", \"_category\": \"Others\", \"_headline\": \"Purchase Order received from Adani Total Gas Limited of Rs. 45.45 Million\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/73e4021f-fb65-4ed0-9dc0-e81ab526b70e.pdf\", \"_id\": \"84289cd8-7935-498d-932c-27ec64b43c98\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544387",
@@ -12093,6 +12093,10 @@
     {
       "message_id": "<3048fe1dd5564c225ca0d422636770736d2f5260d9c6d768b36db6876cd056d6@gmail.com>",
       "sent_at": "2026-12-22T11:27:50.803573+00:00"
+    },
+    {
+      "message_id": "<3ae0c5a3af284b03d1381d71575c97fa826ef8aadcbf5b5b4eb99e474ac824a3@gmail.com>",
+      "sent_at": "2026-12-24T07:06:10.350163+00:00"
     },
     {
       "message_id": "<3fff6a7a5627d7a3e913358b7c31ac72f962b33666b0db74f18f26bfdb702242@gmail.com>",
