@@ -5891,8 +5891,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-24T09:46:25.027238+00:00",
       "news_id": "9f8e5251-46b8-4b6f-9774-6198e7e35e60",
-      "payload": "{\"NEWSID\": \"9f8e5251-46b8-4b6f-9774-6198e7e35e60\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_9F8E5251-46B8-4B6F-9774-6198E7E35E60\", \"NEWSSUB\": \"Intimation Regarding Receipt Of Request From Promoter Group For Reclassification From ''Promoter Group'' Category To ''Public'' Category Shareholder.\", \"DT_TM\": \"2026-12-24T15:12:44.75\", \"NEWS_DT\": \"2026-12-24T15:12:44.75\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"bef5fe33-6af8-45bc-8c7c-f5af6c10ec95.pdf\", \"MORE\": \"Receipt of Request from Promoter Group for reclassification from Promoter Group category to Public Shareholder category in accordance with Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.\", \"HEADLINE\": \"Receipt of Request from Promoter Group for reclassification from Promoter Group category to Public Shareholder category in accordance with Regulation 31A of the Securities and Exchange ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-24T15:12:44\", \"DissemDT\": \"2026-12-24T15:12:44.75\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1183090, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Intimation Regarding Receipt Of Request From Promoter Group For Reclassification From ''Promoter Group'' Category To ''Public'' Category Shareholder.\", \"_published\": \"2026-12-24T15:12:44.75\", \"_category\": \"Company Update\", \"_headline\": \"Receipt of Request from Promoter Group for reclassification from Promoter Group category to Public Shareholder category in accordance with Regulation 31A of the Securities and Exchange ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/bef5fe33-6af8-45bc-8c7c-f5af6c10ec95.pdf\", \"_id\": \"9f8e5251-46b8-4b6f-9774-6198e7e35e60\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -12096,10 +12096,6 @@
   ],
   "deliveries": [
     {
-      "message_id": "<0057cd4899dec880c2abec5a2c3fa2dfedef9863ab2a7bbce1996ed63f30e870@gmail.com>",
-      "sent_at": "2026-12-22T08:07:27.079534+00:00"
-    },
-    {
       "message_id": "<152a9599a4ba4b97ab98ea91a8e13cdb1bd83450404012b432e75ad3b84c8de4@gmail.com>",
       "sent_at": "2026-12-23T12:45:00.048102+00:00"
     },
@@ -12144,6 +12140,10 @@
       "sent_at": "2026-12-23T12:20:00.299333+00:00"
     },
     {
+      "message_id": "<99524c641b3d865966118bd954da49bf870de306c35af46fa85b40437de4e495@gmail.com>",
+      "sent_at": "2026-12-24T09:46:47.363667+00:00"
+    },
+    {
       "message_id": "<9cbd8af034c154b18f64643c3218bfbb5a9d3d90d8469878853ac1861367261e@gmail.com>",
       "sent_at": "2026-12-23T06:54:43.115118+00:00"
     },
@@ -12158,10 +12158,6 @@
     {
       "message_id": "<aceb01e7e2b86c2e2769f142d3e2d481f313c4e1cc5283aad9d1ee9cfcd0f3b6@gmail.com>",
       "sent_at": "2026-12-23T07:14:47.831495+00:00"
-    },
-    {
-      "message_id": "<bf22143312e7b111111e5a239bd753428168d378679ab75eb600b30a965b7d15@gmail.com>",
-      "sent_at": "2026-12-22T08:47:26.922274+00:00"
     },
     {
       "message_id": "<d2bd4d6836578a32ca230d0b978c368bc2352a6dbdfb86795fa7aa9ad0bf8a94@gmail.com>",
