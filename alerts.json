@@ -9902,8 +9902,8 @@
       "company_key": "NSE:BHADORA",
       "discovered_at": "2026-12-24T06:45:55.492010+00:00",
       "news_id": "106896598",
-      "payload": "{\"symbol\": \"BHADORA\", \"desc\": \"Clarification - Financial Results\", \"dt\": \"24-Dec-2026 12:12:47\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/-\", \"sm_name\": \"Bhadora Industries Limited\", \"sm_isin\": null, \"an_dt\": \"24-Dec-2026 12:12:47\", \"sort_date\": \"2026-12-24 12:12:47\", \"seq_id\": \"106896598\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"The Exchange has sought clarification from Bhadora Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"24-Dec-2026 12:12:49\", \"difference\": \"00:00:02\", \"fileSize\": \"-\", \"attFileSize\": \"-\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Bhadora Industries Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/BHADORA/Bhadora-Industries-Limited\", \"_subject\": \"Clarification - Financial Results\", \"_published\": \"2026-12-24 12:12:47\", \"_category\": \"Clarification - Financial Results\", \"_headline\": \"The Exchange has sought clarification from Bhadora Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.\", \"_pdf_url\": null, \"_id\": \"106896598\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:BIOPOL",
@@ -12094,6 +12094,10 @@
     {
       "message_id": "<5316723f80909c8d83cff5d4d8fe31449a89e6bfd789b9b703fc26fe3c3e2789@gmail.com>",
       "sent_at": "2026-12-23T09:54:42.987038+00:00"
+    },
+    {
+      "message_id": "<7080a71efe881c6e34e7ce38b5d4d6fd178c838236b5ab41cc7167ed00af8e34@gmail.com>",
+      "sent_at": "2026-12-24T06:46:20.553990+00:00"
     },
     {
       "message_id": "<71540e1ac68b290a4e4330be0fc23fde3be982c8c01ca141016a7185587e0b4e@gmail.com>",
