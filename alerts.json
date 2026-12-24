@@ -1369,8 +1369,8 @@
       "company_key": "517498",
       "discovered_at": "2026-12-24T07:56:26.859071+00:00",
       "news_id": "ff6a0ba5-41a9-44c6-933b-40f023575133",
-      "payload": "{\"NEWSID\": \"ff6a0ba5-41a9-44c6-933b-40f023575133\", \"SCRIP_CD\": 517498, \"XML_NAME\": \"ANN_517498_FF6A0BA5-41A9-44C6-933B-40F023575133\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-24T13:25:35.83\", \"NEWS_DT\": \"2026-12-24T13:25:35.83\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"9d1bc6dc-5c55-48aa-8e34-c79eb5fe9473.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation for closure of Trading Window\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/\", \"SLONGNAME\": \"Websol Energy System Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-24T13:25:35\", \"DissemDT\": \"2026-12-24T13:25:35.83\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 241669, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Websol Energy System Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/websol-energy-system-ltd/webelsolar/517498/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-24T13:25:35.83\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation for closure of Trading Window\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/9d1bc6dc-5c55-48aa-8e34-c79eb5fe9473.pdf\", \"_id\": \"ff6a0ba5-41a9-44c6-933b-40f023575133\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "517569",
@@ -11855,8 +11855,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-24T07:56:24.680298+00:00",
       "news_id": "106896850",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Updates\", \"dt\": \"24-Dec-2026 13:22:38\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_24122026132223_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"24-Dec-2026 13:22:38\", \"sort_date\": \"2026-12-24 13:22:38\", \"seq_id\": \"106896850\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"24-Dec-2026 13:22:39\", \"difference\": \"00:00:01\", \"fileSize\": \"738.83 KB\", \"attFileSize\": \"738.83 KB\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Updates\", \"_published\": \"2026-12-24 13:22:38\", \"_category\": \"Updates\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_24122026132223_VIL.pdf\", \"_id\": \"106896850\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -12121,6 +12121,10 @@
       "sent_at": "2026-12-23T09:54:42.987038+00:00"
     },
     {
+      "message_id": "<53f0efb4f11006dd8d891ed3330ece211f6225bce6312b699a06cb43712f268e@gmail.com>",
+      "sent_at": "2026-12-24T07:56:55.148726+00:00"
+    },
+    {
       "message_id": "<7080a71efe881c6e34e7ce38b5d4d6fd178c838236b5ab41cc7167ed00af8e34@gmail.com>",
       "sent_at": "2026-12-24T06:46:20.553990+00:00"
     },
@@ -12155,10 +12159,6 @@
     {
       "message_id": "<d2bd4d6836578a32ca230d0b978c368bc2352a6dbdfb86795fa7aa9ad0bf8a94@gmail.com>",
       "sent_at": "2026-12-24T05:46:24.989550+00:00"
-    },
-    {
-      "message_id": "<e106a7655b0a09408dfd1e7cb0c097425958f068804feae86f28ba329b52ca87@gmail.com>",
-      "sent_at": "2026-12-22T07:17:28.166792+00:00"
     },
     {
       "message_id": "<ec43dd068339a198e4fc6f9b94513f521ff3786191b0f1c4bd9b5d7b8e3a30ca@gmail.com>",
