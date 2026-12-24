@@ -4827,8 +4827,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-24T09:56:28.832878+00:00",
       "news_id": "5b22a544-b99f-4abd-8bd6-5a09892f8b61",
-      "payload": "{\"NEWSID\": \"5b22a544-b99f-4abd-8bd6-5a09892f8b61\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_5B22A544-B99F-4ABD-8BD6-5A09892F8B61\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-24T15:22:38.94\", \"NEWS_DT\": \"2026-12-24T15:22:38.94\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"005a7388-8f7a-4c62-b18d-f2c38674975c.pdf\", \"MORE\": \"Newspaper Advertisement in respect of the Notice of Extraordinary General Meeting of the Company scheduled to be held through Video conference (VC) / other Audio-Visual Means (OAVM) on Saturday, 16th January 2027 at 3:00 P.M. (IST)\", \"HEADLINE\": \"Newspaper Advertisement in respect of the Notice of Extraordinary General Meeting of the Company scheduled to be held through Video conference (VC) / other Audio-Visual Means (OAVM) on ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-24T15:22:38\", \"DissemDT\": \"2026-12-24T15:22:38.943\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1130416, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-24T15:22:38.94\", \"_category\": \"Company Update\", \"_headline\": \"Newspaper Advertisement in respect of the Notice of Extraordinary General Meeting of the Company scheduled to be held through Video conference (VC) / other Audio-Visual Means (OAVM) on ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/005a7388-8f7a-4c62-b18d-f2c38674975c.pdf\", \"_id\": \"5b22a544-b99f-4abd-8bd6-5a09892f8b61\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -12117,6 +12117,10 @@
     {
       "message_id": "<3048fe1dd5564c225ca0d422636770736d2f5260d9c6d768b36db6876cd056d6@gmail.com>",
       "sent_at": "2026-12-22T11:27:50.803573+00:00"
+    },
+    {
+      "message_id": "<37b0cd60379144346ce221729a7167071e208392c165e4a8ad8875c13fa85d69@gmail.com>",
+      "sent_at": "2026-12-24T09:56:39.182601+00:00"
     },
     {
       "message_id": "<3ae0c5a3af284b03d1381d71575c97fa826ef8aadcbf5b5b4eb99e474ac824a3@gmail.com>",
