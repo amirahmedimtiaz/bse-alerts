@@ -3364,8 +3364,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-25T09:23:15.398582+00:00",
       "news_id": "0567898a-5d9b-402f-9699-c6284aeb93da",
-      "payload": "{\"NEWSID\": \"0567898a-5d9b-402f-9699-c6284aeb93da\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_0567898A-5D9B-402F-9699-C6284AEB93DA\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-25T14:50:58.277\", \"NEWS_DT\": \"2026-12-25T14:50:58.277\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"c0c548f9-46ea-41a2-882a-3c96da3fe36f.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith intimation of receipt of Notification of Award by the Material Subsidiary of the Company\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-25T14:50:58\", \"DissemDT\": \"2026-12-25T14:50:58.277\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 660318, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-25T14:50:58.277\", \"_category\": \"Others\", \"_headline\": \"Please find attached herewith intimation of receipt of Notification of Award by the Material Subsidiary of the Company\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/c0c548f9-46ea-41a2-882a-3c96da3fe36f.pdf\", \"_id\": \"0567898a-5d9b-402f-9699-c6284aeb93da\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -12238,8 +12238,8 @@
       "sent_at": "2026-12-24T10:11:56.115842+00:00"
     },
     {
-      "message_id": "<aceb01e7e2b86c2e2769f142d3e2d481f313c4e1cc5283aad9d1ee9cfcd0f3b6@gmail.com>",
-      "sent_at": "2026-12-23T07:14:47.831495+00:00"
+      "message_id": "<bb66452018b55e3aaa5fbcb526fe9722efc1bbea211f1e9663ac8a9c61853fec@gmail.com>",
+      "sent_at": "2026-12-25T09:23:32.381235+00:00"
     },
     {
       "message_id": "<bc108f45f8d076921cd2fad2cbd316ad4c782eec4a67d2a24b01461d60850af6@gmail.com>",
