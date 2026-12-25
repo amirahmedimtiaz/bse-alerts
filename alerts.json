@@ -984,8 +984,8 @@
       "company_key": "517354",
       "discovered_at": "2026-12-25T07:12:49.226444+00:00",
       "news_id": "6328f653-4188-4c12-896b-02eca42989fd",
-      "payload": "{\"NEWSID\": \"6328f653-4188-4c12-896b-02eca42989fd\", \"SCRIP_CD\": 517354, \"XML_NAME\": \"ANN_517354_6328F653-4188-4C12-896B-02ECA42989FD\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-25T12:41:45.917\", \"NEWS_DT\": \"2026-12-25T12:41:45.917\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"0e1152eb-aab1-463b-ae1a-3e72c408df75.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Closure of Trading Window for the purpose of consideration of financial results for the third quarter and nine months ended 31st December 2026.\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/havells-india-ltd/havells/517354/\", \"SLONGNAME\": \"Havells India Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-25T12:41:45\", \"DissemDT\": \"2026-12-25T12:41:45.917\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 727258, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Havells India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/havells-india-ltd/havells/517354/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-25T12:41:45.917\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Closure of Trading Window for the purpose of consideration of financial results for the third quarter and nine months ended 31st December 2026.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/0e1152eb-aab1-463b-ae1a-3e72c408df75.pdf\", \"_id\": \"6328f653-4188-4c12-896b-02eca42989fd\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "517354",
@@ -12183,6 +12183,10 @@
       "sent_at": "2026-12-23T12:30:00.561886+00:00"
     },
     {
+      "message_id": "<275af567fb3e32fb8d91c40202cde25dbfce03be281713e9589917e21be4f14d@gmail.com>",
+      "sent_at": "2026-12-25T07:13:09.032478+00:00"
+    },
+    {
       "message_id": "<37b0cd60379144346ce221729a7167071e208392c165e4a8ad8875c13fa85d69@gmail.com>",
       "sent_at": "2026-12-24T09:56:39.182601+00:00"
     },
@@ -12217,10 +12221,6 @@
     {
       "message_id": "<99524c641b3d865966118bd954da49bf870de306c35af46fa85b40437de4e495@gmail.com>",
       "sent_at": "2026-12-24T09:46:47.363667+00:00"
-    },
-    {
-      "message_id": "<9cbd8af034c154b18f64643c3218bfbb5a9d3d90d8469878853ac1861367261e@gmail.com>",
-      "sent_at": "2026-12-23T06:54:43.115118+00:00"
     },
     {
       "message_id": "<9ceb29cc5a33d6d658c5f9c2a1e2b70140ad168ce52b56cb0698dea7d9c592d5@gmail.com>",
