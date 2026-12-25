@@ -4925,8 +4925,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-25T13:08:22.763043+00:00",
       "news_id": "72fa4f2c-b8f9-41a8-8526-a599e7988747",
-      "payload": "{\"NEWSID\": \"72fa4f2c-b8f9-41a8-8526-a599e7988747\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_72FA4F2C-B8F9-41A8-8526-A599E7988747\", \"NEWSSUB\": \"Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot\", \"DT_TM\": \"2026-12-25T18:34:07.947\", \"NEWS_DT\": \"2026-12-25T18:34:07.947\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d01e7902-c759-4c5d-8e45-f03655dfaa2f.pdf\", \"MORE\": \"Pursuant to Regulation 30 read with Para A of Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements), 2015, as amended from time to time, we enclose herewith a summary of proceedings of Postal Ballot through remote E-Voting.\", \"HEADLINE\": \"Pursuant to Regulation 30 read with Para A of Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements), 2015, as amended from time to time, we enclose herewith a ....\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-25T18:34:07\", \"DissemDT\": \"2026-12-25T18:34:07.95\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 568146, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot\", \"_published\": \"2026-12-25T18:34:07.947\", \"_category\": \"AGM/EGM\", \"_headline\": \"Pursuant to Regulation 30 read with Para A of Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements), 2015, as amended from time to time, we enclose herewith a ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d01e7902-c759-4c5d-8e45-f03655dfaa2f.pdf\", \"_id\": \"72fa4f2c-b8f9-41a8-8526-a599e7988747\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -12199,18 +12199,6 @@
       "sent_at": "2026-12-25T06:48:09.141136+00:00"
     },
     {
-      "message_id": "<152a9599a4ba4b97ab98ea91a8e13cdb1bd83450404012b432e75ad3b84c8de4@gmail.com>",
-      "sent_at": "2026-12-23T12:45:00.048102+00:00"
-    },
-    {
-      "message_id": "<1a7875b2bd4f4826472ac23ed3aae52fe2b9f8500d23fd5096f4c9adce780435@gmail.com>",
-      "sent_at": "2026-12-23T10:49:39.138982+00:00"
-    },
-    {
-      "message_id": "<251d1e83a13e48f2056b4032f28c3df8982b68ff363239465184b76c5c407987@gmail.com>",
-      "sent_at": "2026-12-23T12:30:00.561886+00:00"
-    },
-    {
       "message_id": "<275af567fb3e32fb8d91c40202cde25dbfce03be281713e9589917e21be4f14d@gmail.com>",
       "sent_at": "2026-12-25T07:13:09.032478+00:00"
     },
@@ -12223,8 +12211,8 @@
       "sent_at": "2026-12-24T07:06:10.350163+00:00"
     },
     {
-      "message_id": "<3fff6a7a5627d7a3e913358b7c31ac72f962b33666b0db74f18f26bfdb702242@gmail.com>",
-      "sent_at": "2026-12-23T11:34:40.391935+00:00"
+      "message_id": "<3e93bf46c9e2d6893c2b590dc44783f7bfc689cc1f8f8618ddd6a8156da47376@gmail.com>",
+      "sent_at": "2026-12-25T13:08:33.085155+00:00"
     },
     {
       "message_id": "<53f0efb4f11006dd8d891ed3330ece211f6225bce6312b699a06cb43712f268e@gmail.com>",
@@ -12241,10 +12229,6 @@
     {
       "message_id": "<7080a71efe881c6e34e7ce38b5d4d6fd178c838236b5ab41cc7167ed00af8e34@gmail.com>",
       "sent_at": "2026-12-24T06:46:20.553990+00:00"
-    },
-    {
-      "message_id": "<7ae991a837c3368c42e57cc745c188c16e0f703568322d9435dfa1e01e873631@gmail.com>",
-      "sent_at": "2026-12-23T12:20:00.299333+00:00"
     },
     {
       "message_id": "<97e4c29506bae1b4ecfe0b3de8e3c83c9dfa0a6bcc17a496ed307609058f73c4@gmail.com>",
@@ -12273,14 +12257,6 @@
     {
       "message_id": "<d2bd4d6836578a32ca230d0b978c368bc2352a6dbdfb86795fa7aa9ad0bf8a94@gmail.com>",
       "sent_at": "2026-12-24T05:46:24.989550+00:00"
-    },
-    {
-      "message_id": "<ec43dd068339a198e4fc6f9b94513f521ff3786191b0f1c4bd9b5d7b8e3a30ca@gmail.com>",
-      "sent_at": "2026-12-23T12:40:00.047770+00:00"
-    },
-    {
-      "message_id": "<f6a39fe0acb698acd264109eb87b4f33a75808e2b236cfb4b8a1d73f9ffa9446@gmail.com>",
-      "sent_at": "2026-12-23T12:10:00.054096+00:00"
     }
   ],
   "metadata": [
