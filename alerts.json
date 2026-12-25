@@ -487,8 +487,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-25T06:48:00.274260+00:00",
       "news_id": "ae6a07a7-73d6-4151-b549-e2a1e29b3d76",
-      "payload": "{\"NEWSID\": \"ae6a07a7-73d6-4151-b549-e2a1e29b3d76\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_AE6A07A7-73D6-4151-B549-E2A1E29B3D76\", \"NEWSSUB\": \"Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements ) Regulations, 2015 -  Update\", \"DT_TM\": \"2026-12-25T12:16:33.473\", \"NEWS_DT\": \"2026-12-25T12:16:33.473\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"f9db9e21-f755-47fa-a87a-b3f1e2fa878c.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Regulation 30 - Update\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-25T12:16:33\", \"DissemDT\": \"2026-12-25T12:16:33.473\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 234046, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements ) Regulations, 2015 -  Update\", \"_published\": \"2026-12-25T12:16:33.473\", \"_category\": \"Company Update\", \"_headline\": \"Regulation 30 - Update\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/f9db9e21-f755-47fa-a87a-b3f1e2fa878c.pdf\", \"_id\": \"ae6a07a7-73d6-4151-b549-e2a1e29b3d76\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -12160,6 +12160,10 @@
       "sent_at": "2026-12-24T12:11:44.739118+00:00"
     },
     {
+      "message_id": "<0e2f2dec20d586bd63fc30c96c5a8caff1cddb2606ed966f7817e357a7138bac@gmail.com>",
+      "sent_at": "2026-12-25T06:48:09.141136+00:00"
+    },
+    {
       "message_id": "<152a9599a4ba4b97ab98ea91a8e13cdb1bd83450404012b432e75ad3b84c8de4@gmail.com>",
       "sent_at": "2026-12-23T12:45:00.048102+00:00"
     },
@@ -12238,10 +12242,6 @@
     {
       "message_id": "<ec43dd068339a198e4fc6f9b94513f521ff3786191b0f1c4bd9b5d7b8e3a30ca@gmail.com>",
       "sent_at": "2026-12-23T12:40:00.047770+00:00"
-    },
-    {
-      "message_id": "<ef46cbed950a96471db622f35c453a0c3653feca066fe0af87daa29920638c0c@gmail.com>",
-      "sent_at": "2026-12-23T06:04:20.121799+00:00"
     },
     {
       "message_id": "<f6a39fe0acb698acd264109eb87b4f33a75808e2b236cfb4b8a1d73f9ffa9446@gmail.com>",
