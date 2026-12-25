@@ -11946,8 +11946,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-25T10:28:16.756881+00:00",
       "news_id": "106898414",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Updates\", \"dt\": \"25-Dec-2026 15:55:50\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_25122026155542_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"25-Dec-2026 15:55:50\", \"sort_date\": \"2026-12-25 15:55:50\", \"seq_id\": \"106898414\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"25-Dec-2026 15:55:51\", \"difference\": \"00:00:01\", \"fileSize\": \"718.06 KB\", \"attFileSize\": \"718.06 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_25122026155542_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited disclosed share purchases by promoters on 25th December 2026. Mrs. Meenakshi Garg, Executive Director, purchased 56,250 equity shares on 24.12.2026 for Rs. 1,26,87,881. Her holding increased from 1,96,33,701 shares to 1,96,89,951 shares. Mr. Vikas Garg, Managing Director, purchased 47,250 equity shares on 24.12.2026 for Rs. 1,06,98,262. His holding increased from 7,56,42,975 shares to 7,56,90,225 shares. Both transactions were executed on the open market via the NSE. The company submitted these intimations under Regulation 7(2) of the SEBI Prohibition of Insider Trading Regulations, 2015.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Updates\", \"_published\": \"2026-12-25 15:55:50\", \"_category\": \"Updates\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_25122026155542_VIL.pdf\", \"_id\": \"106898414\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -12220,10 +12220,6 @@
       "sent_at": "2026-12-23T11:34:40.391935+00:00"
     },
     {
-      "message_id": "<5316723f80909c8d83cff5d4d8fe31449a89e6bfd789b9b703fc26fe3c3e2789@gmail.com>",
-      "sent_at": "2026-12-23T09:54:42.987038+00:00"
-    },
-    {
       "message_id": "<53f0efb4f11006dd8d891ed3330ece211f6225bce6312b699a06cb43712f268e@gmail.com>",
       "sent_at": "2026-12-24T07:56:55.148726+00:00"
     },
@@ -12242,6 +12238,10 @@
     {
       "message_id": "<7ae991a837c3368c42e57cc745c188c16e0f703568322d9435dfa1e01e873631@gmail.com>",
       "sent_at": "2026-12-23T12:20:00.299333+00:00"
+    },
+    {
+      "message_id": "<97e4c29506bae1b4ecfe0b3de8e3c83c9dfa0a6bcc17a496ed307609058f73c4@gmail.com>",
+      "sent_at": "2026-12-25T10:28:32.829254+00:00"
     },
     {
       "message_id": "<99524c641b3d865966118bd954da49bf870de306c35af46fa85b40437de4e495@gmail.com>",
