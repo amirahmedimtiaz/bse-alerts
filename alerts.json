@@ -4862,8 +4862,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-26T07:10:04.426040+00:00",
       "news_id": "42fcf118-bf58-4223-ab1c-b0d2a3bf66c8",
-      "payload": "{\"NEWSID\": \"42fcf118-bf58-4223-ab1c-b0d2a3bf66c8\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_42FCF118-BF58-4223-AB1C-B0D2A3BF66C8\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Strikes /Lockouts / Disturbances\", \"DT_TM\": \"2026-12-26T12:38:54.6\", \"NEWS_DT\": \"2026-12-26T12:38:54.6\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"60e419d2-98c1-4cdf-ae60-780f3d0b86a6.pdf\", \"MORE\": \"We wish to inform you that a fire incident occurred on Friday, 25th December 2026, at around 10:00 A.M. at the factory premises (\\\"INA-2\\\") situated at Jatawali Industrial Area, Tehsil Chomu, Jaipur - 303806, Rajasthan, is primarily engaged in the manufacturing of Mono PERC solar module of Insolation Green Energy Private Limited, a Wholly Owned Subsidiary of Insolation Energy Limited. Further, there is no impact on the operations of the Company''s other manufacturing facilities, which continue to operate as per their respective schedules.\\r\\n\\r\\nThe fire has caused damage to the factory. we are currently assessing the full extent of the damage caused. However, there has been no loss of life or injury to any personnel. It is hereby mentioned that the INA-2 factory is primarily engaged in the manufacturing of Mono PERC solar modules, which currently continues approximately 7-8% of the Company''s total operational revenue.\", \"HEADLINE\": \"We wish to inform you that a fire incident occurred on Friday, 25th December 2026, at around 10:00 A.M. at the factory premises (\\\"INA-2\\\") situated at Jatawali Industrial Area, Tehsil Chomu, ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 150, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-26T12:38:54\", \"DissemDT\": \"2026-12-26T12:38:54.6\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 489314, \"SUBCATNAME\": \"Strikes /Lockouts / Disturbances\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Strikes /Lockouts / Disturbances\", \"_published\": \"2026-12-26T12:38:54.6\", \"_category\": \"Company Update\", \"_headline\": \"We wish to inform you that a fire incident occurred on Friday, 25th December 2026, at around 10:00 A.M. at the factory premises (\\\"INA-2\\\") situated at Jatawali Industrial Area, Tehsil Chomu, ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/60e419d2-98c1-4cdf-ae60-780f3d0b86a6.pdf\", \"_id\": \"42fcf118-bf58-4223-ab1c-b0d2a3bf66c8\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -12227,6 +12227,10 @@
       "sent_at": "2026-12-26T06:50:11.115482+00:00"
     },
     {
+      "message_id": "<0d497d6fe55d619367103d022d1e5653f8b11b458c2a3ed4faa2603ee61ebf00@gmail.com>",
+      "sent_at": "2026-12-26T07:10:11.345069+00:00"
+    },
+    {
       "message_id": "<0e2f2dec20d586bd63fc30c96c5a8caff1cddb2606ed966f7817e357a7138bac@gmail.com>",
       "sent_at": "2026-12-25T06:48:09.141136+00:00"
     },
@@ -12241,10 +12245,6 @@
     {
       "message_id": "<37b0cd60379144346ce221729a7167071e208392c165e4a8ad8875c13fa85d69@gmail.com>",
       "sent_at": "2026-12-24T09:56:39.182601+00:00"
-    },
-    {
-      "message_id": "<3ae0c5a3af284b03d1381d71575c97fa826ef8aadcbf5b5b4eb99e474ac824a3@gmail.com>",
-      "sent_at": "2026-12-24T07:06:10.350163+00:00"
     },
     {
       "message_id": "<3e93bf46c9e2d6893c2b590dc44783f7bfc689cc1f8f8618ddd6a8156da47376@gmail.com>",
