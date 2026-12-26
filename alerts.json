@@ -7571,8 +7571,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-26T06:49:57.617127+00:00",
       "news_id": "889af8b3-3da5-4395-9541-978cdd342418",
-      "payload": "{\"NEWSID\": \"889af8b3-3da5-4395-9541-978cdd342418\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_889AF8B3-3DA5-4395-9541-978CDD342418\", \"NEWSSUB\": \"Disclosures under Reg. 10(7) of SEBI (SAST) Regulations, 2011\", \"DT_TM\": \"2026-12-26T12:19:39.83\", \"NEWS_DT\": \"2026-12-26T12:19:39.83\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"889AF8B3_3DA5_4395_9541_978CDD342418_121929.pdf\", \"MORE\": \"The Exchange has received the disclosure under Regulation 10(7) in respect of acquisition under Regulation 10(1)(a)(i)of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Shiv Kumar Garg\", \"HEADLINE\": \"The Exchange has received the disclosure under Regulation 10(7) in respect of acquisition under Regulation 10(1)(a)(i)of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 68, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2026-12-26T12:19:39.83\", \"TimeDiff\": null, \"Fld_Attachsize\": 6698564, \"SUBCATNAME\": \"Disclosures under Reg. 10(7) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Disclosures under Reg. 10(7) of SEBI (SAST) Regulations, 2011\", \"_published\": \"2026-12-26T12:19:39.83\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received the disclosure under Regulation 10(7) in respect of acquisition under Regulation 10(1)(a)(i)of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/889AF8B3_3DA5_4395_9541_978CDD342418_121929.pdf\", \"_id\": \"889af8b3-3da5-4395-9541-978cdd342418\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -12209,6 +12209,10 @@
       "sent_at": "2026-12-24T12:11:44.739118+00:00"
     },
     {
+      "message_id": "<09a134c90bdaceb5a58180ddb5f87c6ed1a07d28faee0b2e761222c015de2d7c@gmail.com>",
+      "sent_at": "2026-12-26T06:50:11.115482+00:00"
+    },
+    {
       "message_id": "<0e2f2dec20d586bd63fc30c96c5a8caff1cddb2606ed966f7817e357a7138bac@gmail.com>",
       "sent_at": "2026-12-25T06:48:09.141136+00:00"
     },
@@ -12241,10 +12245,6 @@
       "sent_at": "2026-12-24T13:27:01.369947+00:00"
     },
     {
-      "message_id": "<7080a71efe881c6e34e7ce38b5d4d6fd178c838236b5ab41cc7167ed00af8e34@gmail.com>",
-      "sent_at": "2026-12-24T06:46:20.553990+00:00"
-    },
-    {
       "message_id": "<97e4c29506bae1b4ecfe0b3de8e3c83c9dfa0a6bcc17a496ed307609058f73c4@gmail.com>",
       "sent_at": "2026-12-25T10:28:32.829254+00:00"
     },
@@ -12271,10 +12271,6 @@
     {
       "message_id": "<c84d5fcfba2f66881c86824b917b18b77540bfb14e25e7518573c0fa5ecb0e47@gmail.com>",
       "sent_at": "2026-12-26T05:25:11.288369+00:00"
-    },
-    {
-      "message_id": "<d2bd4d6836578a32ca230d0b978c368bc2352a6dbdfb86795fa7aa9ad0bf8a94@gmail.com>",
-      "sent_at": "2026-12-24T05:46:24.989550+00:00"
     }
   ],
   "metadata": [
