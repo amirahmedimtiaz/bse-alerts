@@ -11960,8 +11960,8 @@
       "company_key": "NSE:VMARCIND",
       "discovered_at": "2026-12-26T05:24:55.779215+00:00",
       "news_id": "106898651",
-      "payload": "{\"symbol\": \"VMARCIND\", \"desc\": \"Trading Window\", \"dt\": \"26-Dec-2026 10:50:33\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/Ranjan_26122026105024_VIL.pdf\", \"sm_name\": \"V Marc India Limited\", \"sm_isin\": null, \"an_dt\": \"26-Dec-2026 10:50:33\", \"sort_date\": \"2026-12-26 10:50:33\", \"seq_id\": \"106898651\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"V Marc India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"26-Dec-2026 10:50:34\", \"difference\": \"00:00:01\", \"fileSize\": \"358.34 KB\", \"attFileSize\": \"358.34 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/Ranjan_26122026105024_VIL.mp3\", \"voiceSummary\": \"V-MARC India Limited intimates the closure of the trading window for its Promoters, Directors, Key Managerial Persons, Designated Persons, and their immediate relatives. The closure is effective from January 01, 2027, under SEBI Prohibition of Insider Trading Regulations, 2015. The window will reopen 48 hours after the declaration of financial results for the quarter ending December 31, 2026. The date for the Board Meeting to consider these results will be intimated separately.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"V-Marc India Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VMARCIND/V-Marc-India-Limited\", \"_subject\": \"Trading Window\", \"_published\": \"2026-12-26 10:50:33\", \"_category\": \"Trading Window\", \"_headline\": \"V Marc India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/Ranjan_26122026105024_VIL.pdf\", \"_id\": \"106898651\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:WHITEFORCE",
@@ -12260,6 +12260,10 @@
     {
       "message_id": "<bd76389a2fa869a5df8e97b414138974873a2e12bed4f6449696f506076099dd@gmail.com>",
       "sent_at": "2026-12-24T13:12:20.594670+00:00"
+    },
+    {
+      "message_id": "<c84d5fcfba2f66881c86824b917b18b77540bfb14e25e7518573c0fa5ecb0e47@gmail.com>",
+      "sent_at": "2026-12-26T05:25:11.288369+00:00"
     },
     {
       "message_id": "<d2bd4d6836578a32ca230d0b978c368bc2352a6dbdfb86795fa7aa9ad0bf8a94@gmail.com>",
