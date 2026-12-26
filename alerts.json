@@ -5009,8 +5009,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-26T09:45:02.762060+00:00",
       "news_id": "9ab5489a-20c0-44b3-bc24-fa617901e6da",
-      "payload": "{\"NEWSID\": \"9ab5489a-20c0-44b3-bc24-fa617901e6da\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_9AB5489A-20C0-44B3-BC24-FA617901E6DA\", \"NEWSSUB\": \"E-Voting Result And Scrutinizer Report Of The Postal Ballot\", \"DT_TM\": \"2026-12-26T15:13:42.757\", \"NEWS_DT\": \"2026-12-26T15:13:42.757\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"c9a51927-86d7-4f2c-bde9-a538e6ccb7fe.pdf\", \"MORE\": \"Pursuant to Regulation 44(3) of SEBI (Listing Obligations and Disclosure Requirements), 2015, results on the business transacted through Postal Ballot Notice dated 28th September 2026, in the prescribed format is enclosed at Annexure -1. The Scrutinizer Report on remote e-voting is also enclosed at Annexure-2.\", \"HEADLINE\": \"Pursuant to Regulation 44(3) of SEBI (Listing Obligations and Disclosure Requirements), 2015, results on the business transacted through Postal Ballot Notice dated 28th September 2026, ....\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-26T15:13:42\", \"DissemDT\": \"2026-12-26T15:13:42.757\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 2494592, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"E-Voting Result And Scrutinizer Report Of The Postal Ballot\", \"_published\": \"2026-12-26T15:13:42.757\", \"_category\": \"AGM/EGM\", \"_headline\": \"Pursuant to Regulation 44(3) of SEBI (Listing Obligations and Disclosure Requirements), 2015, results on the business transacted through Postal Ballot Notice dated 28th September 2026, ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/c9a51927-86d7-4f2c-bde9-a538e6ccb7fe.pdf\", \"_id\": \"9ab5489a-20c0-44b3-bc24-fa617901e6da\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -12247,6 +12247,10 @@
     {
       "message_id": "<0e2f2dec20d586bd63fc30c96c5a8caff1cddb2606ed966f7817e357a7138bac@gmail.com>",
       "sent_at": "2026-12-25T06:48:09.141136+00:00"
+    },
+    {
+      "message_id": "<10f80a3c9a92e904ef1e5b07e69d02ae45ca055f778407dbd99c69409e4822b1@gmail.com>",
+      "sent_at": "2026-12-26T09:45:11.459152+00:00"
     },
     {
       "message_id": "<259445a325e371a3b6437214c62e1c1ddc5a860266882ed241a011b146f45484@gmail.com>",
