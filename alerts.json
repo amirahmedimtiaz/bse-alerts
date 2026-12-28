@@ -4288,8 +4288,8 @@
       "company_key": "542652",
       "discovered_at": "2026-12-28T10:48:48.581389+00:00",
       "news_id": "2abd675f-159a-47d8-8871-e3f5709d1c90",
-      "payload": "{\"NEWSID\": \"2abd675f-159a-47d8-8871-e3f5709d1c90\", \"SCRIP_CD\": 542652, \"XML_NAME\": \"ANN_542652_2ABD675F-159A-47D8-8871-E3F5709D1C90\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-28T16:14:07.467\", \"NEWS_DT\": \"2026-12-28T16:14:07.467\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"4bb728e6-be38-4a1e-8749-c4b540909cef.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of closure of Trading Window pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/polycab-india-ltd/polycab/542652/\", \"SLONGNAME\": \"Polycab India Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-28T16:14:07\", \"DissemDT\": \"2026-12-28T16:14:07.467\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 259915, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Polycab India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/polycab-india-ltd/polycab/542652/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-28T16:14:07.467\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation of closure of Trading Window pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/4bb728e6-be38-4a1e-8749-c4b540909cef.pdf\", \"_id\": \"2abd675f-159a-47d8-8871-e3f5709d1c90\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "542652",
@@ -12278,10 +12278,6 @@
   ],
   "deliveries": [
     {
-      "message_id": "<10f80a3c9a92e904ef1e5b07e69d02ae45ca055f778407dbd99c69409e4822b1@gmail.com>",
-      "sent_at": "2026-12-26T09:45:11.459152+00:00"
-    },
-    {
       "message_id": "<116c744c2ea70d1e4fb3c65850e0f9ea07ad54191930b5e4058c660b1753312d@gmail.com>",
       "sent_at": "2026-12-28T07:19:08.254300+00:00"
     },
@@ -12298,16 +12294,16 @@
       "sent_at": "2026-12-28T06:18:49.181468+00:00"
     },
     {
+      "message_id": "<9fa1c3bfff5d27dd82b15a132fac7cc2e4842ce37608ae102439d497e7398228@gmail.com>",
+      "sent_at": "2026-12-28T10:49:08.880637+00:00"
+    },
+    {
       "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
       "sent_at": "2026-12-28T04:53:49.581173+00:00"
     },
     {
       "message_id": "<cc5e35a9ca1c9c084bb1df8c34d34d619e400ee7ede74cacd2b32a3ba789b777@gmail.com>",
       "sent_at": "2026-12-28T08:34:09.043288+00:00"
-    },
-    {
-      "message_id": "<d8e6c0d6df7c382807b42dd4ad3d19c254fe8d86409f4f72f73a9f8f4d6a92fc@gmail.com>",
-      "sent_at": "2026-12-26T09:40:11.101506+00:00"
     }
   ],
   "metadata": [
