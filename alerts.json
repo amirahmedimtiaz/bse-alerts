@@ -8558,8 +8558,8 @@
       "company_key": "544851",
       "discovered_at": "2026-12-28T06:18:42.061870+00:00",
       "news_id": "bb51908d-e5d6-4c17-8796-cdfb4ec228c7",
-      "payload": "{\"NEWSID\": \"bb51908d-e5d6-4c17-8796-cdfb4ec228c7\", \"SCRIP_CD\": 544851, \"XML_NAME\": \"ANN_544851_BB51908D-E5D6-4C17-8796-CDFB4EC228C7\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-28T11:47:42.723\", \"NEWS_DT\": \"2026-12-28T11:47:42.723\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"04cbeaac-5d86-4c38-9999-c488e8e5cb17.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Closure of trading window\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/mv-electrosystems-ltd/mvelectro/544851/\", \"SLONGNAME\": \"MV Electrosystems Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-28T11:47:42\", \"DissemDT\": \"2026-12-28T11:47:42.723\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 647669, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"MV Electrosystems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/mv-electrosystems-ltd/mvelectro/544851/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-28T11:47:42.723\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Closure of trading window\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/04cbeaac-5d86-4c38-9999-c488e8e5cb17.pdf\", \"_id\": \"bb51908d-e5d6-4c17-8796-cdfb4ec228c7\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544851",
@@ -12268,6 +12268,10 @@
     {
       "message_id": "<296f57735efbedcddbf58ed2355f26d6153135892f854b400e2ef73386f032b1@gmail.com>",
       "sent_at": "2026-12-28T05:28:49.051834+00:00"
+    },
+    {
+      "message_id": "<91393d92e146bbabd337a64e1ddb12e049e76434b21a6ad8a163e1ea8d545930@gmail.com>",
+      "sent_at": "2026-12-28T06:18:49.181468+00:00"
     },
     {
       "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
