@@ -5380,8 +5380,8 @@
       "company_key": "543981",
       "discovered_at": "2026-12-28T17:29:34.170681+00:00",
       "news_id": "f33b51be-cb7f-4190-b0db-b48bc05d3ed9",
-      "payload": "{\"NEWSID\": \"f33b51be-cb7f-4190-b0db-b48bc05d3ed9\", \"SCRIP_CD\": 543981, \"XML_NAME\": \"ANN_543981_F33B51BE-CB7F-4190-B0DB-B48BC05D3ED9\", \"NEWSSUB\": \"Announcement Under Regulation 30 - Update\", \"DT_TM\": \"2026-12-28T22:56:14.35\", \"NEWS_DT\": \"2026-12-28T22:56:14.35\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"b41d2d47-aac2-486b-831e-c70bb7803c56.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Enclosed herewith update in relation to the appeals filed by the Company before the GST appellate authority.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/r-r-kabel-ltd/rrkabel/543981/\", \"SLONGNAME\": \"R R Kabel Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-28T22:56:14\", \"DissemDT\": \"2026-12-28T22:56:14.35\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 387121, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"R R Kabel Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/r-r-kabel-ltd/rrkabel/543981/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 - Update\", \"_published\": \"2026-12-28T22:56:14.35\", \"_category\": \"Company Update\", \"_headline\": \"Enclosed herewith update in relation to the appeals filed by the Company before the GST appellate authority.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/b41d2d47-aac2-486b-831e-c70bb7803c56.pdf\", \"_id\": \"f33b51be-cb7f-4190-b0db-b48bc05d3ed9\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543981",
@@ -12333,6 +12333,10 @@
     {
       "message_id": "<cc5e35a9ca1c9c084bb1df8c34d34d619e400ee7ede74cacd2b32a3ba789b777@gmail.com>",
       "sent_at": "2026-12-28T08:34:09.043288+00:00"
+    },
+    {
+      "message_id": "<dd5460125c159a4f30a06b5d5893553fd7402031d94f0ed5afb846c827c72064@gmail.com>",
+      "sent_at": "2026-12-28T17:29:57.207666+00:00"
     }
   ],
   "metadata": [
