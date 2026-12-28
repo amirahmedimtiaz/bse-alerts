@@ -144,8 +144,8 @@
       "company_key": "500144",
       "discovered_at": "2026-12-28T04:53:33.826764+00:00",
       "news_id": "779f29da-2926-434f-ad72-dd6d5b431f3e",
-      "payload": "{\"NEWSID\": \"779f29da-2926-434f-ad72-dd6d5b431f3e\", \"SCRIP_CD\": 500144, \"XML_NAME\": \"ANN_500144_779F29DA-2926-434F-AD72-DD6D5B431F3E\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-28T10:19:19.06\", \"NEWS_DT\": \"2026-12-28T10:19:19.06\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"bb1f22bf-3898-4c2b-9a59-7da22acc6171.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Trading Window Closure\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/finolex-cables-ltd/fincables/500144/\", \"SLONGNAME\": \"Finolex Cables Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-28T10:19:19\", \"DissemDT\": \"2026-12-28T10:19:19.06\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 713017, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Finolex Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/finolex-cables-ltd/fincables/500144/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-28T10:19:19.06\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation of Trading Window Closure\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/bb1f22bf-3898-4c2b-9a59-7da22acc6171.pdf\", \"_id\": \"779f29da-2926-434f-ad72-dd6d5b431f3e\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500144",
@@ -12236,24 +12236,12 @@
   ],
   "deliveries": [
     {
-      "message_id": "<0668fe252e51ee91218365adcca78e6a9c69e78a616ed794c79b88adfcfb3dd7@gmail.com>",
-      "sent_at": "2026-12-24T10:56:41.087791+00:00"
-    },
-    {
-      "message_id": "<082a55be826a7c21499824a90f71a76bc2b52a25ad88542e3520951f43525a0c@gmail.com>",
-      "sent_at": "2026-12-24T12:11:44.739118+00:00"
-    },
-    {
       "message_id": "<09a134c90bdaceb5a58180ddb5f87c6ed1a07d28faee0b2e761222c015de2d7c@gmail.com>",
       "sent_at": "2026-12-26T06:50:11.115482+00:00"
     },
     {
       "message_id": "<0d497d6fe55d619367103d022d1e5653f8b11b458c2a3ed4faa2603ee61ebf00@gmail.com>",
       "sent_at": "2026-12-26T07:10:11.345069+00:00"
-    },
-    {
-      "message_id": "<0e2f2dec20d586bd63fc30c96c5a8caff1cddb2606ed966f7817e357a7138bac@gmail.com>",
-      "sent_at": "2026-12-25T06:48:09.141136+00:00"
     },
     {
       "message_id": "<10f80a3c9a92e904ef1e5b07e69d02ae45ca055f778407dbd99c69409e4822b1@gmail.com>",
@@ -12264,48 +12252,8 @@
       "sent_at": "2026-12-26T07:05:11.247923+00:00"
     },
     {
-      "message_id": "<275af567fb3e32fb8d91c40202cde25dbfce03be281713e9589917e21be4f14d@gmail.com>",
-      "sent_at": "2026-12-25T07:13:09.032478+00:00"
-    },
-    {
-      "message_id": "<37b0cd60379144346ce221729a7167071e208392c165e4a8ad8875c13fa85d69@gmail.com>",
-      "sent_at": "2026-12-24T09:56:39.182601+00:00"
-    },
-    {
-      "message_id": "<3e93bf46c9e2d6893c2b590dc44783f7bfc689cc1f8f8618ddd6a8156da47376@gmail.com>",
-      "sent_at": "2026-12-25T13:08:33.085155+00:00"
-    },
-    {
-      "message_id": "<56d9025b37eee1758f3d9514d1ee1a56cfcefb15ac46f32ce08c5ffddb0b6269@gmail.com>",
-      "sent_at": "2026-12-25T09:53:32.187638+00:00"
-    },
-    {
-      "message_id": "<6a26fdae1a4541872c7515a6e1333d727ffd6c4c4cfba7c74bab368c01f31608@gmail.com>",
-      "sent_at": "2026-12-24T13:27:01.369947+00:00"
-    },
-    {
-      "message_id": "<97e4c29506bae1b4ecfe0b3de8e3c83c9dfa0a6bcc17a496ed307609058f73c4@gmail.com>",
-      "sent_at": "2026-12-25T10:28:32.829254+00:00"
-    },
-    {
-      "message_id": "<99524c641b3d865966118bd954da49bf870de306c35af46fa85b40437de4e495@gmail.com>",
-      "sent_at": "2026-12-24T09:46:47.363667+00:00"
-    },
-    {
-      "message_id": "<9e2ba192388f025775183776847eb478eb768490003086593e3146a673640efc@gmail.com>",
-      "sent_at": "2026-12-24T10:11:56.115842+00:00"
-    },
-    {
-      "message_id": "<bb66452018b55e3aaa5fbcb526fe9722efc1bbea211f1e9663ac8a9c61853fec@gmail.com>",
-      "sent_at": "2026-12-25T09:23:32.381235+00:00"
-    },
-    {
-      "message_id": "<bc108f45f8d076921cd2fad2cbd316ad4c782eec4a67d2a24b01461d60850af6@gmail.com>",
-      "sent_at": "2026-12-25T05:38:09.063048+00:00"
-    },
-    {
-      "message_id": "<bd76389a2fa869a5df8e97b414138974873a2e12bed4f6449696f506076099dd@gmail.com>",
-      "sent_at": "2026-12-24T13:12:20.594670+00:00"
+      "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
+      "sent_at": "2026-12-28T04:53:49.581173+00:00"
     },
     {
       "message_id": "<c84d5fcfba2f66881c86824b917b18b77540bfb14e25e7518573c0fa5ecb0e47@gmail.com>",
