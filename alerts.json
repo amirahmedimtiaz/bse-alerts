@@ -2300,8 +2300,8 @@
       "company_key": "530555",
       "discovered_at": "2026-12-28T08:33:54.443059+00:00",
       "news_id": "68cc3cc3-4f88-4ceb-9120-a648f0ecf334",
-      "payload": "{\"NEWSID\": \"68cc3cc3-4f88-4ceb-9120-a648f0ecf334\", \"SCRIP_CD\": 530555, \"XML_NAME\": \"ANN_530555_68CC3CC3-4F88-4CEB-9120-A648F0ECF334\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-28T14:01:23.487\", \"NEWS_DT\": \"2026-12-28T14:01:23.487\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"3e358075-2d18-402d-9121-26874581f5b6.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Notice for Closure of Trading Window\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/paramount-communications-ltd/paracables/530555/\", \"SLONGNAME\": \"Paramount Communications Ltd-$\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-28T14:01:23\", \"DissemDT\": \"2026-12-28T14:01:23.487\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 349133, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Paramount Communications Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/paramount-communications-ltd/paracables/530555/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-28T14:01:23.487\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Notice for Closure of Trading Window\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/3e358075-2d18-402d-9121-26874581f5b6.pdf\", \"_id\": \"68cc3cc3-4f88-4ceb-9120-a648f0ecf334\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "530555",
@@ -12282,6 +12282,10 @@
     {
       "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
       "sent_at": "2026-12-28T04:53:49.581173+00:00"
+    },
+    {
+      "message_id": "<cc5e35a9ca1c9c084bb1df8c34d34d619e400ee7ede74cacd2b32a3ba789b777@gmail.com>",
+      "sent_at": "2026-12-28T08:34:09.043288+00:00"
     },
     {
       "message_id": "<d8e6c0d6df7c382807b42dd4ad3d19c254fe8d86409f4f72f73a9f8f4d6a92fc@gmail.com>",
