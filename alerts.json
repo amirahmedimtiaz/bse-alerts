@@ -536,8 +536,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-28T08:49:02.606814+00:00",
       "news_id": "e731ba63-17ef-437a-b8c7-e85b9b5bcb74",
-      "payload": "{\"NEWSID\": \"e731ba63-17ef-437a-b8c7-e85b9b5bcb74\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_E731BA63-17EF-437A-B8C7-E85B9B5BCB74\", \"NEWSSUB\": \"Shareholder Meeting / Postal Ballot-Notice of Postal Ballot\", \"DT_TM\": \"2026-12-28T14:17:53.097\", \"NEWS_DT\": \"2026-12-28T14:17:53.097\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"a47ce1f4-93f3-42fe-9ebb-87d6891ee907.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Notice of Postal Ballot\", \"CATEGORYNAME\": \"AGM/EGM\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 34, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-28T14:17:53\", \"DissemDT\": \"2026-12-28T14:17:53.097\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 396067, \"SUBCATNAME\": \"Postal Ballot\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Shareholder Meeting / Postal Ballot-Notice of Postal Ballot\", \"_published\": \"2026-12-28T14:17:53.097\", \"_category\": \"AGM/EGM\", \"_headline\": \"Notice of Postal Ballot\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/a47ce1f4-93f3-42fe-9ebb-87d6891ee907.pdf\", \"_id\": \"e731ba63-17ef-437a-b8c7-e85b9b5bcb74\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -12281,6 +12281,10 @@
     {
       "message_id": "<296f57735efbedcddbf58ed2355f26d6153135892f854b400e2ef73386f032b1@gmail.com>",
       "sent_at": "2026-12-28T05:28:49.051834+00:00"
+    },
+    {
+      "message_id": "<524a8f2f0b54e1569d1717f02824802703ba42e061b91229efc3cf7fd2a64b4e@gmail.com>",
+      "sent_at": "2026-12-28T08:49:08.526101+00:00"
     },
     {
       "message_id": "<91393d92e146bbabd337a64e1ddb12e049e76434b21a6ad8a163e1ea8d545930@gmail.com>",
