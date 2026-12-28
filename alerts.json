@@ -8628,8 +8628,8 @@
       "company_key": "544862",
       "discovered_at": "2026-12-28T05:28:36.322214+00:00",
       "news_id": "2e737c83-f11d-4a1a-8a96-c9fc1f51faee",
-      "payload": "{\"NEWSID\": \"2e737c83-f11d-4a1a-8a96-c9fc1f51faee\", \"SCRIP_CD\": 544862, \"XML_NAME\": \"ANN_544862_2E737C83-F11D-4A1A-8A96-C9FC1F51FAEE\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-28T10:56:49.56\", \"NEWS_DT\": \"2026-12-28T10:56:49.56\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"307b629b-38d0-4e47-afac-c60e4f4f85df.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Closure of Trading Window for declaration of Standalone & Consolidated Unaudited Financial Results for the Quarter & Nine months ended December 31, 2026\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/solex-energy-ltd/solex/544862/\", \"SLONGNAME\": \"Solex Energy Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-28T10:56:49\", \"DissemDT\": \"2026-12-28T10:56:49.56\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 266763, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Solex Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/solex-energy-ltd/solex/544862/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-28T10:56:49.56\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation of Closure of Trading Window for declaration of Standalone & Consolidated Unaudited Financial Results for the Quarter & Nine months ended December 31, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/307b629b-38d0-4e47-afac-c60e4f4f85df.pdf\", \"_id\": \"2e737c83-f11d-4a1a-8a96-c9fc1f51faee\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544862",
@@ -12259,12 +12259,12 @@
       "sent_at": "2026-12-26T07:05:11.247923+00:00"
     },
     {
-      "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
-      "sent_at": "2026-12-28T04:53:49.581173+00:00"
+      "message_id": "<296f57735efbedcddbf58ed2355f26d6153135892f854b400e2ef73386f032b1@gmail.com>",
+      "sent_at": "2026-12-28T05:28:49.051834+00:00"
     },
     {
-      "message_id": "<c84d5fcfba2f66881c86824b917b18b77540bfb14e25e7518573c0fa5ecb0e47@gmail.com>",
-      "sent_at": "2026-12-26T05:25:11.288369+00:00"
+      "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
+      "sent_at": "2026-12-28T04:53:49.581173+00:00"
     },
     {
       "message_id": "<d8e6c0d6df7c382807b42dd4ad3d19c254fe8d86409f4f72f73a9f8f4d6a92fc@gmail.com>",
