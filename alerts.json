@@ -10371,8 +10371,8 @@
       "company_key": "NSE:BHADORA",
       "discovered_at": "2026-12-29T17:11:25.845089+00:00",
       "news_id": "106903145",
-      "payload": "{\"symbol\": \"BHADORA\", \"desc\": \"Trading Window\", \"dt\": \"29-Dec-2026 22:38:09\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/BHADORA_29122026223752_Trading_window_dec_2026.pdf\", \"sm_name\": \"Bhadora Industries Limited\", \"sm_isin\": null, \"an_dt\": \"29-Dec-2026 22:38:09\", \"sort_date\": \"2026-12-29 22:38:09\", \"seq_id\": \"106903145\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Bhadora Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"29-Dec-2026 22:38:10\", \"difference\": \"00:00:01\", \"fileSize\": \"1001.12 KB\", \"attFileSize\": \"1001.12 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/BHADORA_29122026223752_Trading_window_dec_2026.mp3\", \"voiceSummary\": \"Bhadora Industries Limited informs the National Stock Exchange that the closure of the trading window for designated persons is not applicable. This decision follows the clarification under SEBI Prohibition of Insider Trading Regulations 2015. As the company is listed on the NSE Emerge platform, it is governed by SEBI LODR Regulations 2015. These regulations require listed entities on the SME Exchange to submit financial results on a half-yearly basis. Consequently, the company is not required to file financial results for the quarter ended 31st December 2026. Since the quarterly result filing is not mandatory, the associated trading window closure requirement does not apply. The company requests the exchange to take this information on record. The communication was signed by Archana Khare, Company Secretary and Compliance Officer.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Bhadora Industries Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/BHADORA/Bhadora-Industries-Limited\", \"_subject\": \"Trading Window\", \"_published\": \"2026-12-29 22:38:09\", \"_category\": \"Trading Window\", \"_headline\": \"Bhadora Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/BHADORA_29122026223752_Trading_window_dec_2026.pdf\", \"_id\": \"106903145\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:BIOPOL",
@@ -12598,6 +12598,10 @@
     {
       "message_id": "<296f57735efbedcddbf58ed2355f26d6153135892f854b400e2ef73386f032b1@gmail.com>",
       "sent_at": "2026-12-28T05:28:49.051834+00:00"
+    },
+    {
+      "message_id": "<2f7d9e8c7cccc1444b47c176ebcc4dd8c4c3823f17560e588eeb9a478954b678@gmail.com>",
+      "sent_at": "2026-12-29T17:11:40.546316+00:00"
     },
     {
       "message_id": "<37b8bac320363fec9aa7968b648ec5b3429d3dfd3b9c238dc5b162bc1005c99b@gmail.com>",
