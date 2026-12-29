@@ -8019,8 +8019,8 @@
       "company_key": "544793",
       "discovered_at": "2026-12-29T11:10:58.924682+00:00",
       "news_id": "2e1fa378-cbf1-4d20-a5f4-c4f7c310cfe8",
-      "payload": "{\"NEWSID\": \"2e1fa378-cbf1-4d20-a5f4-c4f7c310cfe8\", \"SCRIP_CD\": 544793, \"XML_NAME\": \"ANN_544793_2E1FA378-CBF1-4D20-A5F4-C4F7C310CFE8\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-29T16:38:50.74\", \"NEWS_DT\": \"2026-12-29T16:38:50.74\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"fd245440-e9d5-4773-acc3-ab0147c84aeb.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation for Closure of Trading Window_Q3FY27\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/\", \"SLONGNAME\": \"Susan Electricals India Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T16:38:50\", \"DissemDT\": \"2026-12-29T16:38:50.74\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 309414, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Susan Electricals India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/susan-electricals-india-ltd/susan/544793/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-29T16:38:50.74\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation for Closure of Trading Window_Q3FY27\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd245440-e9d5-4773-acc3-ab0147c84aeb.pdf\", \"_id\": \"2e1fa378-cbf1-4d20-a5f4-c4f7c310cfe8\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544793",
@@ -12551,6 +12551,10 @@
     {
       "message_id": "<b117ae21f39955415b04aa3a91be1cfcdae8b2eae3fd0346e8ce350114fa6aff@gmail.com>",
       "sent_at": "2026-12-29T03:26:00.187484+00:00"
+    },
+    {
+      "message_id": "<b759a270e27a03dfe93149165bb5bf89261d2bfe397a0e9d93e8777c3adf8e04@gmail.com>",
+      "sent_at": "2026-12-29T11:11:21.024267+00:00"
     },
     {
       "message_id": "<cc5e35a9ca1c9c084bb1df8c34d34d619e400ee7ede74cacd2b32a3ba789b777@gmail.com>",
