@@ -7837,8 +7837,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-29T10:31:03.435327+00:00",
       "news_id": "ffeb182c-a2c5-4512-9b57-a8f3e19c0e83",
-      "payload": "{\"NEWSID\": \"ffeb182c-a2c5-4512-9b57-a8f3e19c0e83\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_FFEB182C-A2C5-4512-9B57-A8F3E19C0E83\", \"NEWSSUB\": \"Announcement Under Regulation 30 Of SEBI (LODR) Regulations, 2015\", \"DT_TM\": \"2026-12-29T15:56:32.297\", \"NEWS_DT\": \"2026-12-29T15:56:32.297\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"c65e0572-c30c-435a-b8ff-d5d299430f95.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange about Commissioning of 2 GWh Lithium-ion Battery Manufacturing Division of the Company at Ratlam Plant, Madhya Pradesh.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T15:56:32\", \"DissemDT\": \"2026-12-29T15:56:32.297\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 556809, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Announcement Under Regulation 30 Of SEBI (LODR) Regulations, 2015\", \"_published\": \"2026-12-29T15:56:32.297\", \"_category\": \"Company Update\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange about Commissioning of 2 GWh Lithium-ion Battery Manufacturing Division of the Company at Ratlam Plant, Madhya Pradesh.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/c65e0572-c30c-435a-b8ff-d5d299430f95.pdf\", \"_id\": \"ffeb182c-a2c5-4512-9b57-a8f3e19c0e83\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544641",
@@ -12541,6 +12541,10 @@
     {
       "message_id": "<dd5460125c159a4f30a06b5d5893553fd7402031d94f0ed5afb846c827c72064@gmail.com>",
       "sent_at": "2026-12-28T17:29:57.207666+00:00"
+    },
+    {
+      "message_id": "<e8395b483575676b493206db7468ec73fbc965abccdd8f7082ee2d8dcf3502d8@gmail.com>",
+      "sent_at": "2026-12-29T10:31:16.091323+00:00"
     },
     {
       "message_id": "<ff837530ebf8c52346c32468ae577236a774d372cd1e66b90b0b36ee4a788c26@gmail.com>",
