@@ -3077,8 +3077,8 @@
       "company_key": "532374",
       "discovered_at": "2026-12-29T10:26:02.756428+00:00",
       "news_id": "ab87fced-aa7d-4496-ab52-aa4ffb9f8c95",
-      "payload": "{\"NEWSID\": \"ab87fced-aa7d-4496-ab52-aa4ffb9f8c95\", \"SCRIP_CD\": 532374, \"XML_NAME\": \"ANN_532374_AB87FCED-AA7D-4496-AB52-AA4FFB9F8C95\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-29T15:53:20.643\", \"NEWS_DT\": \"2026-12-29T15:53:20.643\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"fce1ab03-0934-4fce-9e20-58169e90b7d4.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation regarding Closure of Trading Window\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/sterlite-technologies-ltd/stltech/532374/\", \"SLONGNAME\": \"Sterlite Technologies Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T15:53:20\", \"DissemDT\": \"2026-12-29T15:53:20.643\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 320095, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Sterlite Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/sterlite-technologies-ltd/stltech/532374/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-29T15:53:20.643\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation regarding Closure of Trading Window\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/fce1ab03-0934-4fce-9e20-58169e90b7d4.pdf\", \"_id\": \"ab87fced-aa7d-4496-ab52-aa4ffb9f8c95\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532374",
@@ -12534,6 +12534,10 @@
     {
       "message_id": "<dd5460125c159a4f30a06b5d5893553fd7402031d94f0ed5afb846c827c72064@gmail.com>",
       "sent_at": "2026-12-28T17:29:57.207666+00:00"
+    },
+    {
+      "message_id": "<ff837530ebf8c52346c32468ae577236a774d372cd1e66b90b0b36ee4a788c26@gmail.com>",
+      "sent_at": "2026-12-29T10:26:17.309521+00:00"
     }
   ],
   "metadata": [
