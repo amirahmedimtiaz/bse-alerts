@@ -305,8 +305,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-29T07:30:46.802939+00:00",
       "news_id": "1b8509c3-7c58-4a2c-b960-0b2ce315d10d",
-      "payload": "{\"NEWSID\": \"1b8509c3-7c58-4a2c-b960-0b2ce315d10d\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_1B8509C3-7C58-4A2C-B960-0B2CE315D10D\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-29T12:59:39.38\", \"NEWS_DT\": \"2026-12-29T12:59:39.38\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"13314170-ad1d-49b7-ac00-d47b121342f1.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Announcement under Regulation 30 (LODR)- Newspaper Publication\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T12:59:39\", \"DissemDT\": \"2026-12-29T12:59:39.38\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 5480485, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-29T12:59:39.38\", \"_category\": \"Company Update\", \"_headline\": \"Announcement under Regulation 30 (LODR)- Newspaper Publication\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/13314170-ad1d-49b7-ac00-d47b121342f1.pdf\", \"_id\": \"1b8509c3-7c58-4a2c-b960-0b2ce315d10d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -12406,6 +12406,10 @@
     {
       "message_id": "<91393d92e146bbabd337a64e1ddb12e049e76434b21a6ad8a163e1ea8d545930@gmail.com>",
       "sent_at": "2026-12-28T06:18:49.181468+00:00"
+    },
+    {
+      "message_id": "<9146fc52167720561e332ad5aebc04961a82308d99b4aee056c8b01812eaf791@gmail.com>",
+      "sent_at": "2026-12-29T07:31:07.638865+00:00"
     },
     {
       "message_id": "<95ebe8775a4d8bb94c0dd08b5e41359187e7f4b3c4bf571bd55e0184f9dddfab@gmail.com>",
