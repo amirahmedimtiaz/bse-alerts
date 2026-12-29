@@ -3532,8 +3532,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-29T07:25:40.071489+00:00",
       "news_id": "5ac0867c-d234-4b2a-a59d-a5a66ad04e6c",
-      "payload": "{\"NEWSID\": \"5ac0867c-d234-4b2a-a59d-a5a66ad04e6c\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_5AC0867C-D234-4B2A-A59D-A5A66AD04E6C\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"DT_TM\": \"2026-12-29T12:51:49.893\", \"NEWS_DT\": \"2026-12-29T12:51:49.893\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"6d7e3f90-e72d-4a81-86d2-0055ef4ac70d.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith ESG Rating\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 46, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T12:51:49\", \"DissemDT\": \"2026-12-29T12:51:49.893\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 625126, \"SUBCATNAME\": \"Credit Rating\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Credit Rating\", \"_published\": \"2026-12-29T12:51:49.893\", \"_category\": \"Company Update\", \"_headline\": \"Please find attached herewith ESG Rating\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/6d7e3f90-e72d-4a81-86d2-0055ef4ac70d.pdf\", \"_id\": \"5ac0867c-d234-4b2a-a59d-a5a66ad04e6c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -12399,6 +12399,10 @@
     {
       "message_id": "<91393d92e146bbabd337a64e1ddb12e049e76434b21a6ad8a163e1ea8d545930@gmail.com>",
       "sent_at": "2026-12-28T06:18:49.181468+00:00"
+    },
+    {
+      "message_id": "<95ebe8775a4d8bb94c0dd08b5e41359187e7f4b3c4bf571bd55e0184f9dddfab@gmail.com>",
+      "sent_at": "2026-12-29T07:26:07.787949+00:00"
     },
     {
       "message_id": "<9fa1c3bfff5d27dd82b15a132fac7cc2e4842ce37608ae102439d497e7398228@gmail.com>",
