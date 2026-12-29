@@ -6920,8 +6920,8 @@
       "company_key": "544524",
       "discovered_at": "2026-12-29T08:21:00.507266+00:00",
       "news_id": "2ca4f7b5-6021-44fe-9d98-c8e4018d049f",
-      "payload": "{\"NEWSID\": \"2ca4f7b5-6021-44fe-9d98-c8e4018d049f\", \"SCRIP_CD\": 544524, \"XML_NAME\": \"ANN_544524_2CA4F7B5-6021-44FE-9D98-C8E4018D049F\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"DT_TM\": \"2026-12-29T13:50:04.007\", \"NEWS_DT\": \"2026-12-29T13:50:04.007\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"8840216f-dc0e-4cdc-b409-1719acdae5d6.pdf\", \"MORE\": \"\", \"HEADLINE\": \"BSE Intimation under Regulation 30 of SEBI LODR Regulations 2015 regarding receipt of order.\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/\", \"SLONGNAME\": \"JD Cables Ltd\", \"AGENDA_ID\": null, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T13:50:03\", \"DissemDT\": \"2026-12-29T13:50:04.007\", \"TimeDiff\": \"00:00:01\", \"Fld_Attachsize\": 612691, \"SUBCATNAME\": null, \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"JD Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/jd-cables-ltd/jdcables/544524/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)\", \"_published\": \"2026-12-29T13:50:04.007\", \"_category\": \"Others\", \"_headline\": \"BSE Intimation under Regulation 30 of SEBI LODR Regulations 2015 regarding receipt of order.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/8840216f-dc0e-4cdc-b409-1719acdae5d6.pdf\", \"_id\": \"2ca4f7b5-6021-44fe-9d98-c8e4018d049f\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544524",
@@ -12480,6 +12480,10 @@
     {
       "message_id": "<73172e90989064b6580084eabdcbcb508f1f9a79c5ee17fae19b405da9e1d5e6@gmail.com>",
       "sent_at": "2026-12-28T11:29:08.591191+00:00"
+    },
+    {
+      "message_id": "<83678c58d9cdf338d493affae2536ce35de7688d9501f9b96abb3c35cf7b4f12@gmail.com>",
+      "sent_at": "2026-12-29T08:21:27.451145+00:00"
     },
     {
       "message_id": "<91393d92e146bbabd337a64e1ddb12e049e76434b21a6ad8a163e1ea8d545930@gmail.com>",
