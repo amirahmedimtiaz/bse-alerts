@@ -6094,8 +6094,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-29T14:41:29.912864+00:00",
       "news_id": "985db8ea-ed00-44bd-896b-d0b5cbd4cc15",
-      "payload": "{\"NEWSID\": \"985db8ea-ed00-44bd-896b-d0b5cbd4cc15\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_985DB8EA-ED00-44BD-896B-D0B5CBD4CC15\", \"NEWSSUB\": \"Board Meeting Outcome for Outcome Of The Board Meeting.\", \"DT_TM\": \"2026-12-29T20:11:03.84\", \"NEWS_DT\": \"2026-12-29T20:11:03.84\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"927b79bc-ac5d-4d7b-ac34-d9b5585eaeb2.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Outcome of the Board Meeting.\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 223, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T20:11:02\", \"DissemDT\": \"2026-12-29T20:11:03.84\", \"TimeDiff\": \"00:00:01\", \"Fld_Attachsize\": 561546, \"SUBCATNAME\": \"Outcome without intimation\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Board Meeting Outcome for Outcome Of The Board Meeting.\", \"_published\": \"2026-12-29T20:11:03.84\", \"_category\": \"Others\", \"_headline\": \"Outcome of the Board Meeting.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/927b79bc-ac5d-4d7b-ac34-d9b5585eaeb2.pdf\", \"_id\": \"985db8ea-ed00-44bd-896b-d0b5cbd4cc15\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -12642,6 +12642,10 @@
     {
       "message_id": "<b759a270e27a03dfe93149165bb5bf89261d2bfe397a0e9d93e8777c3adf8e04@gmail.com>",
       "sent_at": "2026-12-29T11:11:21.024267+00:00"
+    },
+    {
+      "message_id": "<c950bfa1eae142aca457d94f2937ca77b9a9ad84a304d411ad48ac6313b8a932@gmail.com>",
+      "sent_at": "2026-12-29T14:41:50.211677+00:00"
     },
     {
       "message_id": "<cc5e35a9ca1c9c084bb1df8c34d34d619e400ee7ede74cacd2b32a3ba789b777@gmail.com>",
