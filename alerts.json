@@ -4092,8 +4092,8 @@
       "company_key": "540795",
       "discovered_at": "2026-12-29T11:50:53.138204+00:00",
       "news_id": "433c50ef-db0a-43c2-90fc-1f6a6947192c",
-      "payload": "{\"NEWSID\": \"433c50ef-db0a-43c2-90fc-1f6a6947192c\", \"SCRIP_CD\": 540795, \"XML_NAME\": \"ANN_540795_433C50EF-DB0A-43C2-90FC-1F6A6947192C\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-29T17:16:12.113\", \"NEWS_DT\": \"2026-12-29T17:16:12.113\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"5123a263-77ef-4e88-8215-251685edec66.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation for Closure of Trading Window\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/dynamic-cables-ltd/dycl/540795/\", \"SLONGNAME\": \"Dynamic Cables Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T17:16:12\", \"DissemDT\": \"2026-12-29T17:16:12.113\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 339497, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Dynamic Cables Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/dynamic-cables-ltd/dycl/540795/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-29T17:16:12.113\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation for Closure of Trading Window\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/5123a263-77ef-4e88-8215-251685edec66.pdf\", \"_id\": \"433c50ef-db0a-43c2-90fc-1f6a6947192c\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "540795",
@@ -10763,8 +10763,8 @@
       "company_key": "NSE:TBI",
       "discovered_at": "2026-12-29T11:51:08.991324+00:00",
       "news_id": "106902639",
-      "payload": "{\"symbol\": \"TBI\", \"desc\": \"Reply to Clarification- Financial results\", \"dt\": \"29-Dec-2026 17:17:47\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/TBICORN_15122026154639_TBI_QUERY_FINAL.pdf\", \"sm_name\": \"TBI Corn Limited\", \"sm_isin\": null, \"an_dt\": \"29-Dec-2026 17:17:47\", \"sort_date\": \"2026-12-29 17:17:47\", \"seq_id\": \"106902639\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"The Exchange had sought clarification from TBI Corn Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following:   The response of the Company is enclosed.\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"29-Dec-2026 17:17:48\", \"difference\": \"00:00:01\", \"fileSize\": \"2.65 MB\", \"attFileSize\": \"2.65 MB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/TBICORN_15122026154639_TBI_QUERY_FINAL.mp3\", \"voiceSummary\": \"TBI Corn Limited submitted a clarification to the National Stock Exchange regarding financial results not initially prepared in the SEBI-prescribed format. The company addressed queries about the Limited Review Report headers, missing period details in the consolidated report, and UDIN mentions. TBI Corn Limited states it has obtained revised Limited Review Reports from the auditor to correct these issues. The revised financial results file is being submitted on the Listing Portal. The clarification was signed by Yogesh Laxman Rajhans, Managing Director, with DIN 09408693, on December 15, 2026.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"TBI Corn Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/TBI/TBI-Corn-Limited\", \"_subject\": \"Reply to Clarification- Financial results\", \"_published\": \"2026-12-29 17:17:47\", \"_category\": \"Reply to Clarification- Financial results\", \"_headline\": \"The Exchange had sought clarification from TBI Corn Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following:   The response of the Company is enclosed.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/TBICORN_15122026154639_TBI_QUERY_FINAL.pdf\", \"_id\": \"106902639\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VIVIANA",
@@ -12603,6 +12603,10 @@
     {
       "message_id": "<e8395b483575676b493206db7468ec73fbc965abccdd8f7082ee2d8dcf3502d8@gmail.com>",
       "sent_at": "2026-12-29T10:31:16.091323+00:00"
+    },
+    {
+      "message_id": "<eb6e517f4793e96b804508eeb9db4353326b64c273d9939a85351c71b9c93004@gmail.com>",
+      "sent_at": "2026-12-29T11:51:18.757623+00:00"
     },
     {
       "message_id": "<ff837530ebf8c52346c32468ae577236a774d372cd1e66b90b0b36ee4a788c26@gmail.com>",
