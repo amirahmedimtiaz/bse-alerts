@@ -4666,8 +4666,8 @@
       "company_key": "543415",
       "discovered_at": "2026-12-29T11:46:10.138375+00:00",
       "news_id": "0a47f57b-7607-44c4-9d94-54af69139fda",
-      "payload": "{\"NEWSID\": \"0a47f57b-7607-44c4-9d94-54af69139fda\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_0A47F57B-7607-44C4-9D94-54AF69139FDA\", \"NEWSSUB\": \"Board Meeting Intimation for Quarterly Results\", \"DT_TM\": \"2026-12-29T17:12:37.323\", \"NEWS_DT\": \"2026-12-29T17:12:37.323\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"7714a758-3a8a-4bbb-acde-efe7c8c3b779.pdf\", \"MORE\": \"Anand Rathi Wealth Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 07/01/2027 ,inter alia, to consider and approve i. Take on record the Unaudited standalone and consolidated financial results of the Company for the Third quarter and Nine months ended 31st December, 2026 after these results are reviewed by the Audit Committee of the Board.\\r\\nii. Any other matter with permission of the chair.\\r\\n\", \"HEADLINE\": \"Anand Rathi Wealth Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 07/01/2027 ,inter alia, to consider and approve i. Take on record the Unaudited ....\", \"CATEGORYNAME\": \"Board Meeting\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 9, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T17:12:36\", \"DissemDT\": \"2026-12-29T17:12:37.323\", \"TimeDiff\": \"00:00:01\", \"Fld_Attachsize\": 390722, \"SUBCATNAME\": \"Board Meeting\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Board Meeting Intimation for Quarterly Results\", \"_published\": \"2026-12-29T17:12:37.323\", \"_category\": \"Board Meeting\", \"_headline\": \"Anand Rathi Wealth Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 07/01/2027 ,inter alia, to consider and approve i. Take on record the Unaudited ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/7714a758-3a8a-4bbb-acde-efe7c8c3b779.pdf\", \"_id\": \"0a47f57b-7607-44c4-9d94-54af69139fda\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -12505,6 +12505,10 @@
     {
       "message_id": "<116c744c2ea70d1e4fb3c65850e0f9ea07ad54191930b5e4058c660b1753312d@gmail.com>",
       "sent_at": "2026-12-28T07:19:08.254300+00:00"
+    },
+    {
+      "message_id": "<211589327d797ca99625dc9c0c142ed7449551c492cef3a5f61f3cfef9cd2212@gmail.com>",
+      "sent_at": "2026-12-29T11:46:18.810715+00:00"
     },
     {
       "message_id": "<2537a320daddeeee6dd565d58ec23815c652f6440ca9a68cd2e80f6e8f7ef458@gmail.com>",
