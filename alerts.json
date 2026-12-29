@@ -6024,8 +6024,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-29T14:56:25.178290+00:00",
       "news_id": "72cd4a97-c6fa-4e02-9675-f0ceb146306b",
-      "payload": "{\"NEWSID\": \"72cd4a97-c6fa-4e02-9675-f0ceb146306b\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_72CD4A97-C6FA-4E02-9675-F0CEB146306B\", \"NEWSSUB\": \"Sale Of 49% Equity Share Capital Of Waasang Solar One Private Limited.\", \"DT_TM\": \"2026-12-29T20:25:55.037\", \"NEWS_DT\": \"2026-12-29T20:25:55.037\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"f3ecda71-fd0f-40b6-8caf-b3e2b3ee50a9.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Sale of 49% Equity Share Capital of Waasang Solar One Private Limited.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T20:25:55\", \"DissemDT\": \"2026-12-29T20:25:55.037\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 561546, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Sale Of 49% Equity Share Capital Of Waasang Solar One Private Limited.\", \"_published\": \"2026-12-29T20:25:55.037\", \"_category\": \"Company Update\", \"_headline\": \"Sale of 49% Equity Share Capital of Waasang Solar One Private Limited.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/f3ecda71-fd0f-40b6-8caf-b3e2b3ee50a9.pdf\", \"_id\": \"72cd4a97-c6fa-4e02-9675-f0ceb146306b\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -6248,8 +6248,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-29T14:56:25.178159+00:00",
       "news_id": "e6a7e636-bce2-4127-aad1-d7fb0c28e77b",
-      "payload": "{\"NEWSID\": \"e6a7e636-bce2-4127-aad1-d7fb0c28e77b\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_E6A7E636-BCE2-4127-AAD1-D7FB0C28E77B\", \"NEWSSUB\": \"Waaree Energies Limited Has Informed The Exchange About Regulation 30-Entering Into Joint Venture Agreement By The Company.\", \"DT_TM\": \"2026-12-29T20:21:35.563\", \"NEWS_DT\": \"2026-12-29T20:21:35.563\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"af4295dc-4534-4936-8fce-b14db74e9049.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Waaree Energies Limited has informed the Exchange about Regulation 30 - Entering into Joint Venture Agreement by the Company.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T20:21:35\", \"DissemDT\": \"2026-12-29T20:21:35.563\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 561546, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Waaree Energies Limited Has Informed The Exchange About Regulation 30-Entering Into Joint Venture Agreement By The Company.\", \"_published\": \"2026-12-29T20:21:35.563\", \"_category\": \"Company Update\", \"_headline\": \"Waaree Energies Limited has informed the Exchange about Regulation 30 - Entering into Joint Venture Agreement by the Company.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/af4295dc-4534-4936-8fce-b14db74e9049.pdf\", \"_id\": \"e6a7e636-bce2-4127-aad1-d7fb0c28e77b\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -12655,6 +12655,10 @@
     {
       "message_id": "<9fa1c3bfff5d27dd82b15a132fac7cc2e4842ce37608ae102439d497e7398228@gmail.com>",
       "sent_at": "2026-12-28T10:49:08.880637+00:00"
+    },
+    {
+      "message_id": "<afb0296feb753ba5a4feb0e1591a78dbe8108a657c95f37b0bad990b79daadc9@gmail.com>",
+      "sent_at": "2026-12-29T14:56:44.209105+00:00"
     },
     {
       "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
