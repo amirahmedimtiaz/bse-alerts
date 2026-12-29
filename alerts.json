@@ -9888,8 +9888,8 @@
       "company_key": "NSE:ALPEXSOLAR",
       "discovered_at": "2026-12-29T07:56:05.682611+00:00",
       "news_id": "106901706",
-      "payload": "{\"symbol\": \"ALPEXSOLAR\", \"desc\": \"Trading Window\", \"dt\": \"29-Dec-2026 11:27:43\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_29122026112651_Trading.pdf\", \"sm_name\": \"Alpex Solar Limited\", \"sm_isin\": null, \"an_dt\": \"29-Dec-2026 11:27:43\", \"sort_date\": \"2026-12-29 11:27:43\", \"seq_id\": \"106901706\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Alpex Solar Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"29-Dec-2026 11:27:44\", \"difference\": \"00:00:01\", \"fileSize\": \"406.01 KB\", \"attFileSize\": \"406.01 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/ALPEXSOLAR_29122026112651_Trading.mp3\", \"voiceSummary\": \"Alpex Solar Limited has closed its trading window for designated persons, including employees, directors, auditors, and their immediate relatives. The closure is effective from January 01, 2027, until 48 hours after the declaration of the Unaudited Financial Results for the quarter and nine months ending December 31, 2026. Designated persons are advised to refrain from trading in the company's equity shares during this period. The date for the Board Meeting to approve these financial results will be intimated separately. This action complies with Regulation 9 of the SEBI Prohibition of Insider Trading Regulations, 2015.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/ALPEXSOLAR/Alpex-Solar-Limited\", \"_subject\": \"Trading Window\", \"_published\": \"2026-12-29 11:27:43\", \"_category\": \"Trading Window\", \"_headline\": \"Alpex Solar Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_29122026112651_Trading.pdf\", \"_id\": \"106901706\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:APS",
@@ -10714,8 +10714,8 @@
       "company_key": "NSE:VIVIANA",
       "discovered_at": "2026-12-29T07:56:23.456610+00:00",
       "news_id": "nse-fallback:01420577cda2e713e9761be40db9714d3b9bc86fe952917ce56d1ab5c9dfcbb1",
-      "payload": "{\"an_dt\": \"29-Dec-2026 10:39:38\", \"attFilePath\": null, \"attFileSize\": \"689.59 KB\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/VIVIANA_29122026103850_CLOSURE_OF_TRADING_WINDOW.pdf\", \"attchmntText\": \"Viviana Power Tech Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"bflag\": null, \"csvName\": null, \"desc\": \"Trading Window\", \"difference\": \"00:00:01\", \"dt\": \"29122026103938\", \"exchdisstime\": \"29-Dec-2026 10:39:39\", \"fileSize\": \"689.59 KB\", \"hasXbrl\": true, \"nasUploadFlag\": null, \"objUploadFlag\": null, \"old_new\": null, \"orgid\": null, \"seq_id\": \"106901621\", \"smIndustry\": null, \"sm_isin\": \"INE0MEG01014\", \"sm_name\": \"Viviana Power Tech Limited\", \"sort_date\": \"2026-12-29 10:39:38\", \"symbol\": \"VIVIANA\", \"voiceSummary\": \"Viviana Power Tech Limited has closed the trading window for designated persons, including immediate relatives and connected persons, effective Friday, 1st January, 2027. This closure is in compliance with SEBI Prohibition of Insider Trading Regulations, 2015. The window remains closed for the consideration of standalone and consolidated un-audited financial results for the quarter ended 31st December, 2026. The trading window will reopen 48 hours after the declaration of these results to the stock exchange. The date for the board meeting to consider these financial results will be communicated in due course.\", \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/VIVIANA_29122026103850_CLOSURE_OF_TRADING_WINDOW.mp3\", \"_exchange\": \"NSE\", \"_company_name\": \"Viviana Power Tech Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VIVIANA/Viviana-Power-Tech-Limited\", \"_subject\": \"Trading Window\", \"_published\": \"2026-12-29 10:39:38\", \"_category\": \"Trading Window\", \"_headline\": \"Viviana Power Tech Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/VIVIANA_29122026103850_CLOSURE_OF_TRADING_WINDOW.pdf\", \"_id\": \"nse-fallback:01420577cda2e713e9761be40db9714d3b9bc86fe952917ce56d1ab5c9dfcbb1\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VIVIANA",
@@ -12449,6 +12449,10 @@
     {
       "message_id": "<2537a320daddeeee6dd565d58ec23815c652f6440ca9a68cd2e80f6e8f7ef458@gmail.com>",
       "sent_at": "2026-12-28T12:49:29.106395+00:00"
+    },
+    {
+      "message_id": "<27573c7783a30a2f09901562edf19d923a86620cfee7704241e024ad7d6be36f@gmail.com>",
+      "sent_at": "2026-12-29T07:56:29.857257+00:00"
     },
     {
       "message_id": "<296f57735efbedcddbf58ed2355f26d6153135892f854b400e2ef73386f032b1@gmail.com>",
