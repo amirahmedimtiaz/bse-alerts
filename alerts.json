@@ -7767,8 +7767,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-29T10:36:04.552772+00:00",
       "news_id": "c33b1271-9560-4484-8ed3-f690a072d2d2",
-      "payload": "{\"NEWSID\": \"c33b1271-9560-4484-8ed3-f690a072d2d2\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_C33B1271-9560-4484-8ED3-F690A072D2D2\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-29T16:04:00.9\", \"NEWS_DT\": \"2026-12-29T16:04:00.9\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"25c23831-98a3-40c4-8e7c-2a738b67fec4.pdf\", \"MORE\": \"Fujiyama Power Systems Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \\\"Fujiyama Commences Commissioning of 2GWh Lithium-ion Battery Manufacturing Capacity at Ratlam\\\".\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \\\"Fujiyama Commences Commissioning of 2GWh Lithium-ion Battery Manufacturing ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T16:04:00\", \"DissemDT\": \"2026-12-29T16:04:00.9\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 994498, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-29T16:04:00.9\", \"_category\": \"Company Update\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \\\"Fujiyama Commences Commissioning of 2GWh Lithium-ion Battery Manufacturing ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/25c23831-98a3-40c4-8e7c-2a738b67fec4.pdf\", \"_id\": \"c33b1271-9560-4484-8ed3-f690a072d2d2\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -12508,6 +12508,10 @@
     {
       "message_id": "<571ff40e9b7999828a16509031e659f30f712ab6aea0f230b21b7873c9bc5cc7@gmail.com>",
       "sent_at": "2026-12-29T04:11:00.255043+00:00"
+    },
+    {
+      "message_id": "<58882321c2fea7141f61eb8563214e978bd5fa607d98cb95b5228c9348fc5b9c@gmail.com>",
+      "sent_at": "2026-12-29T10:36:17.713957+00:00"
     },
     {
       "message_id": "<73172e90989064b6580084eabdcbcb508f1f9a79c5ee17fae19b405da9e1d5e6@gmail.com>",
