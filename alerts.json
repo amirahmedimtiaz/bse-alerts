@@ -5499,8 +5499,8 @@
       "company_key": "544238",
       "discovered_at": "2026-12-29T12:46:02.343009+00:00",
       "news_id": "0dc99a14-1402-480c-a367-55cd03421437",
-      "payload": "{\"NEWSID\": \"0dc99a14-1402-480c-a367-55cd03421437\", \"SCRIP_CD\": 544238, \"XML_NAME\": \"ANN_544238_0DC99A14-1402-480C-A367-55CD03421437\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-29T18:14:43.947\", \"NEWS_DT\": \"2026-12-29T18:14:43.947\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"e772ea72-3b90-4ee1-aaa8-7fe7127967c3.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Revised Intimation for Closure of Trading window for the Quarter ended December 31, 2026\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/premierene/544238/\", \"SLONGNAME\": \"Premier Energies Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T18:14:43\", \"DissemDT\": \"2026-12-29T18:14:43.947\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 413699, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Premier Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/PREMIERENE/544238/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-29T18:14:43.947\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Revised Intimation for Closure of Trading window for the Quarter ended December 31, 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/e772ea72-3b90-4ee1-aaa8-7fe7127967c3.pdf\", \"_id\": \"0dc99a14-1402-480c-a367-55cd03421437\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544238",
@@ -12569,6 +12569,10 @@
     {
       "message_id": "<58882321c2fea7141f61eb8563214e978bd5fa607d98cb95b5228c9348fc5b9c@gmail.com>",
       "sent_at": "2026-12-29T10:36:17.713957+00:00"
+    },
+    {
+      "message_id": "<5b4c6ca3231f8a0c20a3cfac87d7aac09f23f7c2f8e36cecf384e7db2a5d9384@gmail.com>",
+      "sent_at": "2026-12-29T12:46:21.140640+00:00"
     },
     {
       "message_id": "<618b639d949832bcf7f4ec3f100cb2180c4743061c706a0af2512e248f3eba38@gmail.com>",
