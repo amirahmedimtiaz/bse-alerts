@@ -9055,8 +9055,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-29T03:25:50.312951+00:00",
       "news_id": "block:warning:2026-12-29T03:25:50.312951+00:00",
-      "payload": "{\"_id\": \"block:warning:2026-12-29T03:25:50.312951+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage warning] block\", \"_body\": \"block unavailable since 2026-12-29T02:55:50.219071+00:00. Last complete date: 2026-12-29.\\nRuntimeError: NSE request failed (22): curl: (22) The requested URL returned error: 403\\n\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-29T03:25:50.312951+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -9139,8 +9139,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-29T03:25:50.312951+00:00",
       "news_id": "bulk:warning:2026-12-29T03:25:50.312951+00:00",
-      "payload": "{\"_id\": \"bulk:warning:2026-12-29T03:25:50.312951+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage warning] bulk\", \"_body\": \"bulk unavailable since 2026-12-29T02:55:50.219071+00:00. Last complete date: 2026-12-29.\\nRuntimeError: NSE request failed (22): curl: (22) The requested URL returned error: 403\\n\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-29T03:25:50.312951+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -9209,8 +9209,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-29T03:25:50.312951+00:00",
       "news_id": "capital:warning:2026-12-29T03:25:50.312951+00:00",
-      "payload": "{\"_id\": \"capital:warning:2026-12-29T03:25:50.312951+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage warning] capital\", \"_body\": \"capital unavailable since 2026-12-29T02:55:50.219071+00:00. Last complete date: 2026-12-29.\\nRuntimeError: NSE request failed (22): curl: (22) The requested URL returned error: 403\\n\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-29T03:25:50.312951+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -9300,8 +9300,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-29T03:25:50.312951+00:00",
       "news_id": "pit:warning:2026-12-29T03:25:50.312951+00:00",
-      "payload": "{\"_id\": \"pit:warning:2026-12-29T03:25:50.312951+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage warning] pit\", \"_body\": \"pit unavailable since 2026-12-29T02:55:50.219071+00:00. Last complete date: 2026-12-29.\\nRuntimeError: NSE request failed (22): curl: (22) The requested URL returned error: 403\\n\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-29T03:25:50.312951+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -9384,8 +9384,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-29T03:25:50.312951+00:00",
       "news_id": "pledge:warning:2026-12-29T03:25:50.312951+00:00",
-      "payload": "{\"_id\": \"pledge:warning:2026-12-29T03:25:50.312951+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage warning] pledge\", \"_body\": \"pledge unavailable since 2026-12-29T02:55:50.219071+00:00. Last complete date: 2026-12-29.\\nRuntimeError: NSE request failed (22): curl: (22) The requested URL returned error: 403\\n\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-29T03:25:50.312951+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -9468,8 +9468,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-29T03:25:50.312951+00:00",
       "news_id": "sast:warning:2026-12-29T03:25:50.312951+00:00",
-      "payload": "{\"_id\": \"sast:warning:2026-12-29T03:25:50.312951+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage warning] sast\", \"_body\": \"sast unavailable since 2026-12-29T02:55:50.219071+00:00. Last complete date: 2026-12-29.\\nRuntimeError: NSE request failed (22): curl: (22) The requested URL returned error: 403\\n\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-29T03:25:50.312951+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "ALPEX:ownership",
@@ -9552,8 +9552,8 @@
       "company_key": "ALPEX:ownership",
       "discovered_at": "2026-12-29T03:25:50.312951+00:00",
       "news_id": "shareholding:warning:2026-12-29T03:25:50.312951+00:00",
-      "payload": "{\"_id\": \"shareholding:warning:2026-12-29T03:25:50.312951+00:00\", \"_alpex\": true, \"_exchange\": \"NSE\", \"_company_name\": \"Alpex Solar Limited\", \"_subject\": \"[ALPEX] [Coverage warning] shareholding\", \"_body\": \"shareholding unavailable since 2026-12-29T02:55:50.219071+00:00. Last complete date: 2026-12-29.\\nRuntimeError: NSE request failed (22): curl: (22) The requested URL returned error: 403\\n\\n\\nPublic disclosures are not a complete investor trade/holdings ledger. Bulk/block reports appear after market hours; other disclosures may be filed after the transaction. Do not add overlapping disclosures together or infer matched counterparties. Snapshot changes may reflect capital changes, transfers or reclassification rather than market trades.\", \"_published\": \"2026-12-29T03:25:50.312951+00:00\", \"_page_url\": \"https://www.nseindia.com/report-detail/display-bulk-and-block-deals\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:ALPEXSOLAR",
@@ -12378,6 +12378,10 @@
     {
       "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
       "sent_at": "2026-12-28T04:53:49.581173+00:00"
+    },
+    {
+      "message_id": "<b117ae21f39955415b04aa3a91be1cfcdae8b2eae3fd0346e8ce350114fa6aff@gmail.com>",
+      "sent_at": "2026-12-29T03:26:00.187484+00:00"
     },
     {
       "message_id": "<cc5e35a9ca1c9c084bb1df8c34d34d619e400ee7ede74cacd2b32a3ba789b777@gmail.com>",
