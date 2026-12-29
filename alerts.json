@@ -5044,8 +5044,8 @@
       "company_key": "543620",
       "discovered_at": "2026-12-29T04:10:44.765831+00:00",
       "news_id": "9a857c44-8bcf-450b-af30-121e7c58c351",
-      "payload": "{\"NEWSID\": \"9a857c44-8bcf-450b-af30-121e7c58c351\", \"SCRIP_CD\": 543620, \"XML_NAME\": \"ANN_543620_9A857C44-8BCF-450B-AF30-121E7C58C351\", \"NEWSSUB\": \"Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations 2015 - Receipt Of BIS License From BIS (Bureau Of Indian Standards) For Aluminium Frames Manufacturing Facility ('INA-5')\", \"DT_TM\": \"2026-12-29T09:38:28.517\", \"NEWS_DT\": \"2026-12-29T09:38:28.517\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"32e906d6-f3b0-4bc8-816b-0e2f2011ee1d.pdf\", \"MORE\": \"Pursuant to Regulation 30 of SEBI LODR, 2015, we wish to inform that Insolation Green Energy Private Limited a Wholly Owned Subsidiary of Insolation Energy Limited (Company), has been granted a licence by the Bureau of Indian Standards (BIS), bearing licence No. CM/L-8200232911, in respect of its Aluminium Frames Manufacturing Facility (''INA-5'') having capacity of 18,000 MTPA, being setup at plot No-P-4. manufacturing Zone for Power and Renewable , Mohasa Babai, Makhan Nagar, Narmadapuram, Madhya Pradesh.\", \"HEADLINE\": \"Pursuant to Regulation 30 of SEBI LODR, 2015, we wish to inform that Insolation Green Energy Private Limited a Wholly Owned Subsidiary of Insolation Energy Limited (Company), has been granted ....\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/ina/543620/\", \"SLONGNAME\": \"Insolation Energy Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T09:38:28\", \"DissemDT\": \"2026-12-29T09:38:28.517\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 1338521, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Insolation Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/insolation-energy-ltd/INA/543620/corp-announcements\", \"_subject\": \"Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations 2015 - Receipt Of BIS License From BIS (Bureau Of Indian Standards) For Aluminium Frames Manufacturing Facility ('INA-5')\", \"_published\": \"2026-12-29T09:38:28.517\", \"_category\": \"Company Update\", \"_headline\": \"Pursuant to Regulation 30 of SEBI LODR, 2015, we wish to inform that Insolation Green Energy Private Limited a Wholly Owned Subsidiary of Insolation Energy Limited (Company), has been granted ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/32e906d6-f3b0-4bc8-816b-0e2f2011ee1d.pdf\", \"_id\": \"9a857c44-8bcf-450b-af30-121e7c58c351\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543620",
@@ -12369,6 +12369,10 @@
     {
       "message_id": "<524a8f2f0b54e1569d1717f02824802703ba42e061b91229efc3cf7fd2a64b4e@gmail.com>",
       "sent_at": "2026-12-28T08:49:08.526101+00:00"
+    },
+    {
+      "message_id": "<571ff40e9b7999828a16509031e659f30f712ab6aea0f230b21b7873c9bc5cc7@gmail.com>",
+      "sent_at": "2026-12-29T04:11:00.255043+00:00"
     },
     {
       "message_id": "<73172e90989064b6580084eabdcbcb508f1f9a79c5ee17fae19b405da9e1d5e6@gmail.com>",
