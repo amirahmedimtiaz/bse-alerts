@@ -4029,8 +4029,8 @@
       "company_key": "538786",
       "discovered_at": "2026-12-29T12:16:04.643682+00:00",
       "news_id": "f8179a2b-8d99-4acc-a6f8-008a3f39f322",
-      "payload": "{\"NEWSID\": \"f8179a2b-8d99-4acc-a6f8-008a3f39f322\", \"SCRIP_CD\": 538786, \"XML_NAME\": \"ANN_538786_F8179A2B-8D99-4ACC-A6F8-008A3F39F322\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-29T17:41:29.553\", \"NEWS_DT\": \"2026-12-29T17:41:29.553\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d4e6738d-2301-4f09-8056-d08adfc4cf50.pdf\", \"MORE\": \"Pursuant to the SEBI (PIT) Regulations, 2015 and in terms of Company''s Code of Conduct to regulate, monitor and report trading by the insiders, the trading window for dealing in shares of the Company for all the designated persons and their immediate relatives shall remain closed w.e.f., 01st January, 2027.\", \"HEADLINE\": \"Pursuant to the SEBI (PIT) Regulations, 2015 and in terms of Company''s Code of Conduct to regulate, monitor and report trading by the insiders, the trading window for dealing in shares ....\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/citizen-solar-ltd/citizen/538786/\", \"SLONGNAME\": \"Citizen Solar Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T17:41:29\", \"DissemDT\": \"2026-12-29T17:41:29.553\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3349330, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Citizen Solar Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/citizen-solar-ltd/citizen/538786/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-29T17:41:29.553\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Pursuant to the SEBI (PIT) Regulations, 2015 and in terms of Company''s Code of Conduct to regulate, monitor and report trading by the insiders, the trading window for dealing in shares ....\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d4e6738d-2301-4f09-8056-d08adfc4cf50.pdf\", \"_id\": \"f8179a2b-8d99-4acc-a6f8-008a3f39f322\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "540795",
@@ -12562,6 +12562,10 @@
     {
       "message_id": "<58882321c2fea7141f61eb8563214e978bd5fa607d98cb95b5228c9348fc5b9c@gmail.com>",
       "sent_at": "2026-12-29T10:36:17.713957+00:00"
+    },
+    {
+      "message_id": "<618b639d949832bcf7f4ec3f100cb2180c4743061c706a0af2512e248f3eba38@gmail.com>",
+      "sent_at": "2026-12-29T12:16:17.933166+00:00"
     },
     {
       "message_id": "<73172e90989064b6580084eabdcbcb508f1f9a79c5ee17fae19b405da9e1d5e6@gmail.com>",
