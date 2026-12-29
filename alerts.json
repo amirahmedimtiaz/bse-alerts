@@ -5646,8 +5646,8 @@
       "company_key": "544238",
       "discovered_at": "2026-12-29T11:21:03.422995+00:00",
       "news_id": "89c56c66-cb02-4952-bc46-e2b1d1efac4e",
-      "payload": "{\"NEWSID\": \"89c56c66-cb02-4952-bc46-e2b1d1efac4e\", \"SCRIP_CD\": 544238, \"XML_NAME\": \"ANN_544238_89C56C66-CB02-4952-BC46-E2B1D1EFAC4E\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-29T16:48:52.913\", \"NEWS_DT\": \"2026-12-29T16:48:52.913\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"5fa39853-7f74-45fd-8e2c-301aa5d650a3.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Closure of Trading Window for the Quarter ending December 2026\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/premierene/544238/\", \"SLONGNAME\": \"Premier Energies Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-29T16:48:52\", \"DissemDT\": \"2026-12-29T16:48:52.913\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 413696, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Premier Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/premier-energies-ltd/PREMIERENE/544238/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-29T16:48:52.913\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Closure of Trading Window for the Quarter ending December 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/5fa39853-7f74-45fd-8e2c-301aa5d650a3.pdf\", \"_id\": \"89c56c66-cb02-4952-bc46-e2b1d1efac4e\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544238",
@@ -12518,6 +12518,10 @@
     {
       "message_id": "<524a8f2f0b54e1569d1717f02824802703ba42e061b91229efc3cf7fd2a64b4e@gmail.com>",
       "sent_at": "2026-12-28T08:49:08.526101+00:00"
+    },
+    {
+      "message_id": "<54db8b5b3e7c3f56d97c94d9e5ada4038964176477579ae37f2c1d0464f10587@gmail.com>",
+      "sent_at": "2026-12-29T11:21:16.135474+00:00"
     },
     {
       "message_id": "<571ff40e9b7999828a16509031e659f30f712ab6aea0f230b21b7873c9bc5cc7@gmail.com>",
