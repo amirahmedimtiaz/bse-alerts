@@ -11463,8 +11463,8 @@
       "company_key": "NSE:VIVIANA",
       "discovered_at": "2026-12-30T06:32:58.428726+00:00",
       "news_id": "nse-fallback:6e397d53343ad73e93e3f26ade30c80f28f6163ca905351abdcf2709292889f4",
-      "payload": "{\"an_dt\": \"30-Dec-2026 11:57:49\", \"attFilePath\": null, \"attFileSize\": \"355.06 KB\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/VIVIANA_30122026115735_VIVIANA__Intimation_of_MOU_with_Megawin_Final_30122026.pdf\", \"attchmntText\": \"Viviana Power Tech Limited has informed the Exchange about Execution of Memorandum of Understanding for Technical Collaboration, Product Development and Supply with Megawin Switchgear Private Limited.\", \"bflag\": null, \"csvName\": null, \"desc\": \"General Updates\", \"difference\": \"00:00:02\", \"dt\": \"30122026115749\", \"exchdisstime\": \"30-Dec-2026 11:57:51\", \"fileSize\": \"355.06 KB\", \"hasXbrl\": true, \"nasUploadFlag\": null, \"objUploadFlag\": null, \"old_new\": null, \"orgid\": null, \"seq_id\": \"106903670\", \"smIndustry\": null, \"sm_isin\": \"INE0MEG01014\", \"sm_name\": \"Viviana Power Tech Limited\", \"sort_date\": \"2026-12-30 11:57:49\", \"symbol\": \"VIVIANA\", \"voiceSummary\": \"Viviana Power Tech Limited entered into a Memorandum of Understanding with Megawin Switchgear Private Limited for technical collaboration, product development, and supply. The partnership focuses on the design, manufacturing, and commercialization of Compact Sub-stations, Ring Main Units, and associated transformers. Viviana will handle manufacturing, integration, marketing, and sales under its brand, while Megawin will supply type-tested Ring Main Units and provide technical guidance. The agreement aims to diversify Viviana's product portfolio in the electrical switchgear segment. The counterparties are not related parties. No shareholding or significant liability restrictions are involved. The MoU is in the ordinary course of business.\", \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/VIVIANA_30122026115735_VIVIANA__Intimation_of_MOU_with_Megawin_Final_30122026.mp3\", \"_exchange\": \"NSE\", \"_company_name\": \"Viviana Power Tech Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/VIVIANA/Viviana-Power-Tech-Limited\", \"_subject\": \"General Updates\", \"_published\": \"2026-12-30 11:57:49\", \"_category\": \"General Updates\", \"_headline\": \"Viviana Power Tech Limited has informed the Exchange about Execution of Memorandum of Understanding for Technical Collaboration, Product Development and Supply with Megawin Switchgear Private Limited.\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/VIVIANA_30122026115735_VIVIANA__Intimation_of_MOU_with_Megawin_Final_30122026.pdf\", \"_id\": \"nse-fallback:6e397d53343ad73e93e3f26ade30c80f28f6163ca905351abdcf2709292889f4\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:VIVIANA",
@@ -12617,10 +12617,6 @@
       "sent_at": "2026-12-29T07:56:29.857257+00:00"
     },
     {
-      "message_id": "<296f57735efbedcddbf58ed2355f26d6153135892f854b400e2ef73386f032b1@gmail.com>",
-      "sent_at": "2026-12-28T05:28:49.051834+00:00"
-    },
-    {
       "message_id": "<2f7d9e8c7cccc1444b47c176ebcc4dd8c4c3823f17560e588eeb9a478954b678@gmail.com>",
       "sent_at": "2026-12-29T17:11:40.546316+00:00"
     },
@@ -12673,10 +12669,6 @@
       "sent_at": "2026-12-29T12:56:41.282044+00:00"
     },
     {
-      "message_id": "<91393d92e146bbabd337a64e1ddb12e049e76434b21a6ad8a163e1ea8d545930@gmail.com>",
-      "sent_at": "2026-12-28T06:18:49.181468+00:00"
-    },
-    {
       "message_id": "<9146fc52167720561e332ad5aebc04961a82308d99b4aee056c8b01812eaf791@gmail.com>",
       "sent_at": "2026-12-29T07:31:07.638865+00:00"
     },
@@ -12697,10 +12689,6 @@
       "sent_at": "2026-12-29T14:56:44.209105+00:00"
     },
     {
-      "message_id": "<b01f4700acb0d6e5e518117db7e5d1cba0d7be6f4fa5b5dac0224029dd95466c@gmail.com>",
-      "sent_at": "2026-12-28T04:53:49.581173+00:00"
-    },
-    {
       "message_id": "<b117ae21f39955415b04aa3a91be1cfcdae8b2eae3fd0346e8ce350114fa6aff@gmail.com>",
       "sent_at": "2026-12-29T03:26:00.187484+00:00"
     },
@@ -12719,6 +12707,10 @@
     {
       "message_id": "<dd5460125c159a4f30a06b5d5893553fd7402031d94f0ed5afb846c827c72064@gmail.com>",
       "sent_at": "2026-12-28T17:29:57.207666+00:00"
+    },
+    {
+      "message_id": "<e2e5944f4a4831e98f84cad84bafb6ad53e3c233301bc30b13d62020aa720cbb@gmail.com>",
+      "sent_at": "2026-12-30T06:33:26.063370+00:00"
     },
     {
       "message_id": "<e8395b483575676b493206db7468ec73fbc965abccdd8f7082ee2d8dcf3502d8@gmail.com>",
