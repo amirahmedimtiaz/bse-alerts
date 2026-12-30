@@ -10483,8 +10483,8 @@
       "company_key": "NSE:BHADORA",
       "discovered_at": "2026-12-30T12:08:01.748669+00:00",
       "news_id": "106904329",
-      "payload": "{\"symbol\": \"BHADORA\", \"desc\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"dt\": \"30-Dec-2026 17:36:55\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/BHADORA_30122026173643_transcript_merged.pdf\", \"sm_name\": \"Bhadora Industries Limited\", \"sm_isin\": null, \"an_dt\": \"30-Dec-2026 17:36:55\", \"sort_date\": \"2026-12-30 17:36:55\", \"seq_id\": \"106904329\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Bhadora Industries Limited has informed the Exchange about Transcript\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"30-Dec-2026 17:36:56\", \"difference\": \"00:00:01\", \"fileSize\": \"1.18 MB\", \"attFileSize\": \"1.18 MB\", \"hasXbrl\": true, \"voiceUrl\": null, \"voiceSummary\": null, \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Bhadora Industries Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/BHADORA/Bhadora-Industries-Limited\", \"_subject\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_published\": \"2026-12-30 17:36:55\", \"_category\": \"Analysts/Institutional Investor Meet/Con. Call Updates\", \"_headline\": \"Bhadora Industries Limited has informed the Exchange about Transcript\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/BHADORA_30122026173643_transcript_merged.pdf\", \"_id\": \"106904329\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:BIOPOL",
@@ -12700,6 +12700,10 @@
     {
       "message_id": "<0111d5a49385175f8e37bcbca2c5b205bcd8a6ed6c9196f02850a793b2fb294b@gmail.com>",
       "sent_at": "2026-12-29T08:51:34.492293+00:00"
+    },
+    {
+      "message_id": "<01a44b31a49243356562fbd1902c24c505eb780dd8191d2787696a82007e0cd7@gmail.com>",
+      "sent_at": "2026-12-30T12:08:25.095336+00:00"
     },
     {
       "message_id": "<0bb172a538d90ff11c4ef4c8d286dfd750a85fd30762be01d243748fcc60797a@gmail.com>",
