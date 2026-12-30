@@ -7949,8 +7949,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-30T11:38:05.953435+00:00",
       "news_id": "d18061d7-facc-46c7-82a4-dda57c51d275",
-      "payload": "{\"NEWSID\": \"d18061d7-facc-46c7-82a4-dda57c51d275\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_D18061D7-FACC-46C7-82A4-DDA57C51D275\", \"NEWSSUB\": \"Capacity Addition\", \"DT_TM\": \"2026-12-30T17:04:35.087\", \"NEWS_DT\": \"2026-12-30T17:04:35.087\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"98986970-d180-4a1d-92c0-e935c25febb5.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange about the establishment of 15MW Solar Power Plant for captive consumption through open access in Banda, Uttar Pradesh.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T17:04:35\", \"DissemDT\": \"2026-12-30T17:04:35.087\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 526404, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Capacity Addition\", \"_published\": \"2026-12-30T17:04:35.087\", \"_category\": \"Company Update\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange about the establishment of 15MW Solar Power Plant for captive consumption through open access in Banda, Uttar Pradesh.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/98986970-d180-4a1d-92c0-e935c25febb5.pdf\", \"_id\": \"d18061d7-facc-46c7-82a4-dda57c51d275\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -12760,6 +12760,10 @@
     {
       "message_id": "<8707b5479b783da2b4d88e3f292876eee86eca1d490deb2334de5ae5b25b8965@gmail.com>",
       "sent_at": "2026-12-29T12:56:41.282044+00:00"
+    },
+    {
+      "message_id": "<8cbe46d1fd0df3beb668d43db3692b1e5d4d8fcf9821d64069ebf6b3179567c8@gmail.com>",
+      "sent_at": "2026-12-30T11:38:22.322665+00:00"
     },
     {
       "message_id": "<9146fc52167720561e332ad5aebc04961a82308d99b4aee056c8b01812eaf791@gmail.com>",
