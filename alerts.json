@@ -2118,8 +2118,8 @@
       "company_key": "522163",
       "discovered_at": "2026-12-30T11:08:00.209360+00:00",
       "news_id": "cd3bd559-dcce-409f-9e93-a98b2059ae18",
-      "payload": "{\"NEWSID\": \"cd3bd559-dcce-409f-9e93-a98b2059ae18\", \"SCRIP_CD\": 522163, \"XML_NAME\": \"ANN_522163_CD3BD559-DCCE-409F-9E93-A98B2059AE18\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-30T16:34:00.08\", \"NEWS_DT\": \"2026-12-30T16:34:00.08\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"dcb8bddf-817a-4d0d-8077-0f7ffa7be203.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Notice of Trading window closure for the purpose of announcement of Q3FY27 financial results\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/diamond-power-infrastructure-ltd/diacabs/522163/\", \"SLONGNAME\": \"Diamond Power Infrastructure Ltd-$\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T16:34:00\", \"DissemDT\": \"2026-12-30T16:34:00.08\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 179491, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Diamond Power Infrastructure Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/diamond-power-infrastructure-ltd/diacabs/522163/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-30T16:34:00.08\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Notice of Trading window closure for the purpose of announcement of Q3FY27 financial results\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/dcb8bddf-817a-4d0d-8077-0f7ffa7be203.pdf\", \"_id\": \"cd3bd559-dcce-409f-9e93-a98b2059ae18\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "522163",
@@ -12690,6 +12690,10 @@
     {
       "message_id": "<3dfcc6980f504c71542b24cb6899c1047ce0f3d33d681b24878af1e150f15b08@gmail.com>",
       "sent_at": "2026-12-30T08:32:54.108121+00:00"
+    },
+    {
+      "message_id": "<4a091913cf67e83d378ee99b9131df03747881d89af272810d855aaad70f70a1@gmail.com>",
+      "sent_at": "2026-12-30T11:08:19.281761+00:00"
     },
     {
       "message_id": "<4e46cfe066a00fa2340dc890d25183984bc0c46f1abc48153a6b55ccc6e938a7@gmail.com>",
