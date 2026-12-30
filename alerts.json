@@ -368,8 +368,8 @@
       "company_key": "500400",
       "discovered_at": "2026-12-30T04:37:47.138325+00:00",
       "news_id": "4b973a44-8a31-421f-8ffa-c6638f19312f",
-      "payload": "{\"NEWSID\": \"4b973a44-8a31-421f-8ffa-c6638f19312f\", \"SCRIP_CD\": 500400, \"XML_NAME\": \"ANN_500400_4B973A44-8A31-421F-8FFA-C6638F19312F\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-30T10:03:10.21\", \"NEWS_DT\": \"2026-12-30T10:03:10.21\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"b47efe3f-ca66-4c7a-bde2-5c864da04bca.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Press Release \\\"Tata Power Poised to Enter 2027 with 3.8 GW+ Data Centre Opportunity Pipeline, Supporting India''s AI and Digital Growth\\\"\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/\", \"SLONGNAME\": \"Tata Power Company Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T10:03:10\", \"DissemDT\": \"2026-12-30T10:03:10.21\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 336577, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Tata Power Company Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/tata-power-company-ltd/tatapower/500400/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-30T10:03:10.21\", \"_category\": \"Company Update\", \"_headline\": \"Press Release \\\"Tata Power Poised to Enter 2027 with 3.8 GW+ Data Centre Opportunity Pipeline, Supporting India''s AI and Digital Growth\\\"\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/b47efe3f-ca66-4c7a-bde2-5c864da04bca.pdf\", \"_id\": \"4b973a44-8a31-421f-8ffa-c6638f19312f\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "500400",
@@ -6745,8 +6745,8 @@
       "company_key": "544442",
       "discovered_at": "2026-12-30T04:37:48.720005+00:00",
       "news_id": "edc48755-4712-4f34-8c3b-56c42cd80e2f",
-      "payload": "{\"NEWSID\": \"edc48755-4712-4f34-8c3b-56c42cd80e2f\", \"SCRIP_CD\": 544442, \"XML_NAME\": \"ANN_544442_EDC48755-4712-4F34-8C3B-56C42CD80E2F\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"DT_TM\": \"2026-12-30T10:06:33.367\", \"NEWS_DT\": \"2026-12-30T10:06:33.367\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"2f8df926-243b-4406-9501-765a309e2421.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Disclosure for Acquisition of Equity Shares under Rights Issue.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/chemkart-india-ltd/chemkart/544442/\", \"SLONGNAME\": \"Chemkart India Ltd\", \"AGENDA_ID\": 2, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T10:06:33\", \"DissemDT\": \"2026-12-30T10:06:33.367\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 399092, \"SUBCATNAME\": \"Acquisition\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Chemkart India Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/chemkart-india-ltd/CHEMKART/544442/\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"_published\": \"2026-12-30T10:06:33.367\", \"_category\": \"Company Update\", \"_headline\": \"Disclosure for Acquisition of Equity Shares under Rights Issue.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/2f8df926-243b-4406-9501-765a309e2421.pdf\", \"_id\": \"edc48755-4712-4f34-8c3b-56c42cd80e2f\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544442",
@@ -12672,6 +12672,10 @@
     {
       "message_id": "<9146fc52167720561e332ad5aebc04961a82308d99b4aee056c8b01812eaf791@gmail.com>",
       "sent_at": "2026-12-29T07:31:07.638865+00:00"
+    },
+    {
+      "message_id": "<951a1d82728be57f722d0a90eabea46c76dd3276159dc56a8d7f8711bc1391d6@gmail.com>",
+      "sent_at": "2026-12-30T04:38:05.863950+00:00"
     },
     {
       "message_id": "<95ebe8775a4d8bb94c0dd08b5e41359187e7f4b3c4bf571bd55e0184f9dddfab@gmail.com>",
