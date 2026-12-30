@@ -7886,8 +7886,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-30T11:43:05.727213+00:00",
       "news_id": "9707e11f-cb28-4eed-aca8-4f184c9413dc",
-      "payload": "{\"NEWSID\": \"9707e11f-cb28-4eed-aca8-4f184c9413dc\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_9707E11F-CB28-4EED-ACA8-4F184C9413DC\", \"NEWSSUB\": \"Capacity Addition\", \"DT_TM\": \"2026-12-30T17:08:15.433\", \"NEWS_DT\": \"2026-12-30T17:08:15.433\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"60f96ad5-5a8b-4bfa-a74f-c9e9dc81bdcb.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange about the establishment of 10 MW Solar Power Plant for captive consumption in Ratlam, Madhya Pradesh.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T17:08:15\", \"DissemDT\": \"2026-12-30T17:08:15.433\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 526404, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Capacity Addition\", \"_published\": \"2026-12-30T17:08:15.433\", \"_category\": \"Company Update\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange about the establishment of 10 MW Solar Power Plant for captive consumption in Ratlam, Madhya Pradesh.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/60f96ad5-5a8b-4bfa-a74f-c9e9dc81bdcb.pdf\", \"_id\": \"9707e11f-cb28-4eed-aca8-4f184c9413dc\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -9118,8 +9118,8 @@
       "company_key": "544862",
       "discovered_at": "2026-12-30T11:43:04.908147+00:00",
       "news_id": "d8121cdd-1598-4f79-9028-73edcdf05500",
-      "payload": "{\"NEWSID\": \"d8121cdd-1598-4f79-9028-73edcdf05500\", \"SCRIP_CD\": 544862, \"XML_NAME\": \"ANN_544862_D8121CDD-1598-4F79-9028-73EDCDF05500\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"DT_TM\": \"2026-12-30T17:11:26.937\", \"NEWS_DT\": \"2026-12-30T17:11:26.937\", \"CRITICALNEWS\": \"1\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"6124f845-f16a-412b-96b1-51de82c71edd.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Incorporation of Wholly-Owned Subsidiary\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/solex-energy-ltd/solex/544862/\", \"SLONGNAME\": \"Solex Energy Ltd\", \"AGENDA_ID\": 2, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T17:11:26\", \"DissemDT\": \"2026-12-30T17:11:26.937\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 309296, \"SUBCATNAME\": \"Acquisition\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Solex Energy Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/solex-energy-ltd/solex/544862/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Acquisition\", \"_published\": \"2026-12-30T17:11:26.937\", \"_category\": \"Company Update\", \"_headline\": \"Incorporation of Wholly-Owned Subsidiary\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/6124f845-f16a-412b-96b1-51de82c71edd.pdf\", \"_id\": \"d8121cdd-1598-4f79-9028-73edcdf05500\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544862",
@@ -12790,6 +12790,10 @@
     {
       "message_id": "<95ebe8775a4d8bb94c0dd08b5e41359187e7f4b3c4bf571bd55e0184f9dddfab@gmail.com>",
       "sent_at": "2026-12-29T07:26:07.787949+00:00"
+    },
+    {
+      "message_id": "<a3eab26cddb1f70770156450d5d19d44eee5059d4dc4581b991261ddba74d4c2@gmail.com>",
+      "sent_at": "2026-12-30T11:43:16.696306+00:00"
     },
     {
       "message_id": "<afb0296feb753ba5a4feb0e1591a78dbe8108a657c95f37b0bad990b79daadc9@gmail.com>",
