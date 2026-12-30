@@ -3560,8 +3560,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-30T10:13:01.367354+00:00",
       "news_id": "56efb240-cd96-48f7-85fb-65aa39465c62",
-      "payload": "{\"NEWSID\": \"56efb240-cd96-48f7-85fb-65aa39465c62\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_56EFB240-CD96-48F7-85FB-65AA39465C62\", \"NEWSSUB\": \"Outcome Of Board Meeting\", \"DT_TM\": \"2026-12-30T15:41:13.223\", \"NEWS_DT\": \"2026-12-30T15:41:13.223\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"ba4b57dd-10ff-44c7-901f-aab11251d9da.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith Outcome of Board Meeting\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T15:41:13\", \"DissemDT\": \"2026-12-30T15:41:13.223\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 877890, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Outcome Of Board Meeting\", \"_published\": \"2026-12-30T15:41:13.223\", \"_category\": \"Company Update\", \"_headline\": \"Please find attached herewith Outcome of Board Meeting\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/ba4b57dd-10ff-44c7-901f-aab11251d9da.pdf\", \"_id\": \"56efb240-cd96-48f7-85fb-65aa39465c62\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -12669,6 +12669,10 @@
     {
       "message_id": "<4e46cfe066a00fa2340dc890d25183984bc0c46f1abc48153a6b55ccc6e938a7@gmail.com>",
       "sent_at": "2026-12-29T07:56:31.513925+00:00"
+    },
+    {
+      "message_id": "<51f263dd9b5f9f7bbc5c169c159e81d637b9e48a34f3321d4910bbb1fa8a93ed@gmail.com>",
+      "sent_at": "2026-12-30T10:13:24.980732+00:00"
     },
     {
       "message_id": "<54db8b5b3e7c3f56d97c94d9e5ada4038964176477579ae37f2c1d0464f10587@gmail.com>",
