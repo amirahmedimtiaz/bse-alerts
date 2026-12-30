@@ -10756,8 +10756,8 @@
       "company_key": "NSE:SAHAJSOLAR",
       "discovered_at": "2026-12-30T08:22:42.990930+00:00",
       "news_id": "106903888",
-      "payload": "{\"symbol\": \"SAHAJSOLAR\", \"desc\": \"Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals\", \"dt\": \"30-Dec-2026 13:48:05\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/SahajSolar_30122026134723_101226SSLBISCertificate.pdf\", \"sm_name\": \"Sahaj Solar Limited\", \"sm_isin\": null, \"an_dt\": \"30-Dec-2026 13:48:05\", \"sort_date\": \"2026-12-30 13:48:05\", \"seq_id\": \"106903888\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Sahaj Solar Limited has informed the Exchange about Granting of Bureau of Indian Standards (BIS) licence for Storage Battery\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"30-Dec-2026 13:48:06\", \"difference\": \"00:00:01\", \"fileSize\": \"304.20 KB\", \"attFileSize\": \"304.20 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/SahajSolar_30122026134723_101226SSLBISCertificate.mp3\", \"voiceSummary\": \"Sahaj Solar Limited has received BIS Licence No. R-72018430 for Storage Battery models under the brand Sahaj. The licence is valid from December 29, 2026, to December 28, 2031. It covers three models: SS-RES-25-314Ah, SS-RES-48-314Ah, and SS-RES-51-314Ah. The manufacturing unit is located at Gallops Industrial Park, Village Rajoda, Ahmedabad, Gujarat. The approval allows the company to use the BIS Standard Mark on these products. This supports the company's entry into battery storage products. The financial impact is not quantifiable at this stage. The licence is subject to annual submission of production statements and payment of fees.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Sahaj Solar Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/SAHAJSOLAR/Sahaj-Solar-Limited\", \"_subject\": \"Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals\", \"_published\": \"2026-12-30 13:48:05\", \"_category\": \"Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals\", \"_headline\": \"Sahaj Solar Limited has informed the Exchange about Granting of Bureau of Indian Standards (BIS) licence for Storage Battery\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/SahajSolar_30122026134723_101226SSLBISCertificate.pdf\", \"_id\": \"106903888\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:TBI",
@@ -12608,10 +12608,6 @@
       "sent_at": "2026-12-29T04:50:59.748468+00:00"
     },
     {
-      "message_id": "<116c744c2ea70d1e4fb3c65850e0f9ea07ad54191930b5e4058c660b1753312d@gmail.com>",
-      "sent_at": "2026-12-28T07:19:08.254300+00:00"
-    },
-    {
       "message_id": "<211589327d797ca99625dc9c0c142ed7449551c492cef3a5f61f3cfef9cd2212@gmail.com>",
       "sent_at": "2026-12-29T11:46:18.810715+00:00"
     },
@@ -12722,6 +12718,10 @@
     {
       "message_id": "<e8395b483575676b493206db7468ec73fbc965abccdd8f7082ee2d8dcf3502d8@gmail.com>",
       "sent_at": "2026-12-29T10:31:16.091323+00:00"
+    },
+    {
+      "message_id": "<e910a26887751e9560342ef770d0705c3c93290029f58241d22f7d9c9bc65b14@gmail.com>",
+      "sent_at": "2026-12-30T08:23:09.906582+00:00"
     },
     {
       "message_id": "<eb6e517f4793e96b804508eeb9db4353326b64c273d9939a85351c71b9c93004@gmail.com>",
