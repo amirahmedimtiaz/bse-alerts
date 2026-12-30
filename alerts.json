@@ -2867,8 +2867,8 @@
       "company_key": "532259",
       "discovered_at": "2026-12-30T11:02:56.174863+00:00",
       "news_id": "fc44af2c-fbaf-40ff-b9b6-9f54e0d6acff",
-      "payload": "{\"NEWSID\": \"fc44af2c-fbaf-40ff-b9b6-9f54e0d6acff\", \"SCRIP_CD\": 532259, \"XML_NAME\": \"ANN_532259_FC44AF2C-FBAF-40FF-B9B6-9F54E0D6ACFF\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-30T16:30:49.24\", \"NEWS_DT\": \"2026-12-30T16:30:49.24\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"45f2364e-2d74-4a59-834d-43a0dff21214.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Closure of Trading Window\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/\", \"SLONGNAME\": \"Apar Industries Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T16:30:49\", \"DissemDT\": \"2026-12-30T16:30:49.24\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 199923, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Apar Industries Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/apar-industries-ltd/aparinds/532259/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-30T16:30:49.24\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Intimation of Closure of Trading Window\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/45f2364e-2d74-4a59-834d-43a0dff21214.pdf\", \"_id\": \"fc44af2c-fbaf-40ff-b9b6-9f54e0d6acff\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "532259",
@@ -12673,6 +12673,10 @@
       "sent_at": "2026-12-29T17:11:40.546316+00:00"
     },
     {
+      "message_id": "<37894a77eb875410b8bee01f7eee194476de5a52ada785bad4aae649c464ed5b@gmail.com>",
+      "sent_at": "2026-12-30T11:03:20.871357+00:00"
+    },
+    {
       "message_id": "<37b8bac320363fec9aa7968b648ec5b3429d3dfd3b9c238dc5b162bc1005c99b@gmail.com>",
       "sent_at": "2026-12-29T13:21:40.328193+00:00"
     },
@@ -12743,10 +12747,6 @@
     {
       "message_id": "<95ebe8775a4d8bb94c0dd08b5e41359187e7f4b3c4bf571bd55e0184f9dddfab@gmail.com>",
       "sent_at": "2026-12-29T07:26:07.787949+00:00"
-    },
-    {
-      "message_id": "<9fa1c3bfff5d27dd82b15a132fac7cc2e4842ce37608ae102439d497e7398228@gmail.com>",
-      "sent_at": "2026-12-28T10:49:08.880637+00:00"
     },
     {
       "message_id": "<afb0296feb753ba5a4feb0e1591a78dbe8108a657c95f37b0bad990b79daadc9@gmail.com>",
