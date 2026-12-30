@@ -8005,8 +8005,8 @@
       "company_key": "544613",
       "discovered_at": "2026-12-30T11:53:03.374916+00:00",
       "news_id": "f7321a8b-bd2d-4c63-8fe6-1ea099a3627d",
-      "payload": "{\"NEWSID\": \"f7321a8b-bd2d-4c63-8fe6-1ea099a3627d\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_F7321A8B-BD2D-4C63-8FE6-1EA099A3627D\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-30T17:19:00.07\", \"NEWS_DT\": \"2026-12-30T17:19:00.07\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"e41f67d3-1a0f-46eb-bef3-364bdccae972.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Fujiyama Power Systems Limited has informed the Exchange regarding the Trading Window Closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015.\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T17:19:00\", \"DissemDT\": \"2026-12-30T17:19:00.07\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 211714, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-30T17:19:00.07\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Fujiyama Power Systems Limited has informed the Exchange regarding the Trading Window Closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/e41f67d3-1a0f-46eb-bef3-364bdccae972.pdf\", \"_id\": \"f7321a8b-bd2d-4c63-8fe6-1ea099a3627d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -12773,6 +12773,10 @@
     {
       "message_id": "<749de1cc4f6f75ff645fbea78e1d76de7cb3bdadf671368412d9542a2bbccd04@gmail.com>",
       "sent_at": "2026-12-30T08:38:04.709455+00:00"
+    },
+    {
+      "message_id": "<7cce39dbf9543cd5bd10647195160748e68868e03aa27d248a2d39fb9cca3f3d@gmail.com>",
+      "sent_at": "2026-12-30T11:53:16.768130+00:00"
     },
     {
       "message_id": "<83678c58d9cdf338d493affae2536ce35de7688d9501f9b96abb3c35cf7b4f12@gmail.com>",
