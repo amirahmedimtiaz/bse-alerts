@@ -3616,8 +3616,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-30T08:37:39.032622+00:00",
       "news_id": "83d198c6-fd7a-43b2-8334-f1f19fa0bdb2",
-      "payload": "{\"NEWSID\": \"83d198c6-fd7a-43b2-8334-f1f19fa0bdb2\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_83D198C6-FD7A-43B2-8334-F1F19FA0BDB2\", \"NEWSSUB\": \"Board Meeting Outcome for Outcome Of Board Meeting Held On 30Th December 2026\", \"DT_TM\": \"2026-12-30T14:04:20.94\", \"NEWS_DT\": \"2026-12-30T14:04:20.94\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"9327b583-cb83-4c70-a19f-aacd2f03c9b9.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith Outcome of Board Meeting held on 30th December 2026\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 223, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T14:04:18\", \"DissemDT\": \"2026-12-30T14:04:20.94\", \"TimeDiff\": \"00:00:02\", \"Fld_Attachsize\": 648806, \"SUBCATNAME\": \"Outcome without intimation\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Board Meeting Outcome for Outcome Of Board Meeting Held On 30Th December 2026\", \"_published\": \"2026-12-30T14:04:20.94\", \"_category\": \"Others\", \"_headline\": \"Please find attached herewith Outcome of Board Meeting held on 30th December 2026\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/9327b583-cb83-4c70-a19f-aacd2f03c9b9.pdf\", \"_id\": \"83d198c6-fd7a-43b2-8334-f1f19fa0bdb2\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -12682,6 +12682,10 @@
       "sent_at": "2026-12-28T11:29:08.591191+00:00"
     },
     {
+      "message_id": "<749de1cc4f6f75ff645fbea78e1d76de7cb3bdadf671368412d9542a2bbccd04@gmail.com>",
+      "sent_at": "2026-12-30T08:38:04.709455+00:00"
+    },
+    {
       "message_id": "<83678c58d9cdf338d493affae2536ce35de7688d9501f9b96abb3c35cf7b4f12@gmail.com>",
       "sent_at": "2026-12-29T08:21:27.451145+00:00"
     },
@@ -12720,10 +12724,6 @@
     {
       "message_id": "<c950bfa1eae142aca457d94f2937ca77b9a9ad84a304d411ad48ac6313b8a932@gmail.com>",
       "sent_at": "2026-12-29T14:41:50.211677+00:00"
-    },
-    {
-      "message_id": "<cc5e35a9ca1c9c084bb1df8c34d34d619e400ee7ede74cacd2b32a3ba789b777@gmail.com>",
-      "sent_at": "2026-12-28T08:34:09.043288+00:00"
     },
     {
       "message_id": "<dd5460125c159a4f30a06b5d5893553fd7402031d94f0ed5afb846c827c72064@gmail.com>",
