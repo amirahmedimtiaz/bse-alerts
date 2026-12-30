@@ -3798,8 +3798,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-30T10:08:00.917492+00:00",
       "news_id": "fa20be0b-449a-45f8-9185-9c700e92f079",
-      "payload": "{\"NEWSID\": \"fa20be0b-449a-45f8-9185-9c700e92f079\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_FA20BE0B-449A-45F8-9185-9C700E92F079\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Change in Management\", \"DT_TM\": \"2026-12-30T15:35:22.51\", \"NEWS_DT\": \"2026-12-30T15:35:22.51\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"a9908db0-8071-48b5-b334-35851720e6be.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith Appointment and Resignation of Director.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 124, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-30T15:35:22\", \"DissemDT\": \"2026-12-30T15:35:22.51\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 877890, \"SUBCATNAME\": \"Change in Management\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Change in Management\", \"_published\": \"2026-12-30T15:35:22.51\", \"_category\": \"Company Update\", \"_headline\": \"Please find attached herewith Appointment and Resignation of Director.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/a9908db0-8071-48b5-b334-35851720e6be.pdf\", \"_id\": \"fa20be0b-449a-45f8-9185-9c700e92f079\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -12746,6 +12746,10 @@
     {
       "message_id": "<e2e5944f4a4831e98f84cad84bafb6ad53e3c233301bc30b13d62020aa720cbb@gmail.com>",
       "sent_at": "2026-12-30T06:33:26.063370+00:00"
+    },
+    {
+      "message_id": "<e41822193d46a22d32e5b90298a593eba8ba3f3452e6724daa255a289f530ba1@gmail.com>",
+      "sent_at": "2026-12-30T10:08:19.611556+00:00"
     },
     {
       "message_id": "<e8395b483575676b493206db7468ec73fbc965abccdd8f7082ee2d8dcf3502d8@gmail.com>",
