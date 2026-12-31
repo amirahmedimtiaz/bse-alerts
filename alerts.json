@@ -7662,8 +7662,8 @@
       "company_key": "544608",
       "discovered_at": "2026-12-31T13:54:46.832134+00:00",
       "news_id": "73003e60-b51d-42e1-b006-dc1a8288c9e7",
-      "payload": "{\"NEWSID\": \"73003e60-b51d-42e1-b006-dc1a8288c9e7\", \"SCRIP_CD\": 544608, \"XML_NAME\": \"ANN_544608_73003E60-B51D-42E1-B006-DC1A8288C9E7\", \"NEWSSUB\": \"Intimation Regarding Revised Commissioning Timeline Of Solar Module Manufacturing Facility\", \"DT_TM\": \"2026-12-31T19:21:12.293\", \"NEWS_DT\": \"2026-12-31T19:21:12.293\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"25a0ad2c-093e-4b57-8a95-2bb4d8f0b56e.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation regarding revised commissioning timeline of Solar Module Manufacturing Facility\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608/\", \"SLONGNAME\": \"Emmvee Photovoltaic Power Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T19:21:12\", \"DissemDT\": \"2026-12-31T19:21:12.293\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 373851, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Emmvee Photovoltaic Power Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608\", \"_subject\": \"Intimation Regarding Revised Commissioning Timeline Of Solar Module Manufacturing Facility\", \"_published\": \"2026-12-31T19:21:12.293\", \"_category\": \"Company Update\", \"_headline\": \"Intimation regarding revised commissioning timeline of Solar Module Manufacturing Facility\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/25a0ad2c-093e-4b57-8a95-2bb4d8f0b56e.pdf\", \"_id\": \"73003e60-b51d-42e1-b006-dc1a8288c9e7\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544608",
@@ -12805,10 +12805,6 @@
       "sent_at": "2026-12-30T11:03:20.871357+00:00"
     },
     {
-      "message_id": "<37b8bac320363fec9aa7968b648ec5b3429d3dfd3b9c238dc5b162bc1005c99b@gmail.com>",
-      "sent_at": "2026-12-29T13:21:40.328193+00:00"
-    },
-    {
       "message_id": "<3dfcc6980f504c71542b24cb6899c1047ce0f3d33d681b24878af1e150f15b08@gmail.com>",
       "sent_at": "2026-12-30T08:32:54.108121+00:00"
     },
@@ -12895,6 +12891,10 @@
     {
       "message_id": "<ce4cb4e4cbe2684658abd9d5b2421fdb31cb09b5409a6f4e970ab0781a52d9c8@gmail.com>",
       "sent_at": "2026-12-31T10:15:50.755041+00:00"
+    },
+    {
+      "message_id": "<d4ac757c46028acf8720ae1fd889ae59724b4f1a72a7bce93c2f8bfccbc8316c@gmail.com>",
+      "sent_at": "2026-12-31T13:55:10.203339+00:00"
     },
     {
       "message_id": "<e2e5944f4a4831e98f84cad84bafb6ad53e3c233301bc30b13d62020aa720cbb@gmail.com>",
