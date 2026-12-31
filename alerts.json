@@ -4918,8 +4918,8 @@
       "company_key": "543415",
       "discovered_at": "2026-12-31T11:30:28.223315+00:00",
       "news_id": "c8106194-5223-4192-87bc-3352807aa88d",
-      "payload": "{\"NEWSID\": \"c8106194-5223-4192-87bc-3352807aa88d\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_C8106194-5223-4192-87BC-3352807AA88D\", \"NEWSSUB\": \"Disclosure Received From Shri Anand Rathi, Regarding Gift Of Shares Of The Company\", \"DT_TM\": \"2026-12-31T16:58:05.757\", \"NEWS_DT\": \"2026-12-31T16:58:05.757\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"cb6a7621-2475-4b45-8743-8173f7b45391.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Disclosure received from Shri. Anand Rathi, Promoter, Founder and Chairman of the Company regarding Gift of 77,320 equity shares to a group of 3,866 identified individuals.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T16:58:05\", \"DissemDT\": \"2026-12-31T16:58:05.757\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3724337, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Disclosure Received From Shri Anand Rathi, Regarding Gift Of Shares Of The Company\", \"_published\": \"2026-12-31T16:58:05.757\", \"_category\": \"Company Update\", \"_headline\": \"Disclosure received from Shri. Anand Rathi, Promoter, Founder and Chairman of the Company regarding Gift of 77,320 equity shares to a group of 3,866 identified individuals.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/cb6a7621-2475-4b45-8743-8173f7b45391.pdf\", \"_id\": \"c8106194-5223-4192-87bc-3352807aa88d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -12838,6 +12838,10 @@
     {
       "message_id": "<749de1cc4f6f75ff645fbea78e1d76de7cb3bdadf671368412d9542a2bbccd04@gmail.com>",
       "sent_at": "2026-12-30T08:38:04.709455+00:00"
+    },
+    {
+      "message_id": "<78ecb22870a6902401f0db1f5d82fa77a21a86b5923b24007a0fae927349faa4@gmail.com>",
+      "sent_at": "2026-12-31T11:30:45.342981+00:00"
     },
     {
       "message_id": "<7cce39dbf9543cd5bd10647195160748e68868e03aa27d248a2d39fb9cca3f3d@gmail.com>",
