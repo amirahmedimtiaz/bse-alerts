@@ -10882,8 +10882,8 @@
       "company_key": "NSE:SAHAJSOLAR",
       "discovered_at": "2026-12-31T09:24:43.343071+00:00",
       "news_id": "106905531",
-      "payload": "{\"symbol\": \"SAHAJSOLAR\", \"desc\": \"Press Release\", \"dt\": \"31-Dec-2026 14:50:09\", \"attchmntFile\": \"https://nsearchives.nseindia.in/corporate/SahajSolar_31122026144947_271126SSLPressRelease.pdf\", \"sm_name\": \"Sahaj Solar Limited\", \"sm_isin\": null, \"an_dt\": \"31-Dec-2026 14:50:09\", \"sort_date\": \"2026-12-31 14:50:09\", \"seq_id\": \"106905531\", \"smIndustry\": null, \"orgid\": null, \"attchmntText\": \"Sahaj Solar Limited has informed the Exchange regarding a press release dated December 31, 2026, titled \\\"Sahaj Solar Secures BIS Licence for Three Storage Battery Models Under Its  Sahaj  Brand\\\".\", \"bflag\": null, \"old_new\": null, \"csvName\": null, \"exchdisstime\": \"31-Dec-2026 14:50:10\", \"difference\": \"00:00:01\", \"fileSize\": \"443.85 KB\", \"attFileSize\": \"443.85 KB\", \"hasXbrl\": true, \"voiceUrl\": \"https://nsearchives.nseindia.in/ann_voice/SahajSolar_31122026144947_271126SSLPressRelease.mp3\", \"voiceSummary\": \"Sahaj Solar Limited received a Bureau of Indian Standards licence for three storage battery models under its Sahaj brand. The models are SS-RES-25-314Ah, SS-RES-48-314Ah, and SS-RES-51-314Ah. The licence authorizes the use of the BIS Standard Mark. It applies to the manufacturing facility at Gallops Industrial Park, Village Rajoda, Ahmedabad, Gujarat. The announcement was issued on December 31, 2026. The press release is available on the company website.\", \"annVoicestatus\": \"true\", \"_exchange\": \"NSE\", \"_company_name\": \"Sahaj Solar Limited\", \"_page_url\": \"https://www.nseindia.com/get-quote/equity/SAHAJSOLAR/Sahaj-Solar-Limited\", \"_subject\": \"Press Release\", \"_published\": \"2026-12-31 14:50:09\", \"_category\": \"Press Release\", \"_headline\": \"Sahaj Solar Limited has informed the Exchange regarding a press release dated December 31, 2026, titled \\\"Sahaj Solar Secures BIS Licence for Three Storage Battery Models Under Its  Sahaj  Brand\\\".\", \"_pdf_url\": \"https://nsearchives.nseindia.in/corporate/SahajSolar_31122026144947_271126SSLPressRelease.pdf\", \"_id\": \"106905531\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "NSE:TBI",
@@ -12726,20 +12726,16 @@
   ],
   "deliveries": [
     {
-      "message_id": "<0111d5a49385175f8e37bcbca2c5b205bcd8a6ed6c9196f02850a793b2fb294b@gmail.com>",
-      "sent_at": "2026-12-29T08:51:34.492293+00:00"
-    },
-    {
       "message_id": "<01a44b31a49243356562fbd1902c24c505eb780dd8191d2787696a82007e0cd7@gmail.com>",
       "sent_at": "2026-12-30T12:08:25.095336+00:00"
     },
     {
-      "message_id": "<211589327d797ca99625dc9c0c142ed7449551c492cef3a5f61f3cfef9cd2212@gmail.com>",
-      "sent_at": "2026-12-29T11:46:18.810715+00:00"
+      "message_id": "<0ba215c1c772fdf5eea68aeb12b9ef38bbaf111119b68de33a30e2f4197ec4f0@gmail.com>",
+      "sent_at": "2026-12-31T09:25:02.023089+00:00"
     },
     {
-      "message_id": "<27573c7783a30a2f09901562edf19d923a86620cfee7704241e024ad7d6be36f@gmail.com>",
-      "sent_at": "2026-12-29T07:56:29.857257+00:00"
+      "message_id": "<211589327d797ca99625dc9c0c142ed7449551c492cef3a5f61f3cfef9cd2212@gmail.com>",
+      "sent_at": "2026-12-29T11:46:18.810715+00:00"
     },
     {
       "message_id": "<2f7d9e8c7cccc1444b47c176ebcc4dd8c4c3823f17560e588eeb9a478954b678@gmail.com>",
@@ -12764,10 +12760,6 @@
     {
       "message_id": "<4a091913cf67e83d378ee99b9131df03747881d89af272810d855aaad70f70a1@gmail.com>",
       "sent_at": "2026-12-30T11:08:19.281761+00:00"
-    },
-    {
-      "message_id": "<4e46cfe066a00fa2340dc890d25183984bc0c46f1abc48153a6b55ccc6e938a7@gmail.com>",
-      "sent_at": "2026-12-29T07:56:31.513925+00:00"
     },
     {
       "message_id": "<51f263dd9b5f9f7bbc5c169c159e81d637b9e48a34f3321d4910bbb1fa8a93ed@gmail.com>",
@@ -12810,10 +12802,6 @@
       "sent_at": "2026-12-30T11:53:16.768130+00:00"
     },
     {
-      "message_id": "<83678c58d9cdf338d493affae2536ce35de7688d9501f9b96abb3c35cf7b4f12@gmail.com>",
-      "sent_at": "2026-12-29T08:21:27.451145+00:00"
-    },
-    {
       "message_id": "<8707b5479b783da2b4d88e3f292876eee86eca1d490deb2334de5ae5b25b8965@gmail.com>",
       "sent_at": "2026-12-29T12:56:41.282044+00:00"
     },
@@ -12826,16 +12814,8 @@
       "sent_at": "2026-12-31T07:25:02.127243+00:00"
     },
     {
-      "message_id": "<9146fc52167720561e332ad5aebc04961a82308d99b4aee056c8b01812eaf791@gmail.com>",
-      "sent_at": "2026-12-29T07:31:07.638865+00:00"
-    },
-    {
       "message_id": "<951a1d82728be57f722d0a90eabea46c76dd3276159dc56a8d7f8711bc1391d6@gmail.com>",
       "sent_at": "2026-12-30T04:38:05.863950+00:00"
-    },
-    {
-      "message_id": "<95ebe8775a4d8bb94c0dd08b5e41359187e7f4b3c4bf571bd55e0184f9dddfab@gmail.com>",
-      "sent_at": "2026-12-29T07:26:07.787949+00:00"
     },
     {
       "message_id": "<a3eab26cddb1f70770156450d5d19d44eee5059d4dc4581b991261ddba74d4c2@gmail.com>",
