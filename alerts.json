@@ -8684,8 +8684,8 @@
       "company_key": "544822",
       "discovered_at": "2026-12-31T11:24:56.670230+00:00",
       "news_id": "9fab1626-3b74-4f2f-aaa7-806c8b059665",
-      "payload": "{\"NEWSID\": \"9fab1626-3b74-4f2f-aaa7-806c8b059665\", \"SCRIP_CD\": 544822, \"XML_NAME\": \"ANN_544822_9FAB1626-3B74-4F2F-AAA7-806C8B059665\", \"NEWSSUB\": \"Appointment of Company Secretary and Compliance Officer\", \"DT_TM\": \"2026-12-31T16:54:00.663\", \"NEWS_DT\": \"2026-12-31T16:54:00.663\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"92c24d81-9eb9-4d6d-a320-f1904389b98b.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Laser Power & Infra Limited has informed the exchange about the appointment of Mr. Jayanta Saha as Compliance Officer and Key Managerial Personnel with effect from 01st January, 2027\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/laser-power--infra-ltd/laserpower/544822/\", \"SLONGNAME\": \"Laser Power & Infra Ltd\", \"AGENDA_ID\": 92, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T16:54:00\", \"DissemDT\": \"2026-12-31T16:54:00.663\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 745899, \"SUBCATNAME\": \"Appointment of Company Secretary / Compliance Officer\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Laser Power Infra Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/laser-power-infra-ltd/LASERPOWER/544822/corp-announcements\", \"_subject\": \"Appointment of Company Secretary and Compliance Officer\", \"_published\": \"2026-12-31T16:54:00.663\", \"_category\": \"Company Update\", \"_headline\": \"Laser Power & Infra Limited has informed the exchange about the appointment of Mr. Jayanta Saha as Compliance Officer and Key Managerial Personnel with effect from 01st January, 2027\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c24d81-9eb9-4d6d-a320-f1904389b98b.pdf\", \"_id\": \"9fab1626-3b74-4f2f-aaa7-806c8b059665\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544822",
@@ -12801,16 +12801,16 @@
       "sent_at": "2026-12-30T10:13:24.980732+00:00"
     },
     {
-      "message_id": "<54db8b5b3e7c3f56d97c94d9e5ada4038964176477579ae37f2c1d0464f10587@gmail.com>",
-      "sent_at": "2026-12-29T11:21:16.135474+00:00"
-    },
-    {
       "message_id": "<55a62d73d32d64898c229f958ad7ebb2743b30b1dd857e2b070f07b0e174f4da@gmail.com>",
       "sent_at": "2026-12-30T10:03:33.827631+00:00"
     },
     {
       "message_id": "<5b4c6ca3231f8a0c20a3cfac87d7aac09f23f7c2f8e36cecf384e7db2a5d9384@gmail.com>",
       "sent_at": "2026-12-29T12:46:21.140640+00:00"
+    },
+    {
+      "message_id": "<5dbd680c5233960e327916247491dfba9c2cf73ef7fc13557d826676eed5e075@gmail.com>",
+      "sent_at": "2026-12-31T11:25:14.731693+00:00"
     },
     {
       "message_id": "<5e281301432ebd9c84a97aa18b0aea375a88ac5fad96fcde102bd6da401a43b4@gmail.com>",
