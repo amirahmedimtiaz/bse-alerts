@@ -6514,8 +6514,8 @@
       "company_key": "544291",
       "discovered_at": "2026-12-31T07:24:40.522568+00:00",
       "news_id": "9ff16bd3-ffaf-463f-b3cd-1fa0efa5fa04",
-      "payload": "{\"NEWSID\": \"9ff16bd3-ffaf-463f-b3cd-1fa0efa5fa04\", \"SCRIP_CD\": 544291, \"XML_NAME\": \"ANN_544291_9FF16BD3-FFAF-463F-B3CD-1FA0EFA5FA04\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"DT_TM\": \"2026-12-31T12:50:06.487\", \"NEWS_DT\": \"2026-12-31T12:50:06.487\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"ef07dd06-ce7f-4a7c-b185-ea559640624d.pdf\", \"MORE\": \"\", \"HEADLINE\": \"We are pleased to announce that Rajesh Power signs Memorandum of Understanding (MOU) with Gujarat Government for Various Power Infrastructure Projects.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/rajesh-power-services-ltd/rajesh/544291/\", \"SLONGNAME\": \"Rajesh Power Services Ltd\", \"AGENDA_ID\": 35, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T12:50:06\", \"DissemDT\": \"2026-12-31T12:50:06.487\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 605449, \"SUBCATNAME\": \"Press Release / Media Release\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Rajesh Power Services Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/rajesh-power-services-ltd/RAJESH/544291/\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Press Release / Media Release\", \"_published\": \"2026-12-31T12:50:06.487\", \"_category\": \"Company Update\", \"_headline\": \"We are pleased to announce that Rajesh Power signs Memorandum of Understanding (MOU) with Gujarat Government for Various Power Infrastructure Projects.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/ef07dd06-ce7f-4a7c-b185-ea559640624d.pdf\", \"_id\": \"9ff16bd3-ffaf-463f-b3cd-1fa0efa5fa04\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544291",
@@ -12813,6 +12813,10 @@
     {
       "message_id": "<8cbe46d1fd0df3beb668d43db3692b1e5d4d8fcf9821d64069ebf6b3179567c8@gmail.com>",
       "sent_at": "2026-12-30T11:38:22.322665+00:00"
+    },
+    {
+      "message_id": "<8d22646b1730b533ab92fec57a0891164da3dcd608da845c06cc5f2fd92ccbac@gmail.com>",
+      "sent_at": "2026-12-31T07:25:02.127243+00:00"
     },
     {
       "message_id": "<9146fc52167720561e332ad5aebc04961a82308d99b4aee056c8b01812eaf791@gmail.com>",
