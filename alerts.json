@@ -2398,8 +2398,8 @@
       "company_key": "530555",
       "discovered_at": "2026-12-31T09:39:29.181739+00:00",
       "news_id": "98dfa5f9-7797-422d-bf0a-87225d152e6d",
-      "payload": "{\"NEWSID\": \"98dfa5f9-7797-422d-bf0a-87225d152e6d\", \"SCRIP_CD\": 530555, \"XML_NAME\": \"ANN_530555_98DFA5F9-7797-422D-BF0A-87225D152E6D\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"DT_TM\": \"2026-12-31T15:07:48.67\", \"NEWS_DT\": \"2026-12-31T15:07:48.67\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"9067048a-4fe7-4db9-8282-9d8820ee8725.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Newspaper Publication-Special Window for Transfer and Dematerialisation of Physical Securities.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/paramount-communications-ltd/paracables/530555/\", \"SLONGNAME\": \"Paramount Communications Ltd-$\", \"AGENDA_ID\": 144, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T15:07:48\", \"DissemDT\": \"2026-12-31T15:07:48.67\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3155135, \"SUBCATNAME\": \"Newspaper Publication\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Paramount Communications Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/paramount-communications-ltd/paracables/530555/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Newspaper Publication\", \"_published\": \"2026-12-31T15:07:48.67\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of Newspaper Publication-Special Window for Transfer and Dematerialisation of Physical Securities.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/9067048a-4fe7-4db9-8282-9d8820ee8725.pdf\", \"_id\": \"98dfa5f9-7797-422d-bf0a-87225d152e6d\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "530555",
@@ -12819,6 +12819,10 @@
     {
       "message_id": "<8d22646b1730b533ab92fec57a0891164da3dcd608da845c06cc5f2fd92ccbac@gmail.com>",
       "sent_at": "2026-12-31T07:25:02.127243+00:00"
+    },
+    {
+      "message_id": "<8d6ebf1b8e2d12e814b10cedddc0f471492b590eaae43b844255ea0e2d08aa61@gmail.com>",
+      "sent_at": "2026-12-31T09:39:58.359943+00:00"
     },
     {
       "message_id": "<951a1d82728be57f722d0a90eabea46c76dd3276159dc56a8d7f8711bc1391d6@gmail.com>",
