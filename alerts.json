@@ -3609,8 +3609,8 @@
       "company_key": "534618",
       "discovered_at": "2026-12-31T07:09:32.474116+00:00",
       "news_id": "6557a3a5-0755-471d-abe8-24dbc2321d93",
-      "payload": "{\"NEWSID\": \"6557a3a5-0755-471d-abe8-24dbc2321d93\", \"SCRIP_CD\": 534618, \"XML_NAME\": \"ANN_534618_6557A3A5-0755-471D-ABE8-24DBC2321D93\", \"NEWSSUB\": \"Closure of Trading Window\", \"DT_TM\": \"2026-12-31T12:36:41.79\", \"NEWS_DT\": \"2026-12-31T12:36:41.79\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"331933d4-0df0-4687-ad4a-d09b34b822a4.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find attached herewith intimation of Trading Window Closure\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/\", \"SLONGNAME\": \"Waaree Renewable Technologies Ltd\", \"AGENDA_ID\": 66, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T12:36:41\", \"DissemDT\": \"2026-12-31T12:36:41.79\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 621431, \"SUBCATNAME\": \"Closure of Trading Window\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Renewable Technologies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/corp-announcements\", \"_subject\": \"Closure of Trading Window\", \"_published\": \"2026-12-31T12:36:41.79\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"Please find attached herewith intimation of Trading Window Closure\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/331933d4-0df0-4687-ad4a-d09b34b822a4.pdf\", \"_id\": \"6557a3a5-0755-471d-abe8-24dbc2321d93\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "534618",
@@ -12720,16 +12720,8 @@
       "sent_at": "2026-12-30T12:08:25.095336+00:00"
     },
     {
-      "message_id": "<0bb172a538d90ff11c4ef4c8d286dfd750a85fd30762be01d243748fcc60797a@gmail.com>",
-      "sent_at": "2026-12-29T04:50:59.748468+00:00"
-    },
-    {
       "message_id": "<211589327d797ca99625dc9c0c142ed7449551c492cef3a5f61f3cfef9cd2212@gmail.com>",
       "sent_at": "2026-12-29T11:46:18.810715+00:00"
-    },
-    {
-      "message_id": "<2537a320daddeeee6dd565d58ec23815c652f6440ca9a68cd2e80f6e8f7ef458@gmail.com>",
-      "sent_at": "2026-12-28T12:49:29.106395+00:00"
     },
     {
       "message_id": "<27573c7783a30a2f09901562edf19d923a86620cfee7704241e024ad7d6be36f@gmail.com>",
@@ -12776,16 +12768,16 @@
       "sent_at": "2026-12-30T10:03:33.827631+00:00"
     },
     {
-      "message_id": "<571ff40e9b7999828a16509031e659f30f712ab6aea0f230b21b7873c9bc5cc7@gmail.com>",
-      "sent_at": "2026-12-29T04:11:00.255043+00:00"
-    },
-    {
       "message_id": "<58882321c2fea7141f61eb8563214e978bd5fa607d98cb95b5228c9348fc5b9c@gmail.com>",
       "sent_at": "2026-12-29T10:36:17.713957+00:00"
     },
     {
       "message_id": "<5b4c6ca3231f8a0c20a3cfac87d7aac09f23f7c2f8e36cecf384e7db2a5d9384@gmail.com>",
       "sent_at": "2026-12-29T12:46:21.140640+00:00"
+    },
+    {
+      "message_id": "<6025a7438c635d29bd8a8ad7921c6ca97f2c27d461157cb3765f0423b063c695@gmail.com>",
+      "sent_at": "2026-12-31T07:09:56.363603+00:00"
     },
     {
       "message_id": "<618b639d949832bcf7f4ec3f100cb2180c4743061c706a0af2512e248f3eba38@gmail.com>",
@@ -12836,20 +12828,12 @@
       "sent_at": "2026-12-29T14:56:44.209105+00:00"
     },
     {
-      "message_id": "<b117ae21f39955415b04aa3a91be1cfcdae8b2eae3fd0346e8ce350114fa6aff@gmail.com>",
-      "sent_at": "2026-12-29T03:26:00.187484+00:00"
-    },
-    {
       "message_id": "<b759a270e27a03dfe93149165bb5bf89261d2bfe397a0e9d93e8777c3adf8e04@gmail.com>",
       "sent_at": "2026-12-29T11:11:21.024267+00:00"
     },
     {
       "message_id": "<c950bfa1eae142aca457d94f2937ca77b9a9ad84a304d411ad48ac6313b8a932@gmail.com>",
       "sent_at": "2026-12-29T14:41:50.211677+00:00"
-    },
-    {
-      "message_id": "<dd5460125c159a4f30a06b5d5893553fd7402031d94f0ed5afb846c827c72064@gmail.com>",
-      "sent_at": "2026-12-28T17:29:57.207666+00:00"
     },
     {
       "message_id": "<e2e5944f4a4831e98f84cad84bafb6ad53e3c233301bc30b13d62020aa720cbb@gmail.com>",
