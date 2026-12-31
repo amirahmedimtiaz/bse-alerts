@@ -6241,8 +6241,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-31T13:09:53.993731+00:00",
       "news_id": "a934a2f2-93b1-4c5d-8027-6658e7a27bce",
-      "payload": "{\"NEWSID\": \"a934a2f2-93b1-4c5d-8027-6658e7a27bce\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_A934A2F2-93B1-4C5D-8027-6658E7A27BCE\", \"NEWSSUB\": \"Intimation Under Regulation 30 Of The SEBI (LODR) Regulations, 2015 - Update\", \"DT_TM\": \"2026-12-31T18:34:58.9\", \"NEWS_DT\": \"2026-12-31T18:34:58.9\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"fda39515-07c9-4243-98bf-600d9ef42107.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T18:34:58\", \"DissemDT\": \"2026-12-31T18:34:58.9\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 205322, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Intimation Under Regulation 30 Of The SEBI (LODR) Regulations, 2015 - Update\", \"_published\": \"2026-12-31T18:34:58.9\", \"_category\": \"Company Update\", \"_headline\": \"Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/fda39515-07c9-4243-98bf-600d9ef42107.pdf\", \"_id\": \"a934a2f2-93b1-4c5d-8027-6658e7a27bce\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -12850,10 +12850,6 @@
       "sent_at": "2026-12-30T11:53:16.768130+00:00"
     },
     {
-      "message_id": "<8707b5479b783da2b4d88e3f292876eee86eca1d490deb2334de5ae5b25b8965@gmail.com>",
-      "sent_at": "2026-12-29T12:56:41.282044+00:00"
-    },
-    {
       "message_id": "<8cbe46d1fd0df3beb668d43db3692b1e5d4d8fcf9821d64069ebf6b3179567c8@gmail.com>",
       "sent_at": "2026-12-30T11:38:22.322665+00:00"
     },
@@ -12880,6 +12876,10 @@
     {
       "message_id": "<afb0296feb753ba5a4feb0e1591a78dbe8108a657c95f37b0bad990b79daadc9@gmail.com>",
       "sent_at": "2026-12-29T14:56:44.209105+00:00"
+    },
+    {
+      "message_id": "<b8bac853f2ae75e4681bf180cd87cf665c51f213aa463b9567a94a431e0084bf@gmail.com>",
+      "sent_at": "2026-12-31T13:10:11.091258+00:00"
     },
     {
       "message_id": "<c950bfa1eae142aca457d94f2937ca77b9a9ad84a304d411ad48ac6313b8a932@gmail.com>",
