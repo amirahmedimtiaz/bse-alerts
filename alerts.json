@@ -8663,8 +8663,8 @@
       "company_key": "544822",
       "discovered_at": "2026-12-31T11:14:55.354136+00:00",
       "news_id": "9ae55ac9-0aad-4de9-a5fa-9ac7a5cae7f4",
-      "payload": "{\"NEWSID\": \"9ae55ac9-0aad-4de9-a5fa-9ac7a5cae7f4\", \"SCRIP_CD\": 544822, \"XML_NAME\": \"ANN_544822_9AE55AC9-0AAD-4DE9-A5FA-9AC7A5CAE7F4\", \"NEWSSUB\": \"Board Meeting Outcome for Outcome Of The Board Meeting Held On 31St December, 2026\", \"DT_TM\": \"2026-12-31T16:43:52.6\", \"NEWS_DT\": \"2026-12-31T16:43:52.6\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d4e27c2d-032c-478e-ab01-1340d4e329d7.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Outcome of the Board Meeting held on 31st December, 2026 for the Appointment of  Compliance Officer  and Key Managerial Personnel of the Company on interim basis\", \"CATEGORYNAME\": \"Others\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/laser-power--infra-ltd/laserpower/544822/\", \"SLONGNAME\": \"Laser Power & Infra Ltd\", \"AGENDA_ID\": 223, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T16:43:50\", \"DissemDT\": \"2026-12-31T16:43:52.6\", \"TimeDiff\": \"00:00:02\", \"Fld_Attachsize\": 745899, \"SUBCATNAME\": \"Outcome without intimation\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Laser Power Infra Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/laser-power-infra-ltd/LASERPOWER/544822/corp-announcements\", \"_subject\": \"Board Meeting Outcome for Outcome Of The Board Meeting Held On 31St December, 2026\", \"_published\": \"2026-12-31T16:43:52.6\", \"_category\": \"Others\", \"_headline\": \"Outcome of the Board Meeting held on 31st December, 2026 for the Appointment of  Compliance Officer  and Key Managerial Personnel of the Company on interim basis\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d4e27c2d-032c-478e-ab01-1340d4e329d7.pdf\", \"_id\": \"9ae55ac9-0aad-4de9-a5fa-9ac7a5cae7f4\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544822",
@@ -12795,12 +12795,12 @@
       "sent_at": "2026-12-30T10:03:33.827631+00:00"
     },
     {
-      "message_id": "<58882321c2fea7141f61eb8563214e978bd5fa607d98cb95b5228c9348fc5b9c@gmail.com>",
-      "sent_at": "2026-12-29T10:36:17.713957+00:00"
-    },
-    {
       "message_id": "<5b4c6ca3231f8a0c20a3cfac87d7aac09f23f7c2f8e36cecf384e7db2a5d9384@gmail.com>",
       "sent_at": "2026-12-29T12:46:21.140640+00:00"
+    },
+    {
+      "message_id": "<5e281301432ebd9c84a97aa18b0aea375a88ac5fad96fcde102bd6da401a43b4@gmail.com>",
+      "sent_at": "2026-12-31T11:15:10.520936+00:00"
     },
     {
       "message_id": "<6025a7438c635d29bd8a8ad7921c6ca97f2c27d461157cb3765f0423b063c695@gmail.com>",
@@ -12851,10 +12851,6 @@
       "sent_at": "2026-12-29T14:56:44.209105+00:00"
     },
     {
-      "message_id": "<b759a270e27a03dfe93149165bb5bf89261d2bfe397a0e9d93e8777c3adf8e04@gmail.com>",
-      "sent_at": "2026-12-29T11:11:21.024267+00:00"
-    },
-    {
       "message_id": "<c950bfa1eae142aca457d94f2937ca77b9a9ad84a304d411ad48ac6313b8a932@gmail.com>",
       "sent_at": "2026-12-29T14:41:50.211677+00:00"
     },
@@ -12871,10 +12867,6 @@
       "sent_at": "2026-12-30T10:08:19.611556+00:00"
     },
     {
-      "message_id": "<e8395b483575676b493206db7468ec73fbc965abccdd8f7082ee2d8dcf3502d8@gmail.com>",
-      "sent_at": "2026-12-29T10:31:16.091323+00:00"
-    },
-    {
       "message_id": "<e910a26887751e9560342ef770d0705c3c93290029f58241d22f7d9c9bc65b14@gmail.com>",
       "sent_at": "2026-12-30T08:23:09.906582+00:00"
     },
@@ -12889,10 +12881,6 @@
     {
       "message_id": "<f2c94bbc06e0dc61c028b9a201b4968457e3e350c97c1449483544459964abe7@gmail.com>",
       "sent_at": "2026-12-30T12:48:18.408961+00:00"
-    },
-    {
-      "message_id": "<ff837530ebf8c52346c32468ae577236a774d372cd1e66b90b0b36ee4a788c26@gmail.com>",
-      "sent_at": "2026-12-29T10:26:17.309521+00:00"
     }
   ],
   "metadata": [
