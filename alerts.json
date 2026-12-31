@@ -6101,8 +6101,8 @@
       "company_key": "544277",
       "discovered_at": "2026-12-31T12:49:55.204311+00:00",
       "news_id": "65b21e4b-424a-4525-b07d-6e4d04c0da1e",
-      "payload": "{\"NEWSID\": \"65b21e4b-424a-4525-b07d-6e4d04c0da1e\", \"SCRIP_CD\": 544277, \"XML_NAME\": \"ANN_544277_65B21E4B-424A-4525-B07D-6E4D04C0DA1E\", \"NEWSSUB\": \"Intimation Regarding Submission Of Application For Reclassification Of Promoter Group From ''''Promoter Group'''' Category To The ''''Public'''' Category Shareholder.\", \"DT_TM\": \"2026-12-31T18:19:54.663\", \"NEWS_DT\": \"2026-12-31T18:19:54.663\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"d57475c3-c039-4cad-9198-2681d92a4086.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation regarding Submission of Application for Reclassification of Promoter Group from ''Promoter Group'' Category to ''Public'' Category Shareholder.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/\", \"SLONGNAME\": \"Waaree Energies Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2026-12-31T18:19:54\", \"DissemDT\": \"2026-12-31T18:19:54.663\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 241184, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Waaree Energies Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/waaree-energies-ltd/waareeener/544277/corp-announcements\", \"_subject\": \"Intimation Regarding Submission Of Application For Reclassification Of Promoter Group From ''''Promoter Group'''' Category To The ''''Public'''' Category Shareholder.\", \"_published\": \"2026-12-31T18:19:54.663\", \"_category\": \"Company Update\", \"_headline\": \"Intimation regarding Submission of Application for Reclassification of Promoter Group from ''Promoter Group'' Category to ''Public'' Category Shareholder.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/d57475c3-c039-4cad-9198-2681d92a4086.pdf\", \"_id\": \"65b21e4b-424a-4525-b07d-6e4d04c0da1e\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544277",
@@ -12783,10 +12783,6 @@
       "sent_at": "2026-12-31T09:25:02.023089+00:00"
     },
     {
-      "message_id": "<211589327d797ca99625dc9c0c142ed7449551c492cef3a5f61f3cfef9cd2212@gmail.com>",
-      "sent_at": "2026-12-29T11:46:18.810715+00:00"
-    },
-    {
       "message_id": "<2f7d9e8c7cccc1444b47c176ebcc4dd8c4c3823f17560e588eeb9a478954b678@gmail.com>",
       "sent_at": "2026-12-29T17:11:40.546316+00:00"
     },
@@ -12819,10 +12815,6 @@
       "sent_at": "2026-12-30T10:03:33.827631+00:00"
     },
     {
-      "message_id": "<5b4c6ca3231f8a0c20a3cfac87d7aac09f23f7c2f8e36cecf384e7db2a5d9384@gmail.com>",
-      "sent_at": "2026-12-29T12:46:21.140640+00:00"
-    },
-    {
       "message_id": "<5dbd680c5233960e327916247491dfba9c2cf73ef7fc13557d826676eed5e075@gmail.com>",
       "sent_at": "2026-12-31T11:25:14.731693+00:00"
     },
@@ -12833,10 +12825,6 @@
     {
       "message_id": "<6025a7438c635d29bd8a8ad7921c6ca97f2c27d461157cb3765f0423b063c695@gmail.com>",
       "sent_at": "2026-12-31T07:09:56.363603+00:00"
-    },
-    {
-      "message_id": "<618b639d949832bcf7f4ec3f100cb2180c4743061c706a0af2512e248f3eba38@gmail.com>",
-      "sent_at": "2026-12-29T12:16:17.933166+00:00"
     },
     {
       "message_id": "<6ed6f56fcb34aeb614870978f2655012117e77770bf075456eae83574d9faf30@gmail.com>",
@@ -12875,6 +12863,10 @@
       "sent_at": "2026-12-30T04:38:05.863950+00:00"
     },
     {
+      "message_id": "<9a8bcb717ec405230d3c0eb79444352395886758a79b7c257e25c709b093a77a@gmail.com>",
+      "sent_at": "2026-12-31T12:50:15.497669+00:00"
+    },
+    {
       "message_id": "<a3eab26cddb1f70770156450d5d19d44eee5059d4dc4581b991261ddba74d4c2@gmail.com>",
       "sent_at": "2026-12-30T11:43:16.696306+00:00"
     },
@@ -12901,10 +12893,6 @@
     {
       "message_id": "<e910a26887751e9560342ef770d0705c3c93290029f58241d22f7d9c9bc65b14@gmail.com>",
       "sent_at": "2026-12-30T08:23:09.906582+00:00"
-    },
-    {
-      "message_id": "<eb6e517f4793e96b804508eeb9db4353326b64c273d9939a85351c71b9c93004@gmail.com>",
-      "sent_at": "2026-12-29T11:51:18.757623+00:00"
     },
     {
       "message_id": "<ec436d9188e10a2f993c8c39052c9632fad89046c078954d5746deca80358272@gmail.com>",
