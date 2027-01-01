@@ -4771,8 +4771,8 @@
       "company_key": "543415",
       "discovered_at": "2027-01-01T05:06:49.977222+00:00",
       "news_id": "1057074b-1bb1-42c4-97ee-201743b062fc",
-      "payload": "{\"NEWSID\": \"1057074b-1bb1-42c4-97ee-201743b062fc\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_1057074B-1BB1-42C4-97EE-201743B062FC\", \"NEWSSUB\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"DT_TM\": \"2027-01-01T10:32:49.413\", \"NEWS_DT\": \"2027-01-01T10:32:49.413\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"1057074B_1BB1_42C4_97EE_201743B062FC_103245.pdf\", \"MORE\": \"\", \"HEADLINE\": \"The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Anand Rathi\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 57, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2027-01-01T10:32:49.413\", \"TimeDiff\": null, \"Fld_Attachsize\": 135450, \"SUBCATNAME\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"_published\": \"2027-01-01T10:32:49.413\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Anand Rathi\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/1057074B_1BB1_42C4_97EE_201743B062FC_103245.pdf\", \"_id\": \"1057074b-1bb1-42c4-97ee-201743b062fc\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -12901,6 +12901,10 @@
     {
       "message_id": "<e41822193d46a22d32e5b90298a593eba8ba3f3452e6724daa255a289f530ba1@gmail.com>",
       "sent_at": "2026-12-30T10:08:19.611556+00:00"
+    },
+    {
+      "message_id": "<e8aa4c332d3176450f5c90fc3217bc0d6fa9a591441e4c17da9559f2754f5331@gmail.com>",
+      "sent_at": "2027-01-01T05:07:15.143836+00:00"
     },
     {
       "message_id": "<e910a26887751e9560342ef770d0705c3c93290029f58241d22f7d9c9bc65b14@gmail.com>",
