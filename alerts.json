@@ -4862,8 +4862,8 @@
       "company_key": "543415",
       "discovered_at": "2027-01-01T05:01:29.441157+00:00",
       "news_id": "91b48a22-cfa4-4def-bbee-b16f85cebf7b",
-      "payload": "{\"NEWSID\": \"91b48a22-cfa4-4def-bbee-b16f85cebf7b\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_91B48A22-CFA4-4DEF-BBEE-B16F85CEBF7B\", \"NEWSSUB\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"DT_TM\": \"2027-01-01T10:31:09.08\", \"NEWS_DT\": \"2027-01-01T10:31:09.08\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"91B48A22_CFA4_4DEF_BBEE_B16F85CEBF7B_103105.pdf\", \"MORE\": \"\", \"HEADLINE\": \"The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Anand Rathi\", \"CATEGORYNAME\": \"Insider Trading / SAST\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 57, \"TotalPageCnt\": 1, \"News_submission_dt\": null, \"DissemDT\": \"2027-01-01T10:31:09.08\", \"TimeDiff\": null, \"Fld_Attachsize\": 138317, \"SUBCATNAME\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011\", \"_published\": \"2027-01-01T10:31:09.08\", \"_category\": \"Insider Trading / SAST\", \"_headline\": \"The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Anand Rathi\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/91B48A22_CFA4_4DEF_BBEE_B16F85CEBF7B_103105.pdf\", \"_id\": \"91b48a22-cfa4-4def-bbee-b16f85cebf7b\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -12804,10 +12804,6 @@
       "sent_at": "2026-12-31T09:25:02.023089+00:00"
     },
     {
-      "message_id": "<2f7d9e8c7cccc1444b47c176ebcc4dd8c4c3823f17560e588eeb9a478954b678@gmail.com>",
-      "sent_at": "2026-12-29T17:11:40.546316+00:00"
-    },
-    {
       "message_id": "<37894a77eb875410b8bee01f7eee194476de5a52ada785bad4aae649c464ed5b@gmail.com>",
       "sent_at": "2026-12-30T11:03:20.871357+00:00"
     },
@@ -12844,8 +12840,8 @@
       "sent_at": "2026-12-31T07:09:56.363603+00:00"
     },
     {
-      "message_id": "<6ed6f56fcb34aeb614870978f2655012117e77770bf075456eae83574d9faf30@gmail.com>",
-      "sent_at": "2026-12-29T14:46:45.019221+00:00"
+      "message_id": "<6bd3c45a2e5a9755dac620208c0e3482c7ff68d9e62589f687c5e2779f4b2d60@gmail.com>",
+      "sent_at": "2027-01-01T05:01:39.218008+00:00"
     },
     {
       "message_id": "<749de1cc4f6f75ff645fbea78e1d76de7cb3bdadf671368412d9542a2bbccd04@gmail.com>",
@@ -12872,10 +12868,6 @@
       "sent_at": "2026-12-31T09:39:58.359943+00:00"
     },
     {
-      "message_id": "<951a1d82728be57f722d0a90eabea46c76dd3276159dc56a8d7f8711bc1391d6@gmail.com>",
-      "sent_at": "2026-12-30T04:38:05.863950+00:00"
-    },
-    {
       "message_id": "<9a8bcb717ec405230d3c0eb79444352395886758a79b7c257e25c709b093a77a@gmail.com>",
       "sent_at": "2026-12-31T12:50:15.497669+00:00"
     },
@@ -12884,16 +12876,8 @@
       "sent_at": "2026-12-30T11:43:16.696306+00:00"
     },
     {
-      "message_id": "<afb0296feb753ba5a4feb0e1591a78dbe8108a657c95f37b0bad990b79daadc9@gmail.com>",
-      "sent_at": "2026-12-29T14:56:44.209105+00:00"
-    },
-    {
       "message_id": "<b8bac853f2ae75e4681bf180cd87cf665c51f213aa463b9567a94a431e0084bf@gmail.com>",
       "sent_at": "2026-12-31T13:10:11.091258+00:00"
-    },
-    {
-      "message_id": "<c950bfa1eae142aca457d94f2937ca77b9a9ad84a304d411ad48ac6313b8a932@gmail.com>",
-      "sent_at": "2026-12-29T14:41:50.211677+00:00"
     },
     {
       "message_id": "<ce4cb4e4cbe2684658abd9d5b2421fdb31cb09b5409a6f4e970ab0781a52d9c8@gmail.com>",
