@@ -7781,8 +7781,8 @@
       "company_key": "544613",
       "discovered_at": "2027-01-01T10:23:47.846922+00:00",
       "news_id": "10d70874-b880-42dc-8443-1debf4e831c7",
-      "payload": "{\"NEWSID\": \"10d70874-b880-42dc-8443-1debf4e831c7\", \"SCRIP_CD\": 544613, \"XML_NAME\": \"ANN_544613_10D70874-B880-42DC-8443-1DEBF4E831C7\", \"NEWSSUB\": \"Outcome Of Board Meeting\", \"DT_TM\": \"2027-01-01T15:49:12.593\", \"NEWS_DT\": \"2027-01-01T15:49:12.593\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"23bebdab-e57b-4ec2-ad14-41355adfc126.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Revised outcome of the Board Meeting held on December 30, 2026 incorporating the meeting commencement and conclusion time, as sought by the Exchange.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/\", \"SLONGNAME\": \"Fujiyama Power Systems Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2027-01-01T15:49:12\", \"DissemDT\": \"2027-01-01T15:49:12.593\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 524871, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Fujiyama Power Systems Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/fujiyama-power-systems-ltd/utlsolar/544613/corp-announcements\", \"_subject\": \"Outcome Of Board Meeting\", \"_published\": \"2027-01-01T15:49:12.593\", \"_category\": \"Company Update\", \"_headline\": \"Revised outcome of the Board Meeting held on December 30, 2026 incorporating the meeting commencement and conclusion time, as sought by the Exchange.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/23bebdab-e57b-4ec2-ad14-41355adfc126.pdf\", \"_id\": \"10d70874-b880-42dc-8443-1debf4e831c7\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544613",
@@ -12817,6 +12817,10 @@
   ],
   "deliveries": [
     {
+      "message_id": "<01696d8e2fb74c19d459383a3384745990201bbb8e8472ebcfb1b51c579474ff@gmail.com>",
+      "sent_at": "2027-01-01T10:24:55.886544+00:00"
+    },
+    {
       "message_id": "<01a44b31a49243356562fbd1902c24c505eb780dd8191d2787696a82007e0cd7@gmail.com>",
       "sent_at": "2026-12-30T12:08:25.095336+00:00"
     },
@@ -12829,24 +12833,12 @@
       "sent_at": "2026-12-30T11:03:20.871357+00:00"
     },
     {
-      "message_id": "<3dfcc6980f504c71542b24cb6899c1047ce0f3d33d681b24878af1e150f15b08@gmail.com>",
-      "sent_at": "2026-12-30T08:32:54.108121+00:00"
-    },
-    {
       "message_id": "<49274d610af8299d55a34ce85215c4c1c903e61d3c84e89420a5edd068302e37@gmail.com>",
       "sent_at": "2026-12-30T11:33:21.196664+00:00"
     },
     {
       "message_id": "<4a091913cf67e83d378ee99b9131df03747881d89af272810d855aaad70f70a1@gmail.com>",
       "sent_at": "2026-12-30T11:08:19.281761+00:00"
-    },
-    {
-      "message_id": "<51f263dd9b5f9f7bbc5c169c159e81d637b9e48a34f3321d4910bbb1fa8a93ed@gmail.com>",
-      "sent_at": "2026-12-30T10:13:24.980732+00:00"
-    },
-    {
-      "message_id": "<55a62d73d32d64898c229f958ad7ebb2743b30b1dd857e2b070f07b0e174f4da@gmail.com>",
-      "sent_at": "2026-12-30T10:03:33.827631+00:00"
     },
     {
       "message_id": "<5dbd680c5233960e327916247491dfba9c2cf73ef7fc13557d826676eed5e075@gmail.com>",
@@ -12863,10 +12855,6 @@
     {
       "message_id": "<6bd3c45a2e5a9755dac620208c0e3482c7ff68d9e62589f687c5e2779f4b2d60@gmail.com>",
       "sent_at": "2027-01-01T05:01:39.218008+00:00"
-    },
-    {
-      "message_id": "<749de1cc4f6f75ff645fbea78e1d76de7cb3bdadf671368412d9542a2bbccd04@gmail.com>",
-      "sent_at": "2026-12-30T08:38:04.709455+00:00"
     },
     {
       "message_id": "<78ecb22870a6902401f0db1f5d82fa77a21a86b5923b24007a0fae927349faa4@gmail.com>",
@@ -12913,24 +12901,12 @@
       "sent_at": "2026-12-31T13:55:10.203339+00:00"
     },
     {
-      "message_id": "<e41822193d46a22d32e5b90298a593eba8ba3f3452e6724daa255a289f530ba1@gmail.com>",
-      "sent_at": "2026-12-30T10:08:19.611556+00:00"
-    },
-    {
       "message_id": "<e8aa4c332d3176450f5c90fc3217bc0d6fa9a591441e4c17da9559f2754f5331@gmail.com>",
       "sent_at": "2027-01-01T05:07:15.143836+00:00"
     },
     {
-      "message_id": "<e910a26887751e9560342ef770d0705c3c93290029f58241d22f7d9c9bc65b14@gmail.com>",
-      "sent_at": "2026-12-30T08:23:09.906582+00:00"
-    },
-    {
       "message_id": "<ec436d9188e10a2f993c8c39052c9632fad89046c078954d5746deca80358272@gmail.com>",
       "sent_at": "2026-12-31T11:20:14.459462+00:00"
-    },
-    {
-      "message_id": "<f019ac918cc0031feb09066218147d5cf6feec63fcfe14f1bf67fe3cd249224b@gmail.com>",
-      "sent_at": "2026-12-30T10:18:27.069420+00:00"
     },
     {
       "message_id": "<f2c94bbc06e0dc61c028b9a201b4968457e3e350c97c1449483544459964abe7@gmail.com>",
