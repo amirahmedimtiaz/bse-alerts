@@ -7683,8 +7683,8 @@
       "company_key": "544608",
       "discovered_at": "2027-01-01T12:21:38.001769+00:00",
       "news_id": "68e5ae90-2cea-4014-bd96-e5d2add1ae07",
-      "payload": "{\"NEWSID\": \"68e5ae90-2cea-4014-bd96-e5d2add1ae07\", \"SCRIP_CD\": 544608, \"XML_NAME\": \"ANN_544608_68E5AE90-2CEA-4014-BD96-E5D2ADD1AE07\", \"NEWSSUB\": \"Announcement Under Regulation 30 Of SEBI LODR - Favourable Order Received From Karnataka State GST Department\", \"DT_TM\": \"2027-01-01T17:49:28.61\", \"NEWS_DT\": \"2027-01-01T17:49:28.61\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"080974f4-afcd-4ebc-b3a9-f6240b62f7cd.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Please find the attached intimation under Regulation 30 of SEBI LODR.\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608/\", \"SLONGNAME\": \"Emmvee Photovoltaic Power Ltd\", \"AGENDA_ID\": 1, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2027-01-01T17:49:28\", \"DissemDT\": \"2027-01-01T17:49:28.61\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 366489, \"SUBCATNAME\": \"General\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Emmvee Photovoltaic Power Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608\", \"_subject\": \"Announcement Under Regulation 30 Of SEBI LODR - Favourable Order Received From Karnataka State GST Department\", \"_published\": \"2027-01-01T17:49:28.61\", \"_category\": \"Company Update\", \"_headline\": \"Please find the attached intimation under Regulation 30 of SEBI LODR.\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/080974f4-afcd-4ebc-b3a9-f6240b62f7cd.pdf\", \"_id\": \"68e5ae90-2cea-4014-bd96-e5d2add1ae07\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "544608",
@@ -12835,24 +12835,12 @@
       "sent_at": "2027-01-01T10:24:55.886544+00:00"
     },
     {
-      "message_id": "<01a44b31a49243356562fbd1902c24c505eb780dd8191d2787696a82007e0cd7@gmail.com>",
-      "sent_at": "2026-12-30T12:08:25.095336+00:00"
-    },
-    {
       "message_id": "<0b1a9b880ab0c6dd82d15d7972adf1285da46ac04684bc7c2274261907c26fc7@gmail.com>",
       "sent_at": "2027-01-01T11:07:35.692802+00:00"
     },
     {
       "message_id": "<0ba215c1c772fdf5eea68aeb12b9ef38bbaf111119b68de33a30e2f4197ec4f0@gmail.com>",
       "sent_at": "2026-12-31T09:25:02.023089+00:00"
-    },
-    {
-      "message_id": "<49274d610af8299d55a34ce85215c4c1c903e61d3c84e89420a5edd068302e37@gmail.com>",
-      "sent_at": "2026-12-30T11:33:21.196664+00:00"
-    },
-    {
-      "message_id": "<4a091913cf67e83d378ee99b9131df03747881d89af272810d855aaad70f70a1@gmail.com>",
-      "sent_at": "2026-12-30T11:08:19.281761+00:00"
     },
     {
       "message_id": "<5dbd680c5233960e327916247491dfba9c2cf73ef7fc13557d826676eed5e075@gmail.com>",
@@ -12875,14 +12863,6 @@
       "sent_at": "2026-12-31T11:30:45.342981+00:00"
     },
     {
-      "message_id": "<7cce39dbf9543cd5bd10647195160748e68868e03aa27d248a2d39fb9cca3f3d@gmail.com>",
-      "sent_at": "2026-12-30T11:53:16.768130+00:00"
-    },
-    {
-      "message_id": "<8cbe46d1fd0df3beb668d43db3692b1e5d4d8fcf9821d64069ebf6b3179567c8@gmail.com>",
-      "sent_at": "2026-12-30T11:38:22.322665+00:00"
-    },
-    {
       "message_id": "<8d22646b1730b533ab92fec57a0891164da3dcd608da845c06cc5f2fd92ccbac@gmail.com>",
       "sent_at": "2026-12-31T07:25:02.127243+00:00"
     },
@@ -12895,8 +12875,8 @@
       "sent_at": "2026-12-31T12:50:15.497669+00:00"
     },
     {
-      "message_id": "<a3eab26cddb1f70770156450d5d19d44eee5059d4dc4581b991261ddba74d4c2@gmail.com>",
-      "sent_at": "2026-12-30T11:43:16.696306+00:00"
+      "message_id": "<b1a8a0ff58d335779ee9b0109a28a7fdba4dab576b8863076a277840fdc33306@gmail.com>",
+      "sent_at": "2027-01-01T12:22:23.975240+00:00"
     },
     {
       "message_id": "<b8bac853f2ae75e4681bf180cd87cf665c51f213aa463b9567a94a431e0084bf@gmail.com>",
