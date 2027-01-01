@@ -4869,8 +4869,8 @@
       "company_key": "543415",
       "discovered_at": "2027-01-01T11:07:19.071169+00:00",
       "news_id": "899091dc-d068-49c8-bc5c-1eed57fdaf27",
-      "payload": "{\"NEWSID\": \"899091dc-d068-49c8-bc5c-1eed57fdaf27\", \"SCRIP_CD\": 543415, \"XML_NAME\": \"ANN_543415_899091DC-D068-49C8-BC5C-1EED57FDAF27\", \"NEWSSUB\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"DT_TM\": \"2027-01-01T16:37:03.69\", \"NEWS_DT\": \"2027-01-01T16:37:03.69\", \"CRITICALNEWS\": \"0\", \"ANNOUNCEMENT_TYPE\": \"A\", \"QUARTER_ID\": null, \"FILESTATUS\": \"N    \", \"ATTACHMENTNAME\": \"97977295-8693-4604-973e-2b46e517dbfb.pdf\", \"MORE\": \"\", \"HEADLINE\": \"Intimation of Schedule of Q3 & 9M FY27 Earnings Conference Call for Investors and Analysts under SEBI(Listing Obligations and Disclosure Requirements), Regulation, 2015\", \"CATEGORYNAME\": \"Company Update\", \"OLD\": 1, \"RN\": 1, \"PDFFLAG\": 0, \"NSURL\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/\", \"SLONGNAME\": \"Anand Rathi Wealth Ltd\", \"AGENDA_ID\": 80, \"TotalPageCnt\": 1, \"News_submission_dt\": \"2027-01-01T16:37:03\", \"DissemDT\": \"2027-01-01T16:37:03.69\", \"TimeDiff\": \"00:00:00\", \"Fld_Attachsize\": 3700500, \"SUBCATNAME\": \"Analyst / Investor Meet\", \"BSENEWSID\": null, \"INVESTOR_PRESENTATION\": null, \"RECORDID\": null, \"DataInsDate\": null, \"AUDIO_VIDEO_FILE\": null, \"_exchange\": \"BSE\", \"_company_name\": \"Anand Rathi Wealth Ltd\", \"_page_url\": \"https://www.bseindia.com/stock-share-price/anand-rathi-wealth-ltd/anandrathi/543415/corp-announcements\", \"_subject\": \"Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation\", \"_published\": \"2027-01-01T16:37:03.69\", \"_category\": \"Company Update\", \"_headline\": \"Intimation of Schedule of Q3 & 9M FY27 Earnings Conference Call for Investors and Analysts under SEBI(Listing Obligations and Disclosure Requirements), Regulation, 2015\", \"_pdf_url\": \"https://www.bseindia.com/xml-data/corpfiling/AttachLive/97977295-8693-4604-973e-2b46e517dbfb.pdf\", \"_id\": \"899091dc-d068-49c8-bc5c-1eed57fdaf27\"}",
-      "status": "pending"
+      "payload": null,
+      "status": "sent"
     },
     {
       "company_key": "543415",
@@ -12832,12 +12832,12 @@
       "sent_at": "2026-12-30T12:08:25.095336+00:00"
     },
     {
-      "message_id": "<0ba215c1c772fdf5eea68aeb12b9ef38bbaf111119b68de33a30e2f4197ec4f0@gmail.com>",
-      "sent_at": "2026-12-31T09:25:02.023089+00:00"
+      "message_id": "<0b1a9b880ab0c6dd82d15d7972adf1285da46ac04684bc7c2274261907c26fc7@gmail.com>",
+      "sent_at": "2027-01-01T11:07:35.692802+00:00"
     },
     {
-      "message_id": "<37894a77eb875410b8bee01f7eee194476de5a52ada785bad4aae649c464ed5b@gmail.com>",
-      "sent_at": "2026-12-30T11:03:20.871357+00:00"
+      "message_id": "<0ba215c1c772fdf5eea68aeb12b9ef38bbaf111119b68de33a30e2f4197ec4f0@gmail.com>",
+      "sent_at": "2026-12-31T09:25:02.023089+00:00"
     },
     {
       "message_id": "<49274d610af8299d55a34ce85215c4c1c903e61d3c84e89420a5edd068302e37@gmail.com>",
