@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable
 
-from . import bse_client, nse_client
+from . import bse_client, filing_fallback, nse_client
 from .alert_store import AlertStore, utc_now
 from .email_sender import EmailSender
 from .main import INDIA_TZ, add_company_details, get_announcement_id, load_companies, load_state, state_key
@@ -54,6 +54,8 @@ def collect(store: AlertStore, companies: list[dict], *, today: date | None = No
             key = state_key(company)
             record = store.company(key)
             last = date.fromisoformat(record["last_success"] or store.migration_date() or today.isoformat()) if record else today
+            if not record and company.get("screener_backup_since"):
+                last = datetime.fromisoformat(company["screener_backup_since"]).astimezone(INDIA_TZ).date()
             # Always overlap one prior calendar day; long outages recover in
             # seven-day chunks, advancing only after a complete successful fetch.
             start = min(today, last) - timedelta(days=1)
@@ -61,14 +63,27 @@ def collect(store: AlertStore, companies: list[dict], *, today: date | None = No
             futures[executor.submit(fetch, company, start, end)] = (company, key, end)
         for future in as_completed(futures):
             company, key, end = futures[future]
+            dated = bool(company.get("screener_backup_since"))
             try:
                 rows = future.result()
-                report["collected"] += store.collect(key, end.isoformat(), rows)
+                if dated:
+                    rows = filing_fallback.dated_rows(company, rows)
+                report["collected"] += store.collect(key, end.isoformat(), rows, dated_subscription=dated)
                 if end < today:
                     report["catching_up"].append(key)
             except Exception as exc:
                 report["failed"].append(key)
                 print(f"::error::Collection failed for {company['name']}: {exc}", flush=True)
+                if not dated:
+                    continue
+                try:
+                    rows = filing_fallback.recent(company)
+                    filtered = filing_fallback.dated_rows(company, rows)
+                    report["collected"] += store.collect(key, None, filtered, dated_subscription=True)
+                    report.setdefault("recent_backup", {})[key] = {
+                        "rows": len(rows), "latest": rows[-1]["_published"]}
+                except Exception as backup_error:
+                    print(f"::warning::Recent filing backup failed for {key}: {backup_error}", flush=True)
     return report
 
 

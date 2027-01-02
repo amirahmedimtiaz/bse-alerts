@@ -60,6 +60,16 @@ previously missed recent filings can generate catch-up alerts. Earlier unknown
 gaps are not automatically reconstructed. Corrected filings with the same ID
 are not treated as new announcements.
 
+For a new BSE subscription only, `screener_backup_since` sets an explicit
+start timestamp with the India offset. If the API fails, the scanner checks
+the issuer's public Screener announcements for recent linked BSE PDFs.
+This is a limited, rolling list. The primary check stays failed and its
+last success date stays unchanged. See `recent_backup` in the health report.
+On recovery the scanner catches up from enrollment or the last BSE success.
+These subscriptions deduplicate attachments by PDF filename across both
+feeds and keep NEWSID for entries without attachments. Do not enable on
+existing subscriptions without migrating their deduplication records.
+
 ## State and delivery
 
 SQLite transactions hold the deduplication ledger, collection dates, outbox and

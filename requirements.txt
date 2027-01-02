@@ -1,4 +1,5 @@
 python-dotenv==1.1.1
+beautifulsoup4==4.14.3
 requests==2.32.4
 pytest==8.4.1
 responses==0.25.8

@@ -53,8 +53,10 @@ class AlertStore:
         row = self.db.execute("SELECT value FROM metadata WHERE key='migration_date'").fetchone()
         return row[0] if row else None
 
-    def collect(self, key: str, through: str, announcements: list[dict]) -> int:
-        baseline = self.company(key) is None
+    def collect(self, key: str, through: str | None, announcements: list[dict],
+                *, dated_subscription: bool = False) -> int:
+        # A dated subscription already filters pre-enrolment rows at the source.
+        baseline = not dated_subscription and self.company(key) is None
         added = 0
         with self.db:
             for item in announcements:
@@ -65,10 +67,11 @@ class AlertStore:
                      None if baseline else json.dumps(item), utc_now()),
                 )
                 added += cur.rowcount if not baseline else 0
-            self.db.execute(
-                "INSERT INTO companies VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET last_success=excluded.last_success",
-                (key, through),
-            )
+            if through is not None:  # A partial mirror cannot advance the exchange watermark.
+                self.db.execute(
+                    "INSERT INTO companies VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET last_success=excluded.last_success",
+                    (key, through),
+                )
         return added
 
     def pending(self, limit: int = 20) -> list[dict]:

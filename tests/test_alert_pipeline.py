@@ -104,6 +104,53 @@ def test_bse_access_denied_keeps_catch_up_window_while_nse_continues(store, monk
     assert store.pending_count() == 1
 
 
+def backup_issuer():
+    return {**company(), "announcement_url": "https://www.bseindia.com/co/1/corp-announcements",
+            "screener_backup_since": "2026-09-22T11:00:00+05:30"}
+
+
+@responses.activate
+def test_dated_backup_recovers_with_no_history_no_duplicate_and_no_watermark(store):
+    issuer = backup_issuer()
+    responses.add(responses.GET, bse_client.API_URL, status=403)
+    responses.add(responses.GET, "https://www.screener.in/company/1/", body="""
+      <div id="company-announcements-tab"><a href="https://www.bseindia.com/co/1/corp-announcements/">All</a>
+      <li><a href="https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=new.pdf">
+        New filing <time datetime="2026-09-22T12:00:00+05:30"></time></a></li>
+      <li><a href="https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=old.pdf">
+        Earlier <time datetime="2026-09-22T10:59:59+05:30"></time></a></li></div>""")
+    result = scanner.collect(store, [issuer], today=date(2026, 9, 22))
+    assert result["failed"] == ["1"] and result["recent_backup"]["1"]["rows"] == 2
+    assert store.company("1") is None and result["collected"] == 1
+    assert store.pending()[0]["announcement"]["_subject"] == "New filing"
+    assert scanner.deliver(store, lambda: None, sender=sender())["sent"] == 1
+    store.restore(json.loads(json.dumps(store.export())))
+    assert scanner.collect(store, [issuer], today=date(2026, 9, 23))["collected"] == 0
+    responses.replace(responses.GET, bse_client.API_URL, status=200, json={
+        "Table1": [{"ROWCNT": 3}], "Table": [
+            {"NEWSID": "first", "ATTACHMENTNAME": "old.pdf", "DT_TM": "2026-09-22T10:59:59"},
+            {"NEWSID": "second", "ATTACHMENTNAME": "NEW.PDF", "DT_TM": "2026-09-22T12:00:00.001"},
+            {"NEWSID": "third", "DT_TM": "2026-09-23T12:00:00"},
+        ]})
+    result = scanner.collect(store, [issuer], today=date(2026, 10, 1))
+    assert result["failed"] == [] and result["catching_up"] == ["1"]
+    assert store.company("1")["last_success"] == "2026-09-27"
+    assert [row["news_id"] for row in store.pending()] == ["third"]
+
+
+@responses.activate
+def test_backup_rejects_unmatched_issuer_and_preserves_primary_progress(store):
+    store.collect("1", "2026-09-22", [])
+    responses.add(responses.GET, bse_client.API_URL, status=403)
+    responses.add(responses.GET, "https://www.screener.in/company/1/", body="""
+      <div id="company-announcements-tab"><a href="https://www.bseindia.com/co/2/corp-announcements/">All</a>
+      <li><a href="https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=new.pdf">
+        Filing <time datetime="2026-09-23T12:00:00+05:30"></time></a></li></div>""")
+    report = scanner.collect(store, [backup_issuer()], today=date(2026, 9, 23))
+    assert report["failed"] == ["1"] and "recent_backup" not in report
+    assert store.company("1")["last_success"] == "2026-09-22" and store.pending_count() == 0
+
+
 def test_long_outage_recovers_from_watermark_in_chunks(store):
     store.collect("1", "2026-08-01", [])
     windows = []
