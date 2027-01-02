@@ -253,5 +253,10 @@
     "symbol": "VIVIANA",
     "market_type": "equities",
     "announcement_url": "https://www.nseindia.com/get-quote/equity/VIVIANA/Viviana-Power-Tech-Limited"
+  },
+  {
+    "name": "Accord Transformer & Switchgear Ltd",
+    "scrip_code": 544710,
+    "announcement_url": "https://www.bseindia.com/stock-share-price/accord-transformer-switchgear-ltd/accordts/544710/corp-announcements"
   }
 ]
